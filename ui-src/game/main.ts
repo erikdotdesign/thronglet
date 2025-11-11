@@ -10,8 +10,8 @@ import Thronglet from "./scenes/Thrognlet";
 //  https://docs.phaser.io/api-documentation/typedef/types-core#gameconfig
 const config: Phaser.Types.Core.GameConfig = {
   type: Phaser.AUTO,
-  width: 592,
-  height: 592,
+  width: 704,
+  height: 704,
   backgroundColor: "#111",
   physics: { default: "arcade" },
   parent: 'game-container',

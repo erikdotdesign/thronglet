@@ -1,9 +1,9 @@
 export type ThrongletState = {
   x: number;
   y: number;
-  mood: number;     // 0–100
-  energy: number;   // 0–100
-  attention: number; // 0–100
+  happiness: number;
+  hunger: number;
+  cleanliness: number;
 }
 
 export type State = {
@@ -12,7 +12,9 @@ export type State = {
 
 export type Action = 
   | { type: "SET_THRONGLET_POSITION", position: { x: number; y: number } }
-  | { type: "SET_THRONGLET_MOOD", mood: number }
+  | { type: "SET_THRONGLET_HAPPINESS", happiness: number }
+  | { type: "SET_THRONGLET_CLEANLINESS", cleanliness: number }
+  | { type: "SET_THRONGLET_HUNGER", hunger: number }
   
 
 const reducer = (state: State, action: Action): State => {
@@ -24,11 +26,25 @@ const reducer = (state: State, action: Action): State => {
         ...action.position
       }
     };
-    case "SET_THRONGLET_MOOD": return { 
+    case "SET_THRONGLET_HAPPINESS": return { 
       ...state,
       thronglet: {
         ...state.thronglet,
-        mood: action.mood
+        happiness: action.happiness
+      }
+    };
+    case "SET_THRONGLET_HUNGER": return { 
+      ...state,
+      thronglet: {
+        ...state.thronglet,
+        hunger: action.hunger
+      }
+    };
+    case "SET_THRONGLET_CLEANLINESS": return { 
+      ...state,
+      thronglet: {
+        ...state.thronglet,
+        cleanliness: action.cleanliness
       }
     };
     default: return state;

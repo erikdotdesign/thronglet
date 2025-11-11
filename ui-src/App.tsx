@@ -6,11 +6,11 @@ import { IRefPhaserGame, PhaserGame } from "./PhaserGame";
 const App = () => {
   const [state, dispatch] = useReducer(reducer, {
     thronglet: {
-      x: 296,
-      y: 296,
-      mood: 80,
-      energy: 100,
-      attention: 50,
+      x: 704,
+      y: 704,
+      happiness: 100,
+      hunger: 100,
+      cleanliness: 100,
     }
   });
   //  References to the PhaserGame component (game and scene are exposed)
