@@ -1,32 +1,21 @@
-import { EventBus } from '../EventBus';
-import { Scene } from 'phaser';
+import Phaser from "phaser";
+import { createIsoMap } from "../assets/maps/IsoMap";
+import { Thronglet } from "../entities/Thronglet";
 
-export class Game extends Scene {
-  camera: Phaser.Cameras.Scene2D.Camera;
-  background: Phaser.GameObjects.Image;
-  gameText: Phaser.GameObjects.Text;
+export class Game extends Phaser.Scene {
+  private map!: Phaser.Tilemaps.Tilemap;
+  private thronglet!: Thronglet;
 
-  constructor () {
-    super('Game');
+  constructor() {
+    super("Game");
   }
 
-  create () {
-    this.camera = this.cameras.main;
-    this.camera.setBackgroundColor(0x00ff00);
+  create() {
+    const { map } = createIsoMap(this);
 
-    this.background = this.add.image(512, 384, 'background');
-    this.background.setAlpha(0.5);
-
-    this.gameText = this.add.text(512, 384, 'Make something fun!\nand share it with us:\nsupport@phaser.io', {
-      fontFamily: 'Arial Black', fontSize: 38, color: '#ffffff',
-      stroke: '#000000', strokeThickness: 8,
-      align: 'center'
-    }).setOrigin(0.5).setDepth(100);
-
-    EventBus.emit('current-scene-ready', this);
+    this.thronglet = new Thronglet(this, map);
+    this.thronglet.setupAnimations();
   }
 
-  changeScene () {
-    this.scene.start('GameOver');
-  }
+  update() {}
 }
