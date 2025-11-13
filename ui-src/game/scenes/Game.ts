@@ -1,6 +1,6 @@
 import Phaser from "phaser";
 import { createIsoMap } from "../assets/maps/IsoMap";
-import { Thronglet } from "../entities/Thronglet";
+import { Thronglet } from "../entities/Thronglet/Thronglet";
 
 export class Game extends Phaser.Scene {
   private map!: Phaser.Tilemaps.Tilemap;
@@ -14,8 +14,9 @@ export class Game extends Phaser.Scene {
     const { map } = createIsoMap(this);
 
     this.thronglet = new Thronglet(this, map);
-    this.thronglet.setupAnimations();
   }
 
-  update() {}
+  update(time: number, delta: number) {
+    this.thronglet.update(time, delta);
+  }
 }

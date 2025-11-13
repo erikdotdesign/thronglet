@@ -1,20 +1,25 @@
 import { Scene } from 'phaser';
 
 // Thronglet sprites
-import THRONGLET_SPRITE from "../assets/images/thronglet/normal.png";
-import THRONGLET_DIRTY_SPRITE from "../assets/images/thronglet/normal_dirty.png";
-import THRONGLET_HUNGRY_SPRITE from "../assets/images/thronglet/hungry.png";
-import THRONGLET_HUNGRY_DIRTY_SPRITE from "../assets/images/thronglet/hungry_dirty.png";
-// import THRONGLET_BORED_SPRITE from "../assets/images/thronglet/bored.png";
-// import THRONGLET_BORED_DIRTY_SPRITE from "../assets/images/thronglet/bored_dirty.png";
-import THRONGLET_CLEANING_SPRITE from "../assets/images/thronglet/cleaning.png";
-import THRONGLET_CLEANING_DIRTY_SPRITE from "../assets/images/thronglet/cleaning_dirty.png";
-import THRONGLET_EATING_SPRITE from "../assets/images/thronglet/eating.png";
-import THRONGLET_EATING_DIRTY_SPRITE from "../assets/images/thronglet/eating_dirty.png";
+import THRONGLET_NORMAL_CLEAN_SPRITE from "../assets/images/thronglet/normal-clean.png";
+import THRONGLET_NORMAL_DIRTY_SPRITE from "../assets/images/thronglet/normal-dirty.png";
+import THRONGLET_HUNGRY_CLEAN_SPRITE from "../assets/images/thronglet/hungry-clean.png";
+import THRONGLET_HUNGRY_DIRTY_SPRITE from "../assets/images/thronglet/hungry-dirty.png";
+import THRONGLET_BORED_CLEAN_SPRITE from "../assets/images/thronglet/bored-clean.png";
+import THRONGLET_BORED_DIRTY_SPRITE from "../assets/images/thronglet/bored-dirty.png";
+import THRONGLET_HAPPY_CLEAN_SPRITE from "../assets/images/thronglet/happy-clean.png";
+import THRONGLET_HAPPY_DIRTY_SPRITE from "../assets/images/thronglet/happy-dirty.png";
+import THRONGLET_CLEANING_CLEAN_SPRITE from "../assets/images/thronglet/cleaning-clean.png";
+import THRONGLET_CLEANING_DIRTY_SPRITE from "../assets/images/thronglet/cleaning-dirty.png";
+import THRONGLET_EATING_CLEAN_SPRITE from "../assets/images/thronglet/eating-clean.png";
+import THRONGLET_EATING_DIRTY_SPRITE from "../assets/images/thronglet/eating-dirty.png";
 // Item sprites
 import APPLE_SPRITE from "../assets/images/items/apple.png";
 import BALL_SPRITE from "../assets/images/items/ball.png";
 import SPONGE_SPRITE from "../assets/images/items/sponge.png";
+// UI sprites
+import TOOLBAR_SPRITE from "../assets/images/ui/toolbar.png";
+import TOOLBAR_BUTTONS_SPRITE from "../assets/images/ui/toolbar-buttons.png";
 // Map
 import TILES from "../assets/images/tiles.png";
 import TILE_JSON from "../assets/maps/tilemap.json";
@@ -42,17 +47,26 @@ export class Preloader extends Scene {
     // --- Load all your real assets here ---
     this.load.image("tiles", TILES);
     this.load.tilemapTiledJSON("map", TILE_JSON);
-    this.load.spritesheet("thronglet", THRONGLET_SPRITE, { frameWidth: 440, frameHeight: 440 });
-    this.load.spritesheet("thronglet_dirty", THRONGLET_DIRTY_SPRITE, { frameWidth: 440, frameHeight: 440 });
-    this.load.spritesheet("thronglet_hungry", THRONGLET_HUNGRY_SPRITE, { frameWidth: 440, frameHeight: 440 });
+    // Thronglet sprites
+    this.load.spritesheet("thronglet_normal-clean", THRONGLET_NORMAL_CLEAN_SPRITE, { frameWidth: 440, frameHeight: 440 });
+    this.load.spritesheet("thronglet_normal-dirty", THRONGLET_NORMAL_DIRTY_SPRITE, { frameWidth: 440, frameHeight: 440 });
+    this.load.spritesheet("thronglet_hungry-clean", THRONGLET_HUNGRY_CLEAN_SPRITE, { frameWidth: 440, frameHeight: 440 });
     this.load.spritesheet("thronglet_hungry-dirty", THRONGLET_HUNGRY_DIRTY_SPRITE, { frameWidth: 440, frameHeight: 440 });
-    this.load.spritesheet("thronglet_cleaning", THRONGLET_CLEANING_SPRITE, { frameWidth: 440, frameHeight: 440 });
+    this.load.spritesheet("thronglet_bored-clean", THRONGLET_BORED_CLEAN_SPRITE, { frameWidth: 440, frameHeight: 440 });
+    this.load.spritesheet("thronglet_bored-dirty", THRONGLET_BORED_DIRTY_SPRITE, { frameWidth: 440, frameHeight: 440 });
+    this.load.spritesheet("thronglet_happy-clean", THRONGLET_HAPPY_CLEAN_SPRITE, { frameWidth: 440, frameHeight: 480 });
+    this.load.spritesheet("thronglet_happy-dirty", THRONGLET_HAPPY_DIRTY_SPRITE, { frameWidth: 440, frameHeight: 480 });
+    this.load.spritesheet("thronglet_cleaning-clean", THRONGLET_CLEANING_CLEAN_SPRITE, { frameWidth: 440, frameHeight: 440 });
     this.load.spritesheet("thronglet_cleaning-dirty", THRONGLET_CLEANING_DIRTY_SPRITE, { frameWidth: 440, frameHeight: 440 });
-    this.load.spritesheet("thronglet_eating", THRONGLET_EATING_SPRITE, { frameWidth: 440, frameHeight: 440 });
+    this.load.spritesheet("thronglet_eating-clean", THRONGLET_EATING_CLEAN_SPRITE, { frameWidth: 440, frameHeight: 440 });
     this.load.spritesheet("thronglet_eating-dirty", THRONGLET_EATING_DIRTY_SPRITE, { frameWidth: 440, frameHeight: 440 });
+    // Item sprites
     this.load.spritesheet("apple", APPLE_SPRITE, { frameWidth: 440, frameHeight: 440 });
     this.load.spritesheet("ball", BALL_SPRITE, { frameWidth: 440, frameHeight: 440 });
     this.load.spritesheet("sponge", SPONGE_SPRITE, { frameWidth: 440, frameHeight: 440 });
+    // UI sprites
+    this.load.spritesheet("toolbar", TOOLBAR_SPRITE, { frameWidth: 1664, frameHeight: 448 });
+    this.load.spritesheet("toolbar-buttons", TOOLBAR_BUTTONS_SPRITE, { frameWidth: 272, frameHeight: 272 });
   }
 
   create () {
