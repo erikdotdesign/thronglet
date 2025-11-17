@@ -21,42 +21,65 @@ export class ThrongletAppearance {
     return `thronglet_${mood}-${hygiene}`;
   }
 
-  updateAppearance() {
-    const sprite = this.thronglet;
-    const newTexture = this.getCurrentStateTexture();
-
-    if (sprite.texture.key !== newTexture) {
-      sprite.setTexture(newTexture);
-      this.setupAnimations(newTexture);
-      sprite.play(`${newTexture}_idle`, true);
-    }
-  }
-
-  setupAnimations(textureKey = this.thronglet.texture.key) {
+  setupAnimations() {
     const scene = this.thronglet.scene;
-    const walkKey = `${textureKey}_walk`;
-    const walkBackKey = `${textureKey}_walk_back`;
-    const idleKey = `${textureKey}_idle`;
-
-    if (scene.anims.exists(walkKey)) return;
-
-    scene.anims.create({
-      key: walkKey,
-      frames: scene.anims.generateFrameNumbers(textureKey, { start: 1, end: 3 }),
-      frameRate: 8,
-      repeat: -1,
-    });
-
-    scene.anims.create({
-      key: walkBackKey,
-      frames: scene.anims.generateFrameNumbers(textureKey, { start: 4, end: 5 }),
-      frameRate: 8,
-      repeat: -1,
-    });
-
-    scene.anims.create({
-      key: idleKey,
-      frames: [{ key: textureKey, frame: 1 }],
-    });
+    const variants = ['clean', 'dirty'];
+    for (let i = 0; i <= variants.length; i++) {
+      const variant = variants[i];
+      // IDLE
+      const idleFrames = scene.anims.generateFrameNames('thronglet', {
+        start: 2, end: 2, zeroPad: 4,
+        prefix: `thronglet-${variant}/walk/walk-`, suffix: '.png'
+      });
+      scene.anims.create({
+        key: `thronglet_idle-${variant}`,
+        frames: idleFrames,
+        frameRate: 8,
+        repeat: -1,
+      });
+      // WALKING ANIMATIONS
+      const walkFrames = scene.anims.generateFrameNames('thronglet', {
+        start: 2, end: 4, zeroPad: 4,
+        prefix: `thronglet-${variant}/walk/walk-`, suffix: '.png'
+      });
+      const walkBackFrames = scene.anims.generateFrameNames('thronglet', {
+        start: 5, end: 6, zeroPad: 4,
+        prefix: `thronglet-${variant}/walk/walk-`, suffix: '.png'
+      });
+      scene.anims.create({
+        key: `thronglet_walk-${variant}`,
+        frames: walkFrames,
+        frameRate: 8,
+        repeat: -1,
+      });
+      scene.anims.create({
+        key: `thronglet_walk_back-${variant}`,
+        frames: walkBackFrames,
+        frameRate: 8,
+        repeat: -1,
+      });
+      // HUNGRY ANIMATIONS
+      const hungryFrames = scene.anims.generateFrameNames('thronglet', {
+        start: 1, end: 3, zeroPad: 4,
+        prefix: `thronglet-${variant}/hungry/hungry-`, suffix: '.png'
+      });
+      scene.anims.create({
+        key: `thronglet_hungry-${variant}`,
+        frames: hungryFrames,
+        frameRate: 3,
+        repeat: -1,
+      });
+      // BORED FRAMES
+      const boredFrames = scene.anims.generateFrameNames('thronglet', {
+        start: 1, end: 8, zeroPad: 4,
+        prefix: `thronglet-${variant}/bored/bored-`, suffix: '.png'
+      });
+      scene.anims.create({
+        key: `thronglet_bored-${variant}`,
+        frames: boredFrames,
+        frameRate: 4,
+        repeat: -1,
+      });
+    }
   }
 }

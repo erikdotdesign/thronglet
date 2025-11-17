@@ -1,18 +1,8 @@
 import { Scene } from 'phaser';
 
 // Thronglet sprites
-import THRONGLET_NORMAL_CLEAN_SPRITE from "../assets/images/thronglet/normal-clean.png";
-import THRONGLET_NORMAL_DIRTY_SPRITE from "../assets/images/thronglet/normal-dirty.png";
-import THRONGLET_HUNGRY_CLEAN_SPRITE from "../assets/images/thronglet/hungry-clean.png";
-import THRONGLET_HUNGRY_DIRTY_SPRITE from "../assets/images/thronglet/hungry-dirty.png";
-import THRONGLET_BORED_CLEAN_SPRITE from "../assets/images/thronglet/bored-clean.png";
-import THRONGLET_BORED_DIRTY_SPRITE from "../assets/images/thronglet/bored-dirty.png";
-import THRONGLET_HAPPY_CLEAN_SPRITE from "../assets/images/thronglet/happy-clean.png";
-import THRONGLET_HAPPY_DIRTY_SPRITE from "../assets/images/thronglet/happy-dirty.png";
-import THRONGLET_CLEANING_CLEAN_SPRITE from "../assets/images/thronglet/cleaning-clean.png";
-import THRONGLET_CLEANING_DIRTY_SPRITE from "../assets/images/thronglet/cleaning-dirty.png";
-import THRONGLET_EATING_CLEAN_SPRITE from "../assets/images/thronglet/eating-clean.png";
-import THRONGLET_EATING_DIRTY_SPRITE from "../assets/images/thronglet/eating-dirty.png";
+import THRONGLET_SPRITES from "../assets/images/thronglet/thronglet-sprites.png";
+import THRONGLET_SPRITES_JSON from "../assets/images/thronglet/thronglet-sprites.json";
 // Item sprites
 import APPLE_SPRITE from "../assets/images/items/apple.png";
 import BALL_SPRITE from "../assets/images/items/ball.png";
@@ -48,18 +38,13 @@ export class Preloader extends Scene {
     this.load.image("tiles", TILES);
     this.load.tilemapTiledJSON("map", TILE_JSON);
     // Thronglet sprites
-    this.load.spritesheet("thronglet_normal-clean", THRONGLET_NORMAL_CLEAN_SPRITE, { frameWidth: 440, frameHeight: 440 });
-    this.load.spritesheet("thronglet_normal-dirty", THRONGLET_NORMAL_DIRTY_SPRITE, { frameWidth: 440, frameHeight: 440 });
-    this.load.spritesheet("thronglet_hungry-clean", THRONGLET_HUNGRY_CLEAN_SPRITE, { frameWidth: 440, frameHeight: 440 });
-    this.load.spritesheet("thronglet_hungry-dirty", THRONGLET_HUNGRY_DIRTY_SPRITE, { frameWidth: 440, frameHeight: 440 });
-    this.load.spritesheet("thronglet_bored-clean", THRONGLET_BORED_CLEAN_SPRITE, { frameWidth: 440, frameHeight: 440 });
-    this.load.spritesheet("thronglet_bored-dirty", THRONGLET_BORED_DIRTY_SPRITE, { frameWidth: 440, frameHeight: 440 });
-    this.load.spritesheet("thronglet_happy-clean", THRONGLET_HAPPY_CLEAN_SPRITE, { frameWidth: 440, frameHeight: 480 });
-    this.load.spritesheet("thronglet_happy-dirty", THRONGLET_HAPPY_DIRTY_SPRITE, { frameWidth: 440, frameHeight: 480 });
-    this.load.spritesheet("thronglet_cleaning-clean", THRONGLET_CLEANING_CLEAN_SPRITE, { frameWidth: 440, frameHeight: 440 });
-    this.load.spritesheet("thronglet_cleaning-dirty", THRONGLET_CLEANING_DIRTY_SPRITE, { frameWidth: 440, frameHeight: 440 });
-    this.load.spritesheet("thronglet_eating-clean", THRONGLET_EATING_CLEAN_SPRITE, { frameWidth: 440, frameHeight: 440 });
-    this.load.spritesheet("thronglet_eating-dirty", THRONGLET_EATING_DIRTY_SPRITE, { frameWidth: 440, frameHeight: 440 });
+    // multi-atlas does not work in figma sandbox
+    // this.load.multiatlas(
+    //   "thronglet",
+    //   "/thronglet/thronglet-sprites.json",
+    //   "/thronglet/"
+    // );
+    this.load.atlas('thronglet', THRONGLET_SPRITES, THRONGLET_SPRITES_JSON);
     // Item sprites
     this.load.spritesheet("apple", APPLE_SPRITE, { frameWidth: 440, frameHeight: 440 });
     this.load.spritesheet("ball", BALL_SPRITE, { frameWidth: 440, frameHeight: 440 });
@@ -72,7 +57,7 @@ export class Preloader extends Scene {
   create () {
     //  When all the assets have loaded, it's often worth creating global objects here that the rest of the game can use.
     //  For example, you can define global animations here, so we can use them in other scenes.
-
+    
     //  Move to the MainMenu. You could also swap this for a Scene Transition, such as a camera fade.
     this.scene.start('Game');
   }

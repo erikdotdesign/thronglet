@@ -14,7 +14,7 @@ export class Thronglet extends Phaser.Physics.Arcade.Sprite {
       x: map.getTileAt(Math.floor(map.width / 2), Math.floor(map.height / 2), true, "floor")!.getCenterX(),
       y: map.getTileAt(Math.floor(map.width / 2), Math.floor(map.height / 2), true, "floor")!.getCenterY(),
     };
-    super(scene, x, y, "thronglet_normal-clean");
+    super(scene, x, y, "thronglet", "thronglet-clean/walk/walk-0002.png");
 
     scene.add.existing(this);
     scene.physics.add.existing(this);

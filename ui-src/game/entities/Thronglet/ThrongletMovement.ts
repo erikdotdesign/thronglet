@@ -19,6 +19,22 @@ export class ThrongletMovement {
 
   private randomMove() {
     const { thronglet, map } = this;
+
+    // Don't move if hungry
+    const fed = thronglet.data.get('fed');
+    const clean = thronglet.data.get('clean');
+    const amused = thronglet.data.get('amused');
+    const hygiene = clean < 50 ? "dirty" : "clean";
+    if (fed < 30) {
+      // Optionally, play a “hungry idle” animation
+      thronglet.play(`thronglet_hungry-${hygiene}`, true);
+      return;
+    } else if (amused < 30) {
+      // Optionally, play a “hungry idle” animation
+      thronglet.play(`thronglet_bored-${hygiene}`, true);
+      return;
+    }
+
     const currentTile = map.getTileAtWorldXY(thronglet.x, thronglet.y, true, thronglet.scene.cameras.main, "floor");
     if (!currentTile) return;
 
@@ -50,16 +66,18 @@ export class ThrongletMovement {
       duration: 500,
       ease: "Sine.easeInOut",
       onStart: () => {
-        const base = thronglet.texture.key; // read here, not earlier
-        if (choice.name === "idle") thronglet.play(`${base}_idle`, true);
-        else if (choice.name.includes("up")) thronglet.play(`${base}_walk_back`, true);
-        else thronglet.play(`${base}_walk`, true);
+        const clean = thronglet.data.get('clean');
+        const hygiene = clean < 50 ? "dirty" : "clean";
+        if (choice.name === "idle") thronglet.play(`thronglet_idle-${hygiene}`, true);
+        else if (choice.name.includes("up")) thronglet.play(`thronglet_walk_back-${hygiene}`, true);
+        else thronglet.play(`thronglet_walk-${hygiene}`, true);
 
         thronglet.setFlipX(choice.name.includes("left"));
       },
       onComplete: () => {
-        const base = thronglet.texture.key; // also read here
-        thronglet.play(`${base}_idle`, true);
+        const clean = thronglet.data.get('clean');
+        const hygiene = clean < 50 ? "dirty" : "clean";
+        thronglet.play(`thronglet_idle-${hygiene}`, true);
       },
     });
   }

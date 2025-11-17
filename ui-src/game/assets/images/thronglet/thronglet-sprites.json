@@ -1,0 +1,8168 @@
+{
+	"textures": [
+		{
+			"image": "thronglet-sprites.png",
+			"format": "RGBA8888",
+			"size": {
+				"w": 4092,
+				"h": 6799
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "thronglet-clean/singing-a/front/singing-a-front-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 119,
+						"w": 312,
+						"h": 272
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 312,
+						"h": 272
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-a/front/singing-a-front-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 119,
+						"w": 312,
+						"h": 272
+					},
+					"frame": {
+						"x": 315,
+						"y": 1,
+						"w": 312,
+						"h": 272
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-a/side/singing-a-side-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 119,
+						"w": 322,
+						"h": 272
+					},
+					"frame": {
+						"x": 629,
+						"y": 1,
+						"w": 322,
+						"h": 272
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-a/side/singing-a-side-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 119,
+						"w": 322,
+						"h": 272
+					},
+					"frame": {
+						"x": 953,
+						"y": 1,
+						"w": 322,
+						"h": 272
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-a/front/singing-a-front-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 119,
+						"w": 312,
+						"h": 272
+					},
+					"frame": {
+						"x": 1277,
+						"y": 1,
+						"w": 312,
+						"h": 272
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-a/front/singing-a-front-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 119,
+						"w": 312,
+						"h": 272
+					},
+					"frame": {
+						"x": 1591,
+						"y": 1,
+						"w": 312,
+						"h": 272
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-a/side/singing-a-side-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 119,
+						"w": 322,
+						"h": 272
+					},
+					"frame": {
+						"x": 1905,
+						"y": 1,
+						"w": 322,
+						"h": 272
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-a/side/singing-a-side-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 119,
+						"w": 322,
+						"h": 272
+					},
+					"frame": {
+						"x": 2229,
+						"y": 1,
+						"w": 322,
+						"h": 272
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-a/front/singing-a-front-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 109,
+						"w": 312,
+						"h": 282
+					},
+					"frame": {
+						"x": 2553,
+						"y": 1,
+						"w": 312,
+						"h": 282
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-a/front/singing-a-front-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 109,
+						"w": 332,
+						"h": 282
+					},
+					"frame": {
+						"x": 2867,
+						"y": 1,
+						"w": 332,
+						"h": 282
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-a/front/singing-a-front-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 109,
+						"w": 312,
+						"h": 282
+					},
+					"frame": {
+						"x": 3201,
+						"y": 1,
+						"w": 312,
+						"h": 282
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-a/side/singing-a-side-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 109,
+						"w": 322,
+						"h": 282
+					},
+					"frame": {
+						"x": 3515,
+						"y": 1,
+						"w": 322,
+						"h": 282
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-a/side/singing-a-side-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 109,
+						"w": 342,
+						"h": 282
+					},
+					"frame": {
+						"x": 1,
+						"y": 275,
+						"w": 342,
+						"h": 282
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-a/side/singing-a-side-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 109,
+						"w": 342,
+						"h": 282
+					},
+					"frame": {
+						"x": 345,
+						"y": 275,
+						"w": 342,
+						"h": 282
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-a/front/singing-a-front-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 109,
+						"w": 312,
+						"h": 282
+					},
+					"frame": {
+						"x": 689,
+						"y": 275,
+						"w": 312,
+						"h": 282
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-a/front/singing-a-front-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 109,
+						"w": 332,
+						"h": 282
+					},
+					"frame": {
+						"x": 1003,
+						"y": 275,
+						"w": 332,
+						"h": 282
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-a/front/singing-a-front-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 109,
+						"w": 312,
+						"h": 282
+					},
+					"frame": {
+						"x": 1337,
+						"y": 275,
+						"w": 312,
+						"h": 282
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-a/side/singing-a-side-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 109,
+						"w": 322,
+						"h": 282
+					},
+					"frame": {
+						"x": 1651,
+						"y": 275,
+						"w": 322,
+						"h": 282
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-a/side/singing-a-side-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 109,
+						"w": 342,
+						"h": 282
+					},
+					"frame": {
+						"x": 1975,
+						"y": 275,
+						"w": 342,
+						"h": 282
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-a/side/singing-a-side-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 109,
+						"w": 342,
+						"h": 282
+					},
+					"frame": {
+						"x": 2319,
+						"y": 285,
+						"w": 342,
+						"h": 282
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-d/front/singing-d-front-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 99,
+						"w": 302,
+						"h": 292
+					},
+					"frame": {
+						"x": 2663,
+						"y": 285,
+						"w": 302,
+						"h": 292
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-d/front/singing-d-front-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 79,
+						"y": 99,
+						"w": 292,
+						"h": 292
+					},
+					"frame": {
+						"x": 2967,
+						"y": 285,
+						"w": 292,
+						"h": 292
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-d/front/singing-d-front-0007.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 79,
+						"y": 99,
+						"w": 292,
+						"h": 292
+					},
+					"frame": {
+						"x": 3261,
+						"y": 285,
+						"w": 292,
+						"h": 292
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-e/front/singing-e-front-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 99,
+						"w": 292,
+						"h": 292
+					},
+					"frame": {
+						"x": 3555,
+						"y": 285,
+						"w": 292,
+						"h": 292
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-e/front/singing-e-front-0007.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 99,
+						"w": 292,
+						"h": 292
+					},
+					"frame": {
+						"x": 1,
+						"y": 559,
+						"w": 292,
+						"h": 292
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-d/front/singing-d-front-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 99,
+						"w": 302,
+						"h": 292
+					},
+					"frame": {
+						"x": 295,
+						"y": 559,
+						"w": 302,
+						"h": 292
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-d/front/singing-d-front-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 79,
+						"y": 99,
+						"w": 292,
+						"h": 292
+					},
+					"frame": {
+						"x": 599,
+						"y": 559,
+						"w": 292,
+						"h": 292
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-d/front/singing-d-front-0007.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 79,
+						"y": 99,
+						"w": 292,
+						"h": 292
+					},
+					"frame": {
+						"x": 893,
+						"y": 559,
+						"w": 292,
+						"h": 292
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-e/front/singing-e-front-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 99,
+						"w": 292,
+						"h": 292
+					},
+					"frame": {
+						"x": 1187,
+						"y": 559,
+						"w": 292,
+						"h": 292
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-e/front/singing-e-front-0007.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 99,
+						"w": 292,
+						"h": 292
+					},
+					"frame": {
+						"x": 1481,
+						"y": 559,
+						"w": 292,
+						"h": 292
+					}
+				},
+				{
+					"filename": "thronglet-clean/hungry/hungry-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 89,
+						"w": 302,
+						"h": 302
+					},
+					"frame": {
+						"x": 1775,
+						"y": 559,
+						"w": 302,
+						"h": 302
+					}
+				},
+				{
+					"filename": "thronglet-clean/hungry/hungry-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 89,
+						"w": 302,
+						"h": 302
+					},
+					"frame": {
+						"x": 2079,
+						"y": 569,
+						"w": 302,
+						"h": 302
+					}
+				},
+				{
+					"filename": "thronglet-clean/hungry/hungry-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 89,
+						"w": 302,
+						"h": 302
+					},
+					"frame": {
+						"x": 2383,
+						"y": 579,
+						"w": 302,
+						"h": 302
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-d/front/singing-d-front-0008.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 89,
+						"w": 292,
+						"h": 302
+					},
+					"frame": {
+						"x": 2687,
+						"y": 579,
+						"w": 292,
+						"h": 302
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-d/side/singing-d-side-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 89,
+						"w": 332,
+						"h": 302
+					},
+					"frame": {
+						"x": 2981,
+						"y": 579,
+						"w": 332,
+						"h": 302
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-d/side/singing-d-side-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 89,
+						"w": 332,
+						"h": 302
+					},
+					"frame": {
+						"x": 3315,
+						"y": 579,
+						"w": 332,
+						"h": 302
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-d/side/singing-d-side-0007.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 89,
+						"w": 332,
+						"h": 302
+					},
+					"frame": {
+						"x": 3649,
+						"y": 579,
+						"w": 332,
+						"h": 302
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-e/front/singing-e-front-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 89,
+						"w": 292,
+						"h": 302
+					},
+					"frame": {
+						"x": 1,
+						"y": 853,
+						"w": 292,
+						"h": 302
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-e/front/singing-e-front-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 89,
+						"w": 292,
+						"h": 302
+					},
+					"frame": {
+						"x": 295,
+						"y": 853,
+						"w": 292,
+						"h": 302
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-e/side/singing-e-side-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 89,
+						"w": 302,
+						"h": 302
+					},
+					"frame": {
+						"x": 589,
+						"y": 853,
+						"w": 302,
+						"h": 302
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-e/side/singing-e-side-0007.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 89,
+						"w": 302,
+						"h": 302
+					},
+					"frame": {
+						"x": 893,
+						"y": 853,
+						"w": 302,
+						"h": 302
+					}
+				},
+				{
+					"filename": "thronglet-dirty/hungry/hungry-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 89,
+						"w": 302,
+						"h": 302
+					},
+					"frame": {
+						"x": 1197,
+						"y": 853,
+						"w": 302,
+						"h": 302
+					}
+				},
+				{
+					"filename": "thronglet-dirty/hungry/hungry-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 89,
+						"w": 302,
+						"h": 302
+					},
+					"frame": {
+						"x": 1501,
+						"y": 863,
+						"w": 302,
+						"h": 302
+					}
+				},
+				{
+					"filename": "thronglet-dirty/hungry/hungry-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 89,
+						"w": 302,
+						"h": 302
+					},
+					"frame": {
+						"x": 1805,
+						"y": 873,
+						"w": 302,
+						"h": 302
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-d/front/singing-d-front-0008.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 89,
+						"w": 292,
+						"h": 302
+					},
+					"frame": {
+						"x": 2109,
+						"y": 883,
+						"w": 292,
+						"h": 302
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-d/side/singing-d-side-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 89,
+						"w": 332,
+						"h": 302
+					},
+					"frame": {
+						"x": 2403,
+						"y": 883,
+						"w": 332,
+						"h": 302
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-d/side/singing-d-side-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 89,
+						"w": 332,
+						"h": 302
+					},
+					"frame": {
+						"x": 2737,
+						"y": 883,
+						"w": 332,
+						"h": 302
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-d/side/singing-d-side-0007.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 89,
+						"w": 332,
+						"h": 302
+					},
+					"frame": {
+						"x": 3071,
+						"y": 883,
+						"w": 332,
+						"h": 302
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-e/front/singing-e-front-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 89,
+						"w": 292,
+						"h": 302
+					},
+					"frame": {
+						"x": 3405,
+						"y": 883,
+						"w": 292,
+						"h": 302
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-e/front/singing-e-front-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 89,
+						"w": 292,
+						"h": 302
+					},
+					"frame": {
+						"x": 3699,
+						"y": 883,
+						"w": 292,
+						"h": 302
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-e/side/singing-e-side-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 89,
+						"w": 302,
+						"h": 302
+					},
+					"frame": {
+						"x": 1,
+						"y": 1157,
+						"w": 302,
+						"h": 302
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-e/side/singing-e-side-0007.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 89,
+						"w": 302,
+						"h": 302
+					},
+					"frame": {
+						"x": 305,
+						"y": 1157,
+						"w": 302,
+						"h": 302
+					}
+				},
+				{
+					"filename": "thronglet-clean/happy-nod/happy-nod-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 79,
+						"w": 342,
+						"h": 312
+					},
+					"frame": {
+						"x": 609,
+						"y": 1157,
+						"w": 342,
+						"h": 312
+					}
+				},
+				{
+					"filename": "thronglet-clean/impactful-explanation/impactful-explanation-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 79,
+						"w": 342,
+						"h": 312
+					},
+					"frame": {
+						"x": 609,
+						"y": 1157,
+						"w": 342,
+						"h": 312
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-c/front/singing-c-front-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 29,
+						"y": 79,
+						"w": 302,
+						"h": 312
+					},
+					"frame": {
+						"x": 953,
+						"y": 1157,
+						"w": 302,
+						"h": 312
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-c/front/singing-c-front-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 29,
+						"y": 79,
+						"w": 302,
+						"h": 312
+					},
+					"frame": {
+						"x": 1257,
+						"y": 1167,
+						"w": 302,
+						"h": 312
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-c/front/singing-c-front-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 9,
+						"y": 79,
+						"w": 312,
+						"h": 312
+					},
+					"frame": {
+						"x": 1561,
+						"y": 1177,
+						"w": 312,
+						"h": 312
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-c/front/singing-c-front-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 9,
+						"y": 79,
+						"w": 312,
+						"h": 312
+					},
+					"frame": {
+						"x": 1875,
+						"y": 1187,
+						"w": 312,
+						"h": 312
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-c/front/singing-c-front-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 119,
+						"y": 79,
+						"w": 312,
+						"h": 312
+					},
+					"frame": {
+						"x": 2189,
+						"y": 1187,
+						"w": 312,
+						"h": 312
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-e/front/singing-e-front-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 79,
+						"w": 292,
+						"h": 312
+					},
+					"frame": {
+						"x": 2503,
+						"y": 1187,
+						"w": 292,
+						"h": 312
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-e/front/singing-e-front-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 79,
+						"w": 292,
+						"h": 312
+					},
+					"frame": {
+						"x": 2797,
+						"y": 1187,
+						"w": 292,
+						"h": 312
+					}
+				},
+				{
+					"filename": "thronglet-dirty/happy-nod/happy-nod-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 79,
+						"w": 342,
+						"h": 312
+					},
+					"frame": {
+						"x": 3091,
+						"y": 1187,
+						"w": 342,
+						"h": 312
+					}
+				},
+				{
+					"filename": "thronglet-dirty/impactful-explanation/impactful-explanation-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 79,
+						"w": 342,
+						"h": 312
+					},
+					"frame": {
+						"x": 3435,
+						"y": 1187,
+						"w": 342,
+						"h": 312
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-c/front/singing-c-front-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 29,
+						"y": 79,
+						"w": 302,
+						"h": 312
+					},
+					"frame": {
+						"x": 3779,
+						"y": 1187,
+						"w": 302,
+						"h": 312
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-c/front/singing-c-front-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 29,
+						"y": 79,
+						"w": 302,
+						"h": 312
+					},
+					"frame": {
+						"x": 1,
+						"y": 1461,
+						"w": 302,
+						"h": 312
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-e/front/singing-e-front-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 79,
+						"w": 292,
+						"h": 312
+					},
+					"frame": {
+						"x": 305,
+						"y": 1461,
+						"w": 292,
+						"h": 312
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-c/front/singing-c-front-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 9,
+						"y": 79,
+						"w": 312,
+						"h": 312
+					},
+					"frame": {
+						"x": 599,
+						"y": 1471,
+						"w": 312,
+						"h": 312
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-c/front/singing-c-front-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 9,
+						"y": 79,
+						"w": 312,
+						"h": 312
+					},
+					"frame": {
+						"x": 913,
+						"y": 1471,
+						"w": 312,
+						"h": 312
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-c/front/singing-c-front-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 119,
+						"y": 79,
+						"w": 312,
+						"h": 312
+					},
+					"frame": {
+						"x": 1227,
+						"y": 1481,
+						"w": 312,
+						"h": 312
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-e/front/singing-e-front-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 79,
+						"w": 292,
+						"h": 312
+					},
+					"frame": {
+						"x": 1541,
+						"y": 1491,
+						"w": 292,
+						"h": 312
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-c/front/singing-c-front-0007.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 119,
+						"y": 69,
+						"w": 321,
+						"h": 322
+					},
+					"frame": {
+						"x": 1835,
+						"y": 1501,
+						"w": 321,
+						"h": 322
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-c/front/singing-c-front-0008.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 119,
+						"y": 69,
+						"w": 321,
+						"h": 322
+					},
+					"frame": {
+						"x": 2158,
+						"y": 1501,
+						"w": 321,
+						"h": 322
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-c/side/singing-c-side-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 39,
+						"y": 69,
+						"w": 302,
+						"h": 322
+					},
+					"frame": {
+						"x": 2481,
+						"y": 1501,
+						"w": 302,
+						"h": 322
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-c/side/singing-c-side-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 39,
+						"y": 69,
+						"w": 302,
+						"h": 322
+					},
+					"frame": {
+						"x": 2785,
+						"y": 1501,
+						"w": 302,
+						"h": 322
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-d/front/singing-d-front-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 69,
+						"w": 302,
+						"h": 322
+					},
+					"frame": {
+						"x": 3089,
+						"y": 1501,
+						"w": 302,
+						"h": 322
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-d/front/singing-d-front-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 69,
+						"w": 302,
+						"h": 322
+					},
+					"frame": {
+						"x": 3393,
+						"y": 1501,
+						"w": 302,
+						"h": 322
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-d/front/singing-d-front-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 69,
+						"w": 312,
+						"h": 322
+					},
+					"frame": {
+						"x": 3697,
+						"y": 1501,
+						"w": 312,
+						"h": 322
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-d/side/singing-d-side-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 69,
+						"w": 312,
+						"h": 322
+					},
+					"frame": {
+						"x": 1,
+						"y": 1775,
+						"w": 312,
+						"h": 322
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-e/side/singing-e-side-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 69,
+						"w": 302,
+						"h": 322
+					},
+					"frame": {
+						"x": 315,
+						"y": 1785,
+						"w": 302,
+						"h": 322
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-e/side/singing-e-side-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 69,
+						"w": 302,
+						"h": 322
+					},
+					"frame": {
+						"x": 619,
+						"y": 1785,
+						"w": 302,
+						"h": 322
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-e/side/singing-e-side-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 69,
+						"w": 302,
+						"h": 322
+					},
+					"frame": {
+						"x": 923,
+						"y": 1785,
+						"w": 302,
+						"h": 322
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-e/side/singing-e-side-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 69,
+						"w": 302,
+						"h": 322
+					},
+					"frame": {
+						"x": 1227,
+						"y": 1795,
+						"w": 302,
+						"h": 322
+					}
+				},
+				{
+					"filename": "thronglet-clean/skeptical/skeptical-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 69,
+						"w": 302,
+						"h": 322
+					},
+					"frame": {
+						"x": 1531,
+						"y": 1805,
+						"w": 302,
+						"h": 322
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-c/front/singing-c-front-0007.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 119,
+						"y": 69,
+						"w": 321,
+						"h": 322
+					},
+					"frame": {
+						"x": 1835,
+						"y": 1825,
+						"w": 321,
+						"h": 322
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-c/front/singing-c-front-0008.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 119,
+						"y": 69,
+						"w": 321,
+						"h": 322
+					},
+					"frame": {
+						"x": 2158,
+						"y": 1825,
+						"w": 321,
+						"h": 322
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-c/side/singing-c-side-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 39,
+						"y": 69,
+						"w": 302,
+						"h": 322
+					},
+					"frame": {
+						"x": 2481,
+						"y": 1825,
+						"w": 302,
+						"h": 322
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-c/side/singing-c-side-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 39,
+						"y": 69,
+						"w": 302,
+						"h": 322
+					},
+					"frame": {
+						"x": 2785,
+						"y": 1825,
+						"w": 302,
+						"h": 322
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-d/front/singing-d-front-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 69,
+						"w": 302,
+						"h": 322
+					},
+					"frame": {
+						"x": 3089,
+						"y": 1825,
+						"w": 302,
+						"h": 322
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-d/front/singing-d-front-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 69,
+						"w": 302,
+						"h": 322
+					},
+					"frame": {
+						"x": 3393,
+						"y": 1825,
+						"w": 302,
+						"h": 322
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-d/front/singing-d-front-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 69,
+						"w": 312,
+						"h": 322
+					},
+					"frame": {
+						"x": 3697,
+						"y": 1825,
+						"w": 312,
+						"h": 322
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-d/side/singing-d-side-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 69,
+						"w": 312,
+						"h": 322
+					},
+					"frame": {
+						"x": 1,
+						"y": 2099,
+						"w": 312,
+						"h": 322
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-e/side/singing-e-side-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 69,
+						"w": 302,
+						"h": 322
+					},
+					"frame": {
+						"x": 315,
+						"y": 2109,
+						"w": 302,
+						"h": 322
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-e/side/singing-e-side-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 69,
+						"w": 302,
+						"h": 322
+					},
+					"frame": {
+						"x": 619,
+						"y": 2109,
+						"w": 302,
+						"h": 322
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-e/side/singing-e-side-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 69,
+						"w": 302,
+						"h": 322
+					},
+					"frame": {
+						"x": 923,
+						"y": 2109,
+						"w": 302,
+						"h": 322
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-e/side/singing-e-side-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 69,
+						"w": 302,
+						"h": 322
+					},
+					"frame": {
+						"x": 1227,
+						"y": 2119,
+						"w": 302,
+						"h": 322
+					}
+				},
+				{
+					"filename": "thronglet-dirty/skeptical/skeptical-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 69,
+						"w": 302,
+						"h": 322
+					},
+					"frame": {
+						"x": 1531,
+						"y": 2129,
+						"w": 302,
+						"h": 322
+					}
+				},
+				{
+					"filename": "thronglet-clean/happy-nod/happy-nod-0007.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 59,
+						"w": 322,
+						"h": 332
+					},
+					"frame": {
+						"x": 1835,
+						"y": 2149,
+						"w": 322,
+						"h": 332
+					}
+				},
+				{
+					"filename": "thronglet-clean/happy-nod/happy-nod-0009.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 59,
+						"w": 322,
+						"h": 332
+					},
+					"frame": {
+						"x": 1835,
+						"y": 2149,
+						"w": 322,
+						"h": 332
+					}
+				},
+				{
+					"filename": "thronglet-clean/happy/happy-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 99,
+						"w": 292,
+						"h": 332
+					},
+					"frame": {
+						"x": 2159,
+						"y": 2149,
+						"w": 292,
+						"h": 332
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-c/front/singing-c-front-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 59,
+						"w": 312,
+						"h": 332
+					},
+					"frame": {
+						"x": 2453,
+						"y": 2149,
+						"w": 312,
+						"h": 332
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-c/side/singing-c-side-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 89,
+						"y": 59,
+						"w": 302,
+						"h": 332
+					},
+					"frame": {
+						"x": 2767,
+						"y": 2149,
+						"w": 302,
+						"h": 332
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-c/side/singing-c-side-0007.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 89,
+						"y": 59,
+						"w": 322,
+						"h": 332
+					},
+					"frame": {
+						"x": 3071,
+						"y": 2149,
+						"w": 322,
+						"h": 332
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-c/side/singing-c-side-0008.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 89,
+						"y": 59,
+						"w": 322,
+						"h": 332
+					},
+					"frame": {
+						"x": 3395,
+						"y": 2149,
+						"w": 322,
+						"h": 332
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-d/front/singing-d-front-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 59,
+						"w": 292,
+						"h": 332
+					},
+					"frame": {
+						"x": 3719,
+						"y": 2149,
+						"w": 292,
+						"h": 332
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-d/side/singing-d-side-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 59,
+						"w": 312,
+						"h": 332
+					},
+					"frame": {
+						"x": 1,
+						"y": 2423,
+						"w": 312,
+						"h": 332
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-d/side/singing-d-side-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 59,
+						"w": 332,
+						"h": 332
+					},
+					"frame": {
+						"x": 315,
+						"y": 2433,
+						"w": 332,
+						"h": 332
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-d/side/singing-d-side-0008.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 59,
+						"w": 332,
+						"h": 332
+					},
+					"frame": {
+						"x": 649,
+						"y": 2433,
+						"w": 332,
+						"h": 332
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-e/front/singing-e-front-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 59,
+						"w": 292,
+						"h": 332
+					},
+					"frame": {
+						"x": 983,
+						"y": 2443,
+						"w": 292,
+						"h": 332
+					}
+				},
+				{
+					"filename": "thronglet-clean/skeptical/skeptical-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 59,
+						"w": 342,
+						"h": 332
+					},
+					"frame": {
+						"x": 1277,
+						"y": 2453,
+						"w": 342,
+						"h": 332
+					}
+				},
+				{
+					"filename": "thronglet-dirty/happy-nod/happy-nod-0007.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 59,
+						"w": 322,
+						"h": 332
+					},
+					"frame": {
+						"x": 1621,
+						"y": 2483,
+						"w": 322,
+						"h": 332
+					}
+				},
+				{
+					"filename": "thronglet-dirty/happy-nod/happy-nod-0009.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 59,
+						"w": 322,
+						"h": 332
+					},
+					"frame": {
+						"x": 1621,
+						"y": 2483,
+						"w": 322,
+						"h": 332
+					}
+				},
+				{
+					"filename": "thronglet-dirty/happy/happy-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 99,
+						"w": 292,
+						"h": 332
+					},
+					"frame": {
+						"x": 1945,
+						"y": 2483,
+						"w": 292,
+						"h": 332
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-c/front/singing-c-front-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 59,
+						"w": 312,
+						"h": 332
+					},
+					"frame": {
+						"x": 2239,
+						"y": 2483,
+						"w": 312,
+						"h": 332
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-c/side/singing-c-side-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 89,
+						"y": 59,
+						"w": 302,
+						"h": 332
+					},
+					"frame": {
+						"x": 2553,
+						"y": 2483,
+						"w": 302,
+						"h": 332
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-c/side/singing-c-side-0007.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 89,
+						"y": 59,
+						"w": 322,
+						"h": 332
+					},
+					"frame": {
+						"x": 2857,
+						"y": 2483,
+						"w": 322,
+						"h": 332
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-c/side/singing-c-side-0008.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 89,
+						"y": 59,
+						"w": 322,
+						"h": 332
+					},
+					"frame": {
+						"x": 3181,
+						"y": 2483,
+						"w": 322,
+						"h": 332
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-d/front/singing-d-front-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 59,
+						"w": 292,
+						"h": 332
+					},
+					"frame": {
+						"x": 3505,
+						"y": 2483,
+						"w": 292,
+						"h": 332
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-e/front/singing-e-front-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 59,
+						"w": 292,
+						"h": 332
+					},
+					"frame": {
+						"x": 3799,
+						"y": 2483,
+						"w": 292,
+						"h": 332
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-d/side/singing-d-side-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 59,
+						"w": 312,
+						"h": 332
+					},
+					"frame": {
+						"x": 1,
+						"y": 2757,
+						"w": 312,
+						"h": 332
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-d/side/singing-d-side-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 59,
+						"w": 332,
+						"h": 332
+					},
+					"frame": {
+						"x": 315,
+						"y": 2767,
+						"w": 332,
+						"h": 332
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-d/side/singing-d-side-0008.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 59,
+						"w": 332,
+						"h": 332
+					},
+					"frame": {
+						"x": 649,
+						"y": 2767,
+						"w": 332,
+						"h": 332
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-b/front/singing-b-front-0007.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 79,
+						"y": 89,
+						"w": 282,
+						"h": 342
+					},
+					"frame": {
+						"x": 983,
+						"y": 2777,
+						"w": 282,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/skeptical/skeptical-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 59,
+						"w": 342,
+						"h": 332
+					},
+					"frame": {
+						"x": 1267,
+						"y": 2787,
+						"w": 342,
+						"h": 332
+					}
+				},
+				{
+					"filename": "thronglet-clean/bored/bored-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 79,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1611,
+						"y": 2817,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/bored/bored-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 79,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1915,
+						"y": 2817,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/bored/bored-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 79,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 2219,
+						"y": 2817,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/bored/bored-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 79,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 2523,
+						"y": 2817,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/bored/bored-0007.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 79,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 2827,
+						"y": 2817,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/bored/bored-0008.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 79,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3131,
+						"y": 2817,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/deep-thoughts/deep-thoughts-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3435,
+						"y": 2817,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-a/disucssion-a-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3435,
+						"y": 2817,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-a/disucssion-a-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3435,
+						"y": 2817,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-a/disucssion-a-0007.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3435,
+						"y": 2817,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-a/disucssion-a-0010.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3435,
+						"y": 2817,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-b/disucssion-b-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3435,
+						"y": 2817,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-c/disucssion-c-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3435,
+						"y": 2817,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/happy-nod/happy-nod-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3435,
+						"y": 2817,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/impactful-explanation/impactful-explanation-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3435,
+						"y": 2817,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-a/side/singing-a-side-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3435,
+						"y": 2817,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/skeptical/skeptical-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3435,
+						"y": 2817,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/walk/walk-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3435,
+						"y": 2817,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-a/disucssion-a-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3739,
+						"y": 2817,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-a/disucssion-a-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3739,
+						"y": 2817,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-a/disucssion-a-0008.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3739,
+						"y": 2817,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-a/disucssion-a-0011.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3739,
+						"y": 2817,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-a/disucssion-a-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1,
+						"y": 3091,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-a/disucssion-a-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1,
+						"y": 3091,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-a/disucssion-a-0009.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1,
+						"y": 3091,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-a/disucssion-a-0012.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1,
+						"y": 3091,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-b/disucssion-b-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 305,
+						"y": 3101,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-b/disucssion-b-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 305,
+						"y": 3101,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-b/disucssion-b-0008.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 305,
+						"y": 3101,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-b/disucssion-b-0011.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 305,
+						"y": 3101,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-b/disucssion-b-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 609,
+						"y": 3101,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-b/disucssion-b-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 609,
+						"y": 3101,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-b/disucssion-b-0009.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 609,
+						"y": 3101,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-b/disucssion-b-0012.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 609,
+						"y": 3101,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-b/disucssion-b-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 913,
+						"y": 3121,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-b/disucssion-b-0007.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 913,
+						"y": 3121,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-b/disucssion-b-0010.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 913,
+						"y": 3121,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-b/disucssion-b-0013.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 913,
+						"y": 3121,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-c/disucssion-c-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1217,
+						"y": 3121,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-c/disucssion-c-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1217,
+						"y": 3121,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-c/disucssion-c-0008.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1217,
+						"y": 3121,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-c/disucssion-c-0011.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1217,
+						"y": 3121,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-c/disucssion-c-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1521,
+						"y": 3161,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-c/disucssion-c-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1521,
+						"y": 3161,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-c/disucssion-c-0009.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1521,
+						"y": 3161,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-c/disucssion-c-0012.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1521,
+						"y": 3161,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-c/disucssion-c-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1825,
+						"y": 3161,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-c/disucssion-c-0007.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1825,
+						"y": 3161,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-c/disucssion-c-0010.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1825,
+						"y": 3161,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/discussion-c/disucssion-c-0013.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1825,
+						"y": 3161,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/eating/eating-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 2129,
+						"y": 3161,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/eating/eating-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 2433,
+						"y": 3161,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/happy-nod/happy-nod-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 49,
+						"w": 322,
+						"h": 342
+					},
+					"frame": {
+						"x": 2737,
+						"y": 3161,
+						"w": 322,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/impactful-explanation/impactful-explanation-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 49,
+						"w": 322,
+						"h": 342
+					},
+					"frame": {
+						"x": 2737,
+						"y": 3161,
+						"w": 322,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/happy-nod/happy-nod-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3061,
+						"y": 3161,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/happy-nod/happy-nod-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3061,
+						"y": 3161,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/happy-nod/happy-nod-0010.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3061,
+						"y": 3161,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/happy-nod/happy-nod-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3365,
+						"y": 3161,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/happy/happy-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 89,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3669,
+						"y": 3161,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-a/front/singing-a-front-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1,
+						"y": 3435,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/walk/walk-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1,
+						"y": 3435,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/happy/happy-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 19,
+						"y": 59,
+						"w": 382,
+						"h": 342
+					},
+					"frame": {
+						"x": 305,
+						"y": 3445,
+						"w": 382,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/happy/happy-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 19,
+						"y": 29,
+						"w": 392,
+						"h": 342
+					},
+					"frame": {
+						"x": 689,
+						"y": 3465,
+						"w": 392,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-b/front/singing-b-front-0008.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 79,
+						"y": 89,
+						"w": 282,
+						"h": 342
+					},
+					"frame": {
+						"x": 1083,
+						"y": 3465,
+						"w": 282,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-b/side/singing-b-side-0007.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 89,
+						"w": 292,
+						"h": 342
+					},
+					"frame": {
+						"x": 1367,
+						"y": 3505,
+						"w": 292,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-b/side/singing-b-side-0008.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 89,
+						"w": 292,
+						"h": 342
+					},
+					"frame": {
+						"x": 1661,
+						"y": 3505,
+						"w": 292,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-c/side/singing-c-side-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1955,
+						"y": 3505,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-d/side/singing-d-side-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1955,
+						"y": 3505,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-c/side/singing-c-side-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 49,
+						"w": 282,
+						"h": 342
+					},
+					"frame": {
+						"x": 2259,
+						"y": 3505,
+						"w": 282,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-c/side/singing-c-side-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 49,
+						"w": 282,
+						"h": 342
+					},
+					"frame": {
+						"x": 2543,
+						"y": 3505,
+						"w": 282,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-e/side/singing-e-side-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 2827,
+						"y": 3505,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/walk/walk-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3131,
+						"y": 3505,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/walk/walk-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3435,
+						"y": 3505,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/walk/walk-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3739,
+						"y": 3505,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/bored/bored-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 79,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1,
+						"y": 3779,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/bored/bored-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 79,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 305,
+						"y": 3789,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/bored/bored-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 79,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 609,
+						"y": 3809,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/bored/bored-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 79,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 913,
+						"y": 3809,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/bored/bored-0007.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 79,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1217,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/bored/bored-0008.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 79,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1521,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/deep-thoughts/deep-thoughts-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1825,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-a/disucssion-a-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1825,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-a/disucssion-a-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1825,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-a/disucssion-a-0007.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1825,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-a/disucssion-a-0010.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1825,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-b/disucssion-b-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1825,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-c/disucssion-c-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1825,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/happy-nod/happy-nod-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1825,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/skeptical/skeptical-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1825,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-a/disucssion-a-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 2129,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-a/disucssion-a-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 2129,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-a/disucssion-a-0008.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 2129,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-a/disucssion-a-0011.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 2129,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-a/disucssion-a-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 2433,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-a/disucssion-a-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 2433,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-a/disucssion-a-0009.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 2433,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-a/disucssion-a-0012.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 2433,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-b/disucssion-b-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 2737,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-b/disucssion-b-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 2737,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-b/disucssion-b-0008.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 2737,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-b/disucssion-b-0011.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 2737,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-b/disucssion-b-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3041,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-b/disucssion-b-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3041,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-b/disucssion-b-0009.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3041,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-b/disucssion-b-0012.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3041,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-b/disucssion-b-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3345,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-b/disucssion-b-0007.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3345,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-b/disucssion-b-0010.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3345,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-b/disucssion-b-0013.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3345,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-c/disucssion-c-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3649,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-c/disucssion-c-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3649,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-c/disucssion-c-0008.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3649,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-c/disucssion-c-0011.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3649,
+						"y": 3849,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-c/disucssion-c-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1,
+						"y": 4123,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-c/disucssion-c-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1,
+						"y": 4123,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-c/disucssion-c-0009.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1,
+						"y": 4123,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-c/disucssion-c-0012.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1,
+						"y": 4123,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-c/disucssion-c-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 305,
+						"y": 4133,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-c/disucssion-c-0007.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 305,
+						"y": 4133,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-c/disucssion-c-0010.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 305,
+						"y": 4133,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/discussion-c/disucssion-c-0013.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 305,
+						"y": 4133,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/eating/eating-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 609,
+						"y": 4153,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/eating/eating-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 913,
+						"y": 4153,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/happy-nod/happy-nod-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 49,
+						"w": 322,
+						"h": 342
+					},
+					"frame": {
+						"x": 1217,
+						"y": 4193,
+						"w": 322,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/happy-nod/happy-nod-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1541,
+						"y": 4193,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/happy-nod/happy-nod-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1541,
+						"y": 4193,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/happy-nod/happy-nod-0010.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1541,
+						"y": 4193,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/happy-nod/happy-nod-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1845,
+						"y": 4193,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/happy/happy-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 89,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 2149,
+						"y": 4193,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/happy/happy-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 19,
+						"y": 59,
+						"w": 382,
+						"h": 342
+					},
+					"frame": {
+						"x": 2453,
+						"y": 4193,
+						"w": 382,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/happy/happy-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 19,
+						"y": 29,
+						"w": 392,
+						"h": 342
+					},
+					"frame": {
+						"x": 2837,
+						"y": 4193,
+						"w": 392,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/impactful-explanation/impactful-explanation-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3231,
+						"y": 4193,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-a/side/singing-a-side-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3231,
+						"y": 4193,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/impactful-explanation/impactful-explanation-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 49,
+						"w": 322,
+						"h": 342
+					},
+					"frame": {
+						"x": 3535,
+						"y": 4193,
+						"w": 322,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-a/front/singing-a-front-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1,
+						"y": 4467,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-b/front/singing-b-front-0007.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 79,
+						"y": 89,
+						"w": 282,
+						"h": 342
+					},
+					"frame": {
+						"x": 305,
+						"y": 4477,
+						"w": 282,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-b/front/singing-b-front-0008.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 79,
+						"y": 89,
+						"w": 282,
+						"h": 342
+					},
+					"frame": {
+						"x": 589,
+						"y": 4497,
+						"w": 282,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-b/side/singing-b-side-0007.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 89,
+						"w": 292,
+						"h": 342
+					},
+					"frame": {
+						"x": 873,
+						"y": 4497,
+						"w": 292,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-b/side/singing-b-side-0008.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 89,
+						"w": 292,
+						"h": 342
+					},
+					"frame": {
+						"x": 1167,
+						"y": 4537,
+						"w": 292,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-c/side/singing-c-side-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1461,
+						"y": 4537,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-d/side/singing-d-side-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1461,
+						"y": 4537,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-c/side/singing-c-side-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 49,
+						"w": 282,
+						"h": 342
+					},
+					"frame": {
+						"x": 1765,
+						"y": 4537,
+						"w": 282,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-c/side/singing-c-side-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 49,
+						"w": 282,
+						"h": 342
+					},
+					"frame": {
+						"x": 2049,
+						"y": 4537,
+						"w": 282,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-e/side/singing-e-side-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 2333,
+						"y": 4537,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/walk/walk-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 2637,
+						"y": 4537,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/walk/walk-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 2941,
+						"y": 4537,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/walk/walk-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3245,
+						"y": 4537,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/walk/walk-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 3549,
+						"y": 4537,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/walk/walk-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 1,
+						"y": 4811,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/cleaning/cleaning-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 322,
+						"h": 343
+					},
+					"frame": {
+						"x": 305,
+						"y": 4841,
+						"w": 322,
+						"h": 343
+					}
+				},
+				{
+					"filename": "thronglet-dirty/cleaning/cleaning-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 49,
+						"w": 322,
+						"h": 343
+					},
+					"frame": {
+						"x": 629,
+						"y": 4841,
+						"w": 322,
+						"h": 343
+					}
+				},
+				{
+					"filename": "thronglet-clean/cleaning/cleaning-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 60,
+						"y": 49,
+						"w": 320,
+						"h": 346
+					},
+					"frame": {
+						"x": 953,
+						"y": 4881,
+						"w": 320,
+						"h": 346
+					}
+				},
+				{
+					"filename": "thronglet-dirty/cleaning/cleaning-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 60,
+						"y": 49,
+						"w": 320,
+						"h": 346
+					},
+					"frame": {
+						"x": 1275,
+						"y": 4881,
+						"w": 320,
+						"h": 346
+					}
+				},
+				{
+					"filename": "thronglet-clean/cleaning/cleaning-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 13,
+						"y": 49,
+						"w": 411,
+						"h": 350
+					},
+					"frame": {
+						"x": 1597,
+						"y": 4881,
+						"w": 411,
+						"h": 350
+					}
+				},
+				{
+					"filename": "thronglet-dirty/cleaning/cleaning-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 13,
+						"y": 49,
+						"w": 411,
+						"h": 350
+					},
+					"frame": {
+						"x": 2010,
+						"y": 4881,
+						"w": 411,
+						"h": 350
+					}
+				},
+				{
+					"filename": "thronglet-clean/bored/bored-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 79,
+						"y": 49,
+						"w": 302,
+						"h": 352
+					},
+					"frame": {
+						"x": 2423,
+						"y": 4881,
+						"w": 302,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-clean/cleaning/cleaning-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 49,
+						"w": 401,
+						"h": 352
+					},
+					"frame": {
+						"x": 2727,
+						"y": 4881,
+						"w": 401,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-clean/deep-thoughts/deep-thoughts-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 39,
+						"w": 342,
+						"h": 352
+					},
+					"frame": {
+						"x": 3130,
+						"y": 4881,
+						"w": 342,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-clean/deep-thoughts/deep-thoughts-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 39,
+						"w": 342,
+						"h": 352
+					},
+					"frame": {
+						"x": 3130,
+						"y": 4881,
+						"w": 342,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-clean/deep-thoughts/deep-thoughts-0008.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 39,
+						"w": 342,
+						"h": 352
+					},
+					"frame": {
+						"x": 3130,
+						"y": 4881,
+						"w": 342,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-clean/deep-thoughts/deep-thoughts-0011.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 39,
+						"w": 342,
+						"h": 352
+					},
+					"frame": {
+						"x": 3130,
+						"y": 4881,
+						"w": 342,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-clean/deep-thoughts/deep-thoughts-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 39,
+						"w": 342,
+						"h": 352
+					},
+					"frame": {
+						"x": 3474,
+						"y": 4881,
+						"w": 342,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-clean/deep-thoughts/deep-thoughts-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 39,
+						"w": 342,
+						"h": 352
+					},
+					"frame": {
+						"x": 3474,
+						"y": 4881,
+						"w": 342,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-clean/deep-thoughts/deep-thoughts-0009.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 39,
+						"w": 342,
+						"h": 352
+					},
+					"frame": {
+						"x": 3474,
+						"y": 4881,
+						"w": 342,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-clean/deep-thoughts/deep-thoughts-0012.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 39,
+						"w": 342,
+						"h": 352
+					},
+					"frame": {
+						"x": 3474,
+						"y": 4881,
+						"w": 342,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-dirty/bored/bored-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 79,
+						"y": 49,
+						"w": 302,
+						"h": 352
+					},
+					"frame": {
+						"x": 1,
+						"y": 5155,
+						"w": 302,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-clean/deep-thoughts/deep-thoughts-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 39,
+						"w": 342,
+						"h": 352
+					},
+					"frame": {
+						"x": 305,
+						"y": 5186,
+						"w": 342,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-clean/deep-thoughts/deep-thoughts-0007.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 39,
+						"w": 342,
+						"h": 352
+					},
+					"frame": {
+						"x": 305,
+						"y": 5186,
+						"w": 342,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-clean/deep-thoughts/deep-thoughts-0010.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 39,
+						"w": 342,
+						"h": 352
+					},
+					"frame": {
+						"x": 305,
+						"y": 5186,
+						"w": 342,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-clean/deep-thoughts/deep-thoughts-0013.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 39,
+						"w": 342,
+						"h": 352
+					},
+					"frame": {
+						"x": 305,
+						"y": 5186,
+						"w": 342,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-clean/bored/bored-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 79,
+						"y": 49,
+						"w": 302,
+						"h": 362
+					},
+					"frame": {
+						"x": 649,
+						"y": 5186,
+						"w": 302,
+						"h": 362
+					}
+				},
+				{
+					"filename": "thronglet-clean/happy-nod/happy-nod-0008.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 39,
+						"w": 322,
+						"h": 352
+					},
+					"frame": {
+						"x": 953,
+						"y": 5229,
+						"w": 322,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-b/front/singing-b-front-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 79,
+						"w": 312,
+						"h": 352
+					},
+					"frame": {
+						"x": 1277,
+						"y": 5229,
+						"w": 312,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-clean/happy/happy-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 19,
+						"y": 19,
+						"w": 392,
+						"h": 352
+					},
+					"frame": {
+						"x": 1591,
+						"y": 5233,
+						"w": 392,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-b/side/singing-b-side-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 79,
+						"w": 322,
+						"h": 352
+					},
+					"frame": {
+						"x": 1985,
+						"y": 5233,
+						"w": 322,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-clean/skeptical/skeptical-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 39,
+						"w": 342,
+						"h": 352
+					},
+					"frame": {
+						"x": 2309,
+						"y": 5235,
+						"w": 342,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-dirty/cleaning/cleaning-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 23,
+						"y": 49,
+						"w": 401,
+						"h": 352
+					},
+					"frame": {
+						"x": 2653,
+						"y": 5235,
+						"w": 401,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-dirty/deep-thoughts/deep-thoughts-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 39,
+						"w": 342,
+						"h": 352
+					},
+					"frame": {
+						"x": 3056,
+						"y": 5235,
+						"w": 342,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-dirty/deep-thoughts/deep-thoughts-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 39,
+						"w": 342,
+						"h": 352
+					},
+					"frame": {
+						"x": 3056,
+						"y": 5235,
+						"w": 342,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-dirty/deep-thoughts/deep-thoughts-0008.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 39,
+						"w": 342,
+						"h": 352
+					},
+					"frame": {
+						"x": 3056,
+						"y": 5235,
+						"w": 342,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-dirty/deep-thoughts/deep-thoughts-0011.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 39,
+						"w": 342,
+						"h": 352
+					},
+					"frame": {
+						"x": 3056,
+						"y": 5235,
+						"w": 342,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-dirty/deep-thoughts/deep-thoughts-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 39,
+						"w": 342,
+						"h": 352
+					},
+					"frame": {
+						"x": 3400,
+						"y": 5235,
+						"w": 342,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-dirty/deep-thoughts/deep-thoughts-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 39,
+						"w": 342,
+						"h": 352
+					},
+					"frame": {
+						"x": 3400,
+						"y": 5235,
+						"w": 342,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-dirty/deep-thoughts/deep-thoughts-0009.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 39,
+						"w": 342,
+						"h": 352
+					},
+					"frame": {
+						"x": 3400,
+						"y": 5235,
+						"w": 342,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-dirty/deep-thoughts/deep-thoughts-0012.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 39,
+						"w": 342,
+						"h": 352
+					},
+					"frame": {
+						"x": 3400,
+						"y": 5235,
+						"w": 342,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-dirty/deep-thoughts/deep-thoughts-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 39,
+						"w": 342,
+						"h": 352
+					},
+					"frame": {
+						"x": 3744,
+						"y": 5235,
+						"w": 342,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-dirty/deep-thoughts/deep-thoughts-0007.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 39,
+						"w": 342,
+						"h": 352
+					},
+					"frame": {
+						"x": 3744,
+						"y": 5235,
+						"w": 342,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-dirty/deep-thoughts/deep-thoughts-0010.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 39,
+						"w": 342,
+						"h": 352
+					},
+					"frame": {
+						"x": 3744,
+						"y": 5235,
+						"w": 342,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-dirty/deep-thoughts/deep-thoughts-0013.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 39,
+						"w": 342,
+						"h": 352
+					},
+					"frame": {
+						"x": 3744,
+						"y": 5235,
+						"w": 342,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-dirty/bored/bored-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 79,
+						"y": 49,
+						"w": 302,
+						"h": 362
+					},
+					"frame": {
+						"x": 1,
+						"y": 5509,
+						"w": 302,
+						"h": 362
+					}
+				},
+				{
+					"filename": "thronglet-dirty/happy-nod/happy-nod-0008.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 39,
+						"w": 322,
+						"h": 352
+					},
+					"frame": {
+						"x": 305,
+						"y": 5540,
+						"w": 322,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-b/front/singing-b-front-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 79,
+						"w": 312,
+						"h": 352
+					},
+					"frame": {
+						"x": 629,
+						"y": 5550,
+						"w": 312,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-dirty/happy/happy-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 19,
+						"y": 19,
+						"w": 392,
+						"h": 352
+					},
+					"frame": {
+						"x": 943,
+						"y": 5583,
+						"w": 392,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-b/side/singing-b-side-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 79,
+						"w": 322,
+						"h": 352
+					},
+					"frame": {
+						"x": 1337,
+						"y": 5587,
+						"w": 322,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-dirty/skeptical/skeptical-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 39,
+						"w": 342,
+						"h": 352
+					},
+					"frame": {
+						"x": 1661,
+						"y": 5587,
+						"w": 342,
+						"h": 352
+					}
+				},
+				{
+					"filename": "thronglet-clean/walk/walk-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 29,
+						"w": 332,
+						"h": 362
+					},
+					"frame": {
+						"x": 2005,
+						"y": 5589,
+						"w": 332,
+						"h": 362
+					}
+				},
+				{
+					"filename": "thronglet-dirty/walk/walk-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 59,
+						"y": 29,
+						"w": 332,
+						"h": 362
+					},
+					"frame": {
+						"x": 2339,
+						"y": 5589,
+						"w": 332,
+						"h": 362
+					}
+				},
+				{
+					"filename": "thronglet-clean/impactful-explanation/impactful-explanation-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 2673,
+						"y": 5589,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-clean/impactful-explanation/impactful-explanation-0007.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 2673,
+						"y": 5589,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-clean/impactful-explanation/impactful-explanation-0010.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 2673,
+						"y": 5589,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-clean/impactful-explanation/impactful-explanation-0013.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 2673,
+						"y": 5589,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-clean/impactful-explanation/impactful-explanation-0016.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 2673,
+						"y": 5589,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-clean/impactful-explanation/impactful-explanation-0019.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 2673,
+						"y": 5589,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-clean/impactful-explanation/impactful-explanation-0022.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 2673,
+						"y": 5589,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-clean/impactful-explanation/impactful-explanation-0025.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 2673,
+						"y": 5589,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-clean/impactful-explanation/impactful-explanation-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 3017,
+						"y": 5589,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-clean/impactful-explanation/impactful-explanation-0008.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 3017,
+						"y": 5589,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-clean/impactful-explanation/impactful-explanation-0011.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 3017,
+						"y": 5589,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-clean/impactful-explanation/impactful-explanation-0014.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 3017,
+						"y": 5589,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-clean/impactful-explanation/impactful-explanation-0017.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 3017,
+						"y": 5589,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-clean/impactful-explanation/impactful-explanation-0020.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 3017,
+						"y": 5589,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-clean/impactful-explanation/impactful-explanation-0023.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 3017,
+						"y": 5589,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-clean/impactful-explanation/impactful-explanation-0026.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 3017,
+						"y": 5589,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-clean/impactful-explanation/impactful-explanation-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 3361,
+						"y": 5589,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-clean/impactful-explanation/impactful-explanation-0009.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 3361,
+						"y": 5589,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-clean/impactful-explanation/impactful-explanation-0012.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 3361,
+						"y": 5589,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-clean/impactful-explanation/impactful-explanation-0015.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 3361,
+						"y": 5589,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-clean/impactful-explanation/impactful-explanation-0018.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 3361,
+						"y": 5589,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-clean/impactful-explanation/impactful-explanation-0021.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 3361,
+						"y": 5589,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-clean/impactful-explanation/impactful-explanation-0024.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 3361,
+						"y": 5589,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-clean/impactful-explanation/impactful-explanation-0027.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 3361,
+						"y": 5589,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-dirty/impactful-explanation/impactful-explanation-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 3705,
+						"y": 5589,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-dirty/impactful-explanation/impactful-explanation-0007.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 3705,
+						"y": 5589,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-dirty/impactful-explanation/impactful-explanation-0010.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 3705,
+						"y": 5589,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-dirty/impactful-explanation/impactful-explanation-0013.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 3705,
+						"y": 5589,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-dirty/impactful-explanation/impactful-explanation-0016.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 3705,
+						"y": 5589,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-dirty/impactful-explanation/impactful-explanation-0019.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 3705,
+						"y": 5589,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-dirty/impactful-explanation/impactful-explanation-0022.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 3705,
+						"y": 5589,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-dirty/impactful-explanation/impactful-explanation-0025.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 3705,
+						"y": 5589,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-dirty/impactful-explanation/impactful-explanation-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 1,
+						"y": 5894,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-dirty/impactful-explanation/impactful-explanation-0008.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 1,
+						"y": 5894,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-dirty/impactful-explanation/impactful-explanation-0011.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 1,
+						"y": 5894,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-dirty/impactful-explanation/impactful-explanation-0014.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 1,
+						"y": 5894,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-dirty/impactful-explanation/impactful-explanation-0017.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 1,
+						"y": 5894,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-dirty/impactful-explanation/impactful-explanation-0020.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 1,
+						"y": 5894,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-dirty/impactful-explanation/impactful-explanation-0023.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 1,
+						"y": 5894,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-dirty/impactful-explanation/impactful-explanation-0026.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 1,
+						"y": 5894,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-dirty/impactful-explanation/impactful-explanation-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 345,
+						"y": 5904,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-dirty/impactful-explanation/impactful-explanation-0009.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 345,
+						"y": 5904,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-dirty/impactful-explanation/impactful-explanation-0012.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 345,
+						"y": 5904,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-dirty/impactful-explanation/impactful-explanation-0015.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 345,
+						"y": 5904,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-dirty/impactful-explanation/impactful-explanation-0018.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 345,
+						"y": 5904,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-dirty/impactful-explanation/impactful-explanation-0021.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 345,
+						"y": 5904,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-dirty/impactful-explanation/impactful-explanation-0024.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 345,
+						"y": 5904,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-dirty/impactful-explanation/impactful-explanation-0027.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 440
+					},
+					"spriteSourceSize": {
+						"x": 49,
+						"y": 19,
+						"w": 342,
+						"h": 372
+					},
+					"frame": {
+						"x": 345,
+						"y": 5904,
+						"w": 342,
+						"h": 372
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-b/front/singing-b-front-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 19,
+						"y": 49,
+						"w": 362,
+						"h": 382
+					},
+					"frame": {
+						"x": 689,
+						"y": 5937,
+						"w": 362,
+						"h": 382
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-b/front/singing-b-front-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 19,
+						"y": 49,
+						"w": 362,
+						"h": 382
+					},
+					"frame": {
+						"x": 1053,
+						"y": 5941,
+						"w": 362,
+						"h": 382
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-b/side/singing-b-side-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 9,
+						"y": 49,
+						"w": 382,
+						"h": 382
+					},
+					"frame": {
+						"x": 1417,
+						"y": 5941,
+						"w": 382,
+						"h": 382
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-b/side/singing-b-side-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 9,
+						"y": 49,
+						"w": 392,
+						"h": 382
+					},
+					"frame": {
+						"x": 1801,
+						"y": 5953,
+						"w": 392,
+						"h": 382
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-b/front/singing-b-front-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 19,
+						"y": 49,
+						"w": 362,
+						"h": 382
+					},
+					"frame": {
+						"x": 2195,
+						"y": 5953,
+						"w": 362,
+						"h": 382
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-b/front/singing-b-front-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 19,
+						"y": 49,
+						"w": 362,
+						"h": 382
+					},
+					"frame": {
+						"x": 2559,
+						"y": 5963,
+						"w": 362,
+						"h": 382
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-b/side/singing-b-side-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 9,
+						"y": 49,
+						"w": 382,
+						"h": 382
+					},
+					"frame": {
+						"x": 2923,
+						"y": 5963,
+						"w": 382,
+						"h": 382
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-b/side/singing-b-side-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 9,
+						"y": 49,
+						"w": 392,
+						"h": 382
+					},
+					"frame": {
+						"x": 3307,
+						"y": 5963,
+						"w": 392,
+						"h": 382
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-b/front/singing-b-front-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 29,
+						"y": 29,
+						"w": 332,
+						"h": 402
+					},
+					"frame": {
+						"x": 3701,
+						"y": 5963,
+						"w": 332,
+						"h": 402
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-b/side/singing-b-side-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 29,
+						"y": 29,
+						"w": 342,
+						"h": 402
+					},
+					"frame": {
+						"x": 1,
+						"y": 6268,
+						"w": 342,
+						"h": 402
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-b/front/singing-b-front-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 29,
+						"y": 29,
+						"w": 332,
+						"h": 402
+					},
+					"frame": {
+						"x": 345,
+						"y": 6278,
+						"w": 332,
+						"h": 402
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-b/side/singing-b-side-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 29,
+						"y": 29,
+						"w": 342,
+						"h": 402
+					},
+					"frame": {
+						"x": 679,
+						"y": 6321,
+						"w": 342,
+						"h": 402
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-b/front/singing-b-front-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 9,
+						"y": 9,
+						"w": 362,
+						"h": 422
+					},
+					"frame": {
+						"x": 1023,
+						"y": 6325,
+						"w": 362,
+						"h": 422
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-b/side/singing-b-side-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 9,
+						"y": 9,
+						"w": 392,
+						"h": 422
+					},
+					"frame": {
+						"x": 1387,
+						"y": 6325,
+						"w": 392,
+						"h": 422
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-b/front/singing-b-front-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 9,
+						"y": 9,
+						"w": 362,
+						"h": 422
+					},
+					"frame": {
+						"x": 1781,
+						"y": 6337,
+						"w": 362,
+						"h": 422
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-b/side/singing-b-side-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 9,
+						"y": 9,
+						"w": 392,
+						"h": 422
+					},
+					"frame": {
+						"x": 2145,
+						"y": 6337,
+						"w": 392,
+						"h": 422
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-b/front/singing-b-front-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 19,
+						"y": 0,
+						"w": 352,
+						"h": 431
+					},
+					"frame": {
+						"x": 2539,
+						"y": 6347,
+						"w": 352,
+						"h": 431
+					}
+				},
+				{
+					"filename": "thronglet-clean/singing-b/side/singing-b-side-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 9,
+						"y": 0,
+						"w": 392,
+						"h": 431
+					},
+					"frame": {
+						"x": 2893,
+						"y": 6347,
+						"w": 392,
+						"h": 431
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-b/front/singing-b-front-0005.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 19,
+						"y": 0,
+						"w": 352,
+						"h": 431
+					},
+					"frame": {
+						"x": 3287,
+						"y": 6347,
+						"w": 352,
+						"h": 431
+					}
+				},
+				{
+					"filename": "thronglet-dirty/singing-b/side/singing-b-side-0004.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 9,
+						"y": 0,
+						"w": 392,
+						"h": 431
+					},
+					"frame": {
+						"x": 3641,
+						"y": 6367,
+						"w": 392,
+						"h": 431
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"app": "https://www.codeandweb.com/texturepacker",
+		"version": "3.0",
+		"smartupdate": "$TexturePacker:SmartUpdate:8080606c7a435f031bf8f3e1bb876017:1a173efa51e508f4eb8a193e0add0ab1:84560a00d54cef3689b22300339a3244$"
+	}
+}
