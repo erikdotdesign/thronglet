@@ -80,9 +80,9 @@
         <key>maxTextureSize</key>
         <QSize>
             <key>width</key>
-            <int>2048</int>
+            <int>16384</int>
             <key>height</key>
-            <int>2048</int>
+            <int>16384</int>
         </QSize>
         <key>fixedTextureSize</key>
         <QSize>
@@ -128,7 +128,7 @@
             </struct>
         </map>
         <key>multiPackMode</key>
-        <enum type="SettingsBase::MultiPackMode">MultiPackAuto</enum>
+        <enum type="SettingsBase::MultiPackMode">MultiPackOff</enum>
         <key>forceIdenticalLayout</key>
         <false/>
         <key>outputFormat</key>
@@ -185,21 +185,58 @@
             <key type="filename">thronglet-clean/cleaning/cleaning-0002.png</key>
             <key type="filename">thronglet-clean/cleaning/cleaning-0003.png</key>
             <key type="filename">thronglet-clean/cleaning/cleaning-0004.png</key>
+            <key type="filename">thronglet-clean/dead/dead-0001.png</key>
             <key type="filename">thronglet-clean/deep-thoughts/deep-thoughts-0001.png</key>
             <key type="filename">thronglet-clean/deep-thoughts/deep-thoughts-0002.png</key>
             <key type="filename">thronglet-clean/deep-thoughts/deep-thoughts-0003.png</key>
             <key type="filename">thronglet-clean/deep-thoughts/deep-thoughts-0004.png</key>
+            <key type="filename">thronglet-clean/deep-thoughts/deep-thoughts-0005.png</key>
+            <key type="filename">thronglet-clean/deep-thoughts/deep-thoughts-0006.png</key>
+            <key type="filename">thronglet-clean/deep-thoughts/deep-thoughts-0007.png</key>
+            <key type="filename">thronglet-clean/deep-thoughts/deep-thoughts-0008.png</key>
+            <key type="filename">thronglet-clean/deep-thoughts/deep-thoughts-0009.png</key>
+            <key type="filename">thronglet-clean/deep-thoughts/deep-thoughts-0010.png</key>
+            <key type="filename">thronglet-clean/deep-thoughts/deep-thoughts-0011.png</key>
+            <key type="filename">thronglet-clean/deep-thoughts/deep-thoughts-0012.png</key>
+            <key type="filename">thronglet-clean/deep-thoughts/deep-thoughts-0013.png</key>
             <key type="filename">thronglet-clean/discussion-a/disucssion-a-0001.png</key>
             <key type="filename">thronglet-clean/discussion-a/disucssion-a-0002.png</key>
             <key type="filename">thronglet-clean/discussion-a/disucssion-a-0003.png</key>
+            <key type="filename">thronglet-clean/discussion-a/disucssion-a-0004.png</key>
+            <key type="filename">thronglet-clean/discussion-a/disucssion-a-0005.png</key>
+            <key type="filename">thronglet-clean/discussion-a/disucssion-a-0006.png</key>
+            <key type="filename">thronglet-clean/discussion-a/disucssion-a-0007.png</key>
+            <key type="filename">thronglet-clean/discussion-a/disucssion-a-0008.png</key>
+            <key type="filename">thronglet-clean/discussion-a/disucssion-a-0009.png</key>
+            <key type="filename">thronglet-clean/discussion-a/disucssion-a-0010.png</key>
+            <key type="filename">thronglet-clean/discussion-a/disucssion-a-0011.png</key>
+            <key type="filename">thronglet-clean/discussion-a/disucssion-a-0012.png</key>
             <key type="filename">thronglet-clean/discussion-b/disucssion-b-0001.png</key>
             <key type="filename">thronglet-clean/discussion-b/disucssion-b-0002.png</key>
             <key type="filename">thronglet-clean/discussion-b/disucssion-b-0003.png</key>
             <key type="filename">thronglet-clean/discussion-b/disucssion-b-0004.png</key>
+            <key type="filename">thronglet-clean/discussion-b/disucssion-b-0005.png</key>
+            <key type="filename">thronglet-clean/discussion-b/disucssion-b-0006.png</key>
+            <key type="filename">thronglet-clean/discussion-b/disucssion-b-0007.png</key>
+            <key type="filename">thronglet-clean/discussion-b/disucssion-b-0008.png</key>
+            <key type="filename">thronglet-clean/discussion-b/disucssion-b-0009.png</key>
+            <key type="filename">thronglet-clean/discussion-b/disucssion-b-0010.png</key>
+            <key type="filename">thronglet-clean/discussion-b/disucssion-b-0011.png</key>
+            <key type="filename">thronglet-clean/discussion-b/disucssion-b-0012.png</key>
+            <key type="filename">thronglet-clean/discussion-b/disucssion-b-0013.png</key>
             <key type="filename">thronglet-clean/discussion-c/disucssion-c-0001.png</key>
             <key type="filename">thronglet-clean/discussion-c/disucssion-c-0002.png</key>
             <key type="filename">thronglet-clean/discussion-c/disucssion-c-0003.png</key>
             <key type="filename">thronglet-clean/discussion-c/disucssion-c-0004.png</key>
+            <key type="filename">thronglet-clean/discussion-c/disucssion-c-0005.png</key>
+            <key type="filename">thronglet-clean/discussion-c/disucssion-c-0006.png</key>
+            <key type="filename">thronglet-clean/discussion-c/disucssion-c-0007.png</key>
+            <key type="filename">thronglet-clean/discussion-c/disucssion-c-0008.png</key>
+            <key type="filename">thronglet-clean/discussion-c/disucssion-c-0009.png</key>
+            <key type="filename">thronglet-clean/discussion-c/disucssion-c-0010.png</key>
+            <key type="filename">thronglet-clean/discussion-c/disucssion-c-0011.png</key>
+            <key type="filename">thronglet-clean/discussion-c/disucssion-c-0012.png</key>
+            <key type="filename">thronglet-clean/discussion-c/disucssion-c-0013.png</key>
             <key type="filename">thronglet-clean/eating/eating-0001.png</key>
             <key type="filename">thronglet-clean/eating/eating-0002.png</key>
             <key type="filename">thronglet-clean/happy-nod/happy-nod-0001.png</key>
@@ -209,6 +246,9 @@
             <key type="filename">thronglet-clean/happy-nod/happy-nod-0005.png</key>
             <key type="filename">thronglet-clean/happy-nod/happy-nod-0006.png</key>
             <key type="filename">thronglet-clean/happy-nod/happy-nod-0007.png</key>
+            <key type="filename">thronglet-clean/happy-nod/happy-nod-0008.png</key>
+            <key type="filename">thronglet-clean/happy-nod/happy-nod-0009.png</key>
+            <key type="filename">thronglet-clean/happy-nod/happy-nod-0010.png</key>
             <key type="filename">thronglet-clean/hungry/hungry-0001.png</key>
             <key type="filename">thronglet-clean/hungry/hungry-0002.png</key>
             <key type="filename">thronglet-clean/hungry/hungry-0003.png</key>
@@ -218,6 +258,27 @@
             <key type="filename">thronglet-clean/impactful-explanation/impactful-explanation-0004.png</key>
             <key type="filename">thronglet-clean/impactful-explanation/impactful-explanation-0005.png</key>
             <key type="filename">thronglet-clean/impactful-explanation/impactful-explanation-0006.png</key>
+            <key type="filename">thronglet-clean/impactful-explanation/impactful-explanation-0007.png</key>
+            <key type="filename">thronglet-clean/impactful-explanation/impactful-explanation-0008.png</key>
+            <key type="filename">thronglet-clean/impactful-explanation/impactful-explanation-0009.png</key>
+            <key type="filename">thronglet-clean/impactful-explanation/impactful-explanation-0010.png</key>
+            <key type="filename">thronglet-clean/impactful-explanation/impactful-explanation-0011.png</key>
+            <key type="filename">thronglet-clean/impactful-explanation/impactful-explanation-0012.png</key>
+            <key type="filename">thronglet-clean/impactful-explanation/impactful-explanation-0013.png</key>
+            <key type="filename">thronglet-clean/impactful-explanation/impactful-explanation-0014.png</key>
+            <key type="filename">thronglet-clean/impactful-explanation/impactful-explanation-0015.png</key>
+            <key type="filename">thronglet-clean/impactful-explanation/impactful-explanation-0016.png</key>
+            <key type="filename">thronglet-clean/impactful-explanation/impactful-explanation-0017.png</key>
+            <key type="filename">thronglet-clean/impactful-explanation/impactful-explanation-0018.png</key>
+            <key type="filename">thronglet-clean/impactful-explanation/impactful-explanation-0019.png</key>
+            <key type="filename">thronglet-clean/impactful-explanation/impactful-explanation-0020.png</key>
+            <key type="filename">thronglet-clean/impactful-explanation/impactful-explanation-0021.png</key>
+            <key type="filename">thronglet-clean/impactful-explanation/impactful-explanation-0022.png</key>
+            <key type="filename">thronglet-clean/impactful-explanation/impactful-explanation-0023.png</key>
+            <key type="filename">thronglet-clean/impactful-explanation/impactful-explanation-0024.png</key>
+            <key type="filename">thronglet-clean/impactful-explanation/impactful-explanation-0025.png</key>
+            <key type="filename">thronglet-clean/impactful-explanation/impactful-explanation-0026.png</key>
+            <key type="filename">thronglet-clean/impactful-explanation/impactful-explanation-0027.png</key>
             <key type="filename">thronglet-clean/singing-a/front/singing-a-front-0001.png</key>
             <key type="filename">thronglet-clean/singing-a/front/singing-a-front-0002.png</key>
             <key type="filename">thronglet-clean/singing-a/front/singing-a-front-0003.png</key>
@@ -302,17 +363,53 @@
             <key type="filename">thronglet-dirty/deep-thoughts/deep-thoughts-0002.png</key>
             <key type="filename">thronglet-dirty/deep-thoughts/deep-thoughts-0003.png</key>
             <key type="filename">thronglet-dirty/deep-thoughts/deep-thoughts-0004.png</key>
+            <key type="filename">thronglet-dirty/deep-thoughts/deep-thoughts-0005.png</key>
+            <key type="filename">thronglet-dirty/deep-thoughts/deep-thoughts-0006.png</key>
+            <key type="filename">thronglet-dirty/deep-thoughts/deep-thoughts-0007.png</key>
+            <key type="filename">thronglet-dirty/deep-thoughts/deep-thoughts-0008.png</key>
+            <key type="filename">thronglet-dirty/deep-thoughts/deep-thoughts-0009.png</key>
+            <key type="filename">thronglet-dirty/deep-thoughts/deep-thoughts-0010.png</key>
+            <key type="filename">thronglet-dirty/deep-thoughts/deep-thoughts-0011.png</key>
+            <key type="filename">thronglet-dirty/deep-thoughts/deep-thoughts-0012.png</key>
+            <key type="filename">thronglet-dirty/deep-thoughts/deep-thoughts-0013.png</key>
             <key type="filename">thronglet-dirty/discussion-a/disucssion-a-0001.png</key>
             <key type="filename">thronglet-dirty/discussion-a/disucssion-a-0002.png</key>
             <key type="filename">thronglet-dirty/discussion-a/disucssion-a-0003.png</key>
+            <key type="filename">thronglet-dirty/discussion-a/disucssion-a-0004.png</key>
+            <key type="filename">thronglet-dirty/discussion-a/disucssion-a-0005.png</key>
+            <key type="filename">thronglet-dirty/discussion-a/disucssion-a-0006.png</key>
+            <key type="filename">thronglet-dirty/discussion-a/disucssion-a-0007.png</key>
+            <key type="filename">thronglet-dirty/discussion-a/disucssion-a-0008.png</key>
+            <key type="filename">thronglet-dirty/discussion-a/disucssion-a-0009.png</key>
+            <key type="filename">thronglet-dirty/discussion-a/disucssion-a-0010.png</key>
+            <key type="filename">thronglet-dirty/discussion-a/disucssion-a-0011.png</key>
+            <key type="filename">thronglet-dirty/discussion-a/disucssion-a-0012.png</key>
             <key type="filename">thronglet-dirty/discussion-b/disucssion-b-0001.png</key>
             <key type="filename">thronglet-dirty/discussion-b/disucssion-b-0002.png</key>
             <key type="filename">thronglet-dirty/discussion-b/disucssion-b-0003.png</key>
             <key type="filename">thronglet-dirty/discussion-b/disucssion-b-0004.png</key>
+            <key type="filename">thronglet-dirty/discussion-b/disucssion-b-0005.png</key>
+            <key type="filename">thronglet-dirty/discussion-b/disucssion-b-0006.png</key>
+            <key type="filename">thronglet-dirty/discussion-b/disucssion-b-0007.png</key>
+            <key type="filename">thronglet-dirty/discussion-b/disucssion-b-0008.png</key>
+            <key type="filename">thronglet-dirty/discussion-b/disucssion-b-0009.png</key>
+            <key type="filename">thronglet-dirty/discussion-b/disucssion-b-0010.png</key>
+            <key type="filename">thronglet-dirty/discussion-b/disucssion-b-0011.png</key>
+            <key type="filename">thronglet-dirty/discussion-b/disucssion-b-0012.png</key>
+            <key type="filename">thronglet-dirty/discussion-b/disucssion-b-0013.png</key>
             <key type="filename">thronglet-dirty/discussion-c/disucssion-c-0001.png</key>
             <key type="filename">thronglet-dirty/discussion-c/disucssion-c-0002.png</key>
             <key type="filename">thronglet-dirty/discussion-c/disucssion-c-0003.png</key>
             <key type="filename">thronglet-dirty/discussion-c/disucssion-c-0004.png</key>
+            <key type="filename">thronglet-dirty/discussion-c/disucssion-c-0005.png</key>
+            <key type="filename">thronglet-dirty/discussion-c/disucssion-c-0006.png</key>
+            <key type="filename">thronglet-dirty/discussion-c/disucssion-c-0007.png</key>
+            <key type="filename">thronglet-dirty/discussion-c/disucssion-c-0008.png</key>
+            <key type="filename">thronglet-dirty/discussion-c/disucssion-c-0009.png</key>
+            <key type="filename">thronglet-dirty/discussion-c/disucssion-c-0010.png</key>
+            <key type="filename">thronglet-dirty/discussion-c/disucssion-c-0011.png</key>
+            <key type="filename">thronglet-dirty/discussion-c/disucssion-c-0012.png</key>
+            <key type="filename">thronglet-dirty/discussion-c/disucssion-c-0013.png</key>
             <key type="filename">thronglet-dirty/eating/eating-0001.png</key>
             <key type="filename">thronglet-dirty/eating/eating-0002.png</key>
             <key type="filename">thronglet-dirty/happy-nod/happy-nod-0001.png</key>
@@ -322,6 +419,9 @@
             <key type="filename">thronglet-dirty/happy-nod/happy-nod-0005.png</key>
             <key type="filename">thronglet-dirty/happy-nod/happy-nod-0006.png</key>
             <key type="filename">thronglet-dirty/happy-nod/happy-nod-0007.png</key>
+            <key type="filename">thronglet-dirty/happy-nod/happy-nod-0008.png</key>
+            <key type="filename">thronglet-dirty/happy-nod/happy-nod-0009.png</key>
+            <key type="filename">thronglet-dirty/happy-nod/happy-nod-0010.png</key>
             <key type="filename">thronglet-dirty/hungry/hungry-0001.png</key>
             <key type="filename">thronglet-dirty/hungry/hungry-0002.png</key>
             <key type="filename">thronglet-dirty/hungry/hungry-0003.png</key>
@@ -331,6 +431,27 @@
             <key type="filename">thronglet-dirty/impactful-explanation/impactful-explanation-0004.png</key>
             <key type="filename">thronglet-dirty/impactful-explanation/impactful-explanation-0005.png</key>
             <key type="filename">thronglet-dirty/impactful-explanation/impactful-explanation-0006.png</key>
+            <key type="filename">thronglet-dirty/impactful-explanation/impactful-explanation-0007.png</key>
+            <key type="filename">thronglet-dirty/impactful-explanation/impactful-explanation-0008.png</key>
+            <key type="filename">thronglet-dirty/impactful-explanation/impactful-explanation-0009.png</key>
+            <key type="filename">thronglet-dirty/impactful-explanation/impactful-explanation-0010.png</key>
+            <key type="filename">thronglet-dirty/impactful-explanation/impactful-explanation-0011.png</key>
+            <key type="filename">thronglet-dirty/impactful-explanation/impactful-explanation-0012.png</key>
+            <key type="filename">thronglet-dirty/impactful-explanation/impactful-explanation-0013.png</key>
+            <key type="filename">thronglet-dirty/impactful-explanation/impactful-explanation-0014.png</key>
+            <key type="filename">thronglet-dirty/impactful-explanation/impactful-explanation-0015.png</key>
+            <key type="filename">thronglet-dirty/impactful-explanation/impactful-explanation-0016.png</key>
+            <key type="filename">thronglet-dirty/impactful-explanation/impactful-explanation-0017.png</key>
+            <key type="filename">thronglet-dirty/impactful-explanation/impactful-explanation-0018.png</key>
+            <key type="filename">thronglet-dirty/impactful-explanation/impactful-explanation-0019.png</key>
+            <key type="filename">thronglet-dirty/impactful-explanation/impactful-explanation-0020.png</key>
+            <key type="filename">thronglet-dirty/impactful-explanation/impactful-explanation-0021.png</key>
+            <key type="filename">thronglet-dirty/impactful-explanation/impactful-explanation-0022.png</key>
+            <key type="filename">thronglet-dirty/impactful-explanation/impactful-explanation-0023.png</key>
+            <key type="filename">thronglet-dirty/impactful-explanation/impactful-explanation-0024.png</key>
+            <key type="filename">thronglet-dirty/impactful-explanation/impactful-explanation-0025.png</key>
+            <key type="filename">thronglet-dirty/impactful-explanation/impactful-explanation-0026.png</key>
+            <key type="filename">thronglet-dirty/impactful-explanation/impactful-explanation-0027.png</key>
             <key type="filename">thronglet-dirty/singing-a/front/singing-a-front-0001.png</key>
             <key type="filename">thronglet-dirty/singing-a/front/singing-a-front-0002.png</key>
             <key type="filename">thronglet-dirty/singing-a/front/singing-a-front-0003.png</key>
@@ -469,6 +590,34 @@
                 <key>scale9FromFile</key>
                 <false/>
             </struct>
+            <key type="filename">thronglet-death/death-0001.png</key>
+            <key type="filename">thronglet-death/death-0002.png</key>
+            <key type="filename">thronglet-death/death-0003.png</key>
+            <key type="filename">thronglet-death/death-0004.png</key>
+            <key type="filename">thronglet-death/death-0005.png</key>
+            <key type="filename">thronglet-death/death-0006.png</key>
+            <key type="filename">thronglet-death/death-0007.png</key>
+            <key type="filename">thronglet-death/death-0008.png</key>
+            <key type="filename">thronglet-death/death-0009.png</key>
+            <key type="filename">thronglet-death/death-0010.png</key>
+            <key type="filename">thronglet-death/death-0011.png</key>
+            <key type="filename">thronglet-death/death-0012.png</key>
+            <key type="filename">thronglet-death/death-0013.png</key>
+            <key type="filename">thronglet-death/death-0014.png</key>
+            <struct type="IndividualSpriteSettings">
+                <key>pivotPoint</key>
+                <point_f>0.5,0.5</point_f>
+                <key>spriteScale</key>
+                <double>1</double>
+                <key>scale9Enabled</key>
+                <false/>
+                <key>scale9Borders</key>
+                <rect>110,240,220,480</rect>
+                <key>scale9Paddings</key>
+                <rect>110,240,220,480</rect>
+                <key>scale9FromFile</key>
+                <false/>
+            </struct>
         </map>
         <key>fileLists</key>
         <map type="SpriteSheetMap">
@@ -478,6 +627,8 @@
                 <array>
                     <filename>thronglet-clean</filename>
                     <filename>thronglet-dirty</filename>
+                    <filename>death</filename>
+                    <filename>thronglet-death</filename>
                 </array>
             </struct>
         </map>

@@ -19,19 +19,13 @@ export class ThrongletMovement {
 
   private randomMove() {
     const { thronglet, map } = this;
+    const appearance = thronglet.appearance;
 
-    // Don't move if hungry
+    // handle death / hungry / bored early
     const fed = thronglet.data.get('fed');
-    const clean = thronglet.data.get('clean');
     const amused = thronglet.data.get('amused');
-    const hygiene = clean < 50 ? "dirty" : "clean";
-    if (fed < 30) {
-      // Optionally, play a “hungry idle” animation
-      thronglet.play(`thronglet_hungry-${hygiene}`, true);
-      return;
-    } else if (amused < 30) {
-      // Optionally, play a “hungry idle” animation
-      thronglet.play(`thronglet_bored-${hygiene}`, true);
+    if (fed <= 30 || amused < 30) {
+      appearance.playAnimationBasedOnState(); // no choice needed
       return;
     }
 
@@ -65,20 +59,8 @@ export class ThrongletMovement {
       y: worldY,
       duration: 500,
       ease: "Sine.easeInOut",
-      onStart: () => {
-        const clean = thronglet.data.get('clean');
-        const hygiene = clean < 50 ? "dirty" : "clean";
-        if (choice.name === "idle") thronglet.play(`thronglet_idle-${hygiene}`, true);
-        else if (choice.name.includes("up")) thronglet.play(`thronglet_walk_back-${hygiene}`, true);
-        else thronglet.play(`thronglet_walk-${hygiene}`, true);
-
-        thronglet.setFlipX(choice.name.includes("left"));
-      },
-      onComplete: () => {
-        const clean = thronglet.data.get('clean');
-        const hygiene = clean < 50 ? "dirty" : "clean";
-        thronglet.play(`thronglet_idle-${hygiene}`, true);
-      },
+      onStart: () => appearance.playAnimationBasedOnState(choice),
+      onComplete: () => appearance.playAnimationBasedOnState({ name: 'idle' }),
     });
   }
 }
