@@ -4,9 +4,8 @@ import { Scene } from 'phaser';
 import THRONGLET_SPRITES from "../assets/images/thronglet/thronglet-sprites.png";
 import THRONGLET_SPRITES_JSON from "../assets/images/thronglet/thronglet-sprites.json";
 // Item sprites
-import APPLE_SPRITE from "../assets/images/items/apple.png";
-import BALL_SPRITE from "../assets/images/items/ball.png";
-import SPONGE_SPRITE from "../assets/images/items/sponge.png";
+import ITEM_SPRITES from "../assets/images/items/item-sprites.png"
+import ITEM_SPRITES_JSON from "../assets/images/items/item-sprites.json";
 // UI sprites
 import TOOLBAR_SPRITE from "../assets/images/ui/toolbar.png";
 import TOOLBAR_BUTTONS_SPRITE from "../assets/images/ui/toolbar-buttons.png";
@@ -46,18 +45,16 @@ export class Preloader extends Scene {
     // );
     this.load.atlas('thronglet', THRONGLET_SPRITES, THRONGLET_SPRITES_JSON);
     // Item sprites
-    this.load.spritesheet("apple", APPLE_SPRITE, { frameWidth: 440, frameHeight: 440 });
-    this.load.spritesheet("ball", BALL_SPRITE, { frameWidth: 440, frameHeight: 440 });
-    this.load.spritesheet("sponge", SPONGE_SPRITE, { frameWidth: 440, frameHeight: 440 });
+    this.load.atlas("item", ITEM_SPRITES, ITEM_SPRITES_JSON);
     // UI sprites
-    this.load.spritesheet("toolbar", TOOLBAR_SPRITE, { frameWidth: 1664, frameHeight: 448 });
+    this.load.spritesheet("toolbar", TOOLBAR_SPRITE, { frameWidth: 1384, frameHeight: 448 });
     this.load.spritesheet("toolbar-buttons", TOOLBAR_BUTTONS_SPRITE, { frameWidth: 272, frameHeight: 272 });
   }
 
   create () {
     //  When all the assets have loaded, it's often worth creating global objects here that the rest of the game can use.
     //  For example, you can define global animations here, so we can use them in other scenes.
-    
+
     //  Move to the MainMenu. You could also swap this for a Scene Transition, such as a camera fade.
     this.scene.start('Game');
   }
