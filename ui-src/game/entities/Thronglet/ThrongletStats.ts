@@ -15,12 +15,18 @@ export class ThrongletStats {
     });
   }
 
+  // Computed flags
+  get hungry() { return this.thronglet.data.get('fed') < 30; }
+  get sad() { return this.thronglet.data.get('amused') < 30; }
+  get dirty() { return this.thronglet.data.get('clean') < 50; }
+  get dead() { return this.thronglet.data.get('fed') === 0; }
+
   update(delta: number) {
     this.decayTimer += delta;
     if (this.decayTimer >= 1000) {
       this.decayTimer = 0;
       this.decay('amused', 1);
-      this.decay('fed', 1);
+      this.decay('fed', 10);
       this.decay("clean", 1);
     }
   }

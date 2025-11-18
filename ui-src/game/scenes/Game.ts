@@ -6,6 +6,7 @@ import { Apple } from "../entities/items/Apple";
 import { Ball } from "../entities/items/Ball";
 import { Sponge } from "../entities/items/Sponge";
 import { registerItemAnimations } from "../entities/items/ItemAnimations";
+import { registerThrongletAnimations } from "../entities/Thronglet/ThrongletAnimations";
 import { WorldItem } from "../entities/items/WorldItem";
 
 export class Game extends Phaser.Scene {
@@ -38,6 +39,7 @@ export class Game extends Phaser.Scene {
   }
 
   create() {
+    registerThrongletAnimations(this);
     registerItemAnimations(this);
 
     const { map } = createIsoMap(this);
