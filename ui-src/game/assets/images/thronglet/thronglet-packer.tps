@@ -627,7 +627,6 @@
                 <array>
                     <filename>thronglet-clean</filename>
                     <filename>thronglet-dirty</filename>
-                    <filename>death</filename>
                     <filename>thronglet-death</filename>
                 </array>
             </struct>

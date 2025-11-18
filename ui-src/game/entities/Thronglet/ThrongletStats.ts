@@ -19,9 +19,9 @@ export class ThrongletStats {
     this.decayTimer += delta;
     if (this.decayTimer >= 1000) {
       this.decayTimer = 0;
-      this.decay('amused', 10);
-      this.decay('fed', 10);
-      this.decay("clean", 10);
+      this.decay('amused', 1);
+      this.decay('fed', 1);
+      this.decay("clean", 1);
     }
   }
 

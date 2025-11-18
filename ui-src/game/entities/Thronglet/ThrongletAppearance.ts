@@ -3,13 +3,31 @@ import type { Thronglet } from "./Thronglet";
 export class ThrongletAppearance {
   private thronglet: Thronglet;
   public dead = false;
+  private temporaryAnimation: boolean = false;
 
   constructor(thronglet: Thronglet) {
     this.thronglet = thronglet;
     this.setupAnimations();
   }
 
+
+  public playTemporaryAnimation(key: string, onComplete?: () => void) {
+    this.temporaryAnimation = true;
+    this.thronglet.play(key, true);
+
+    const handler = (anim: Phaser.Animations.Animation, frame: Phaser.Animations.AnimationFrame) => {
+      if (anim.key === key) {
+        this.thronglet.off(Phaser.Animations.Events.ANIMATION_COMPLETE, handler);
+        this.temporaryAnimation = false;
+        if (onComplete) onComplete();
+      }
+    };
+
+    this.thronglet.on(Phaser.Animations.Events.ANIMATION_COMPLETE, handler);
+  }
+
   public playAnimationBasedOnState(choice?: { name: string }) {
+    if (this.temporaryAnimation) return;
     if (this.dead) return;
 
     const fed = this.thronglet.data.get('fed');
@@ -203,6 +221,39 @@ export class ThrongletAppearance {
         frames: singingToUserEFrames,
         frameRate: 6,
         repeat: -1,
+      });
+      // EATING ANIMATION
+      const eatingFrames = scene.anims.generateFrameNames('thronglet', {
+        start: 1, end: 2, zeroPad: 4,
+        prefix: `thronglet-${variant}/eating/eating-`, suffix: '.png'
+      });
+      scene.anims.create({
+        key: `thronglet_eating-${variant}`,
+        frames: eatingFrames,
+        frameRate: 2,
+        repeat: -1,
+      });
+      // CLEANING ANIMATION
+      const cleaningFrames = scene.anims.generateFrameNames('thronglet', {
+        start: 1, end: 4, zeroPad: 4,
+        prefix: `thronglet-${variant}/cleaning/cleaning-`, suffix: '.png'
+      });
+      scene.anims.create({
+        key: `thronglet_cleaning-${variant}`,
+        frames: cleaningFrames,
+        frameRate: 6,
+        repeat: -1,
+      });
+      // HAPPY JUMP ANIMATION
+      const happyJumpFrames = scene.anims.generateFrameNames('thronglet', {
+        start: 1, end: 9, zeroPad: 4,
+        prefix: `thronglet-${variant}/happy/happy-`, suffix: '.png'
+      });
+      scene.anims.create({
+        key: `thronglet_happy-jump-${variant}`,
+        frames: happyJumpFrames,
+        frameRate: 8,
+        repeat: 0,
       });
     }
     // DEATH ANIMATION

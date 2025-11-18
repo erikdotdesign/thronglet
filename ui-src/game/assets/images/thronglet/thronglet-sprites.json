@@ -3013,6 +3013,27 @@
 					}
 				},
 				{
+					"filename": "thronglet-clean/happy/happy-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 19,
+						"y": 29,
+						"w": 392,
+						"h": 342
+					},
+					"frame": {
+						"x": 5601,
+						"y": 1406,
+						"w": 392,
+						"h": 342
+					}
+				},
+				{
 					"filename": "thronglet-clean/singing-d/front/singing-d-front-0005.png",
 					"rotated": false,
 					"trimmed": true,
@@ -3055,6 +3076,27 @@
 					}
 				},
 				{
+					"filename": "thronglet-dirty/happy/happy-0006.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 19,
+						"y": 29,
+						"w": 392,
+						"h": 342
+					},
+					"frame": {
+						"x": 5543,
+						"y": 349,
+						"w": 392,
+						"h": 342
+					}
+				},
+				{
 					"filename": "thronglet-clean/happy/happy-0003.png",
 					"rotated": false,
 					"trimmed": true,
@@ -3076,7 +3118,49 @@
 					}
 				},
 				{
+					"filename": "thronglet-clean/happy/happy-0007.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 19,
+						"y": 59,
+						"w": 382,
+						"h": 342
+					},
+					"frame": {
+						"x": 5573,
+						"y": 1,
+						"w": 382,
+						"h": 342
+					}
+				},
+				{
 					"filename": "thronglet-dirty/happy/happy-0003.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 19,
+						"y": 59,
+						"w": 382,
+						"h": 342
+					},
+					"frame": {
+						"x": 5624,
+						"y": 693,
+						"w": 382,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-dirty/happy/happy-0007.png",
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
@@ -4421,6 +4505,27 @@
 				},
 				{
 					"filename": "thronglet-clean/happy/happy-0001.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 89,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 7039,
+						"y": 1033,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
+					"filename": "thronglet-clean/happy/happy-0009.png",
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
@@ -5848,6 +5953,27 @@
 					}
 				},
 				{
+					"filename": "thronglet-dirty/happy/happy-0009.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 89,
+						"w": 302,
+						"h": 342
+					},
+					"frame": {
+						"x": 8744,
+						"y": 689,
+						"w": 302,
+						"h": 342
+					}
+				},
+				{
 					"filename": "thronglet-dirty/impactful-explanation/impactful-explanation-0001.png",
 					"rotated": false,
 					"trimmed": true,
@@ -6856,6 +6982,27 @@
 					}
 				},
 				{
+					"filename": "thronglet-clean/happy/happy-0008.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 99,
+						"w": 292,
+						"h": 332
+					},
+					"frame": {
+						"x": 11185,
+						"y": 1,
+						"w": 292,
+						"h": 332
+					}
+				},
+				{
 					"filename": "thronglet-clean/singing-d/front/singing-d-front-0001.png",
 					"rotated": false,
 					"trimmed": true,
@@ -6899,6 +7046,27 @@
 				},
 				{
 					"filename": "thronglet-dirty/happy/happy-0002.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 440,
+						"h": 480
+					},
+					"spriteSourceSize": {
+						"x": 69,
+						"y": 99,
+						"w": 292,
+						"h": 332
+					},
+					"frame": {
+						"x": 11011,
+						"y": 1003,
+						"w": 292,
+						"h": 332
+					}
+				},
+				{
+					"filename": "thronglet-dirty/happy/happy-0008.png",
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
@@ -8478,6 +8646,6 @@
 	"meta": {
 		"app": "https://www.codeandweb.com/texturepacker",
 		"version": "3.0",
-		"smartupdate": "$TexturePacker:SmartUpdate:afbc60871243d646a46b740f06a4296a:7e1576d20444e9db809ed5d1232643db:84560a00d54cef3689b22300339a3244$"
+		"smartupdate": "$TexturePacker:SmartUpdate:e3f105994f0bc4d37d8d4d5a933fbe02:905e8f410336ceab1e72e730f5d7f9e6:84560a00d54cef3689b22300339a3244$"
 	}
 }
