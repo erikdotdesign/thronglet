@@ -1,14 +1,57 @@
+import Phaser from "phaser";
 import type { Thronglet } from "./Thronglet";
+import { Game } from "../../scenes/Game";
 
 export class ThrongletAppearance {
   private thronglet: Thronglet;
-  private temporaryAnimation: boolean = false;
+  private currentKey: string | null = null;
+  private temporaryAnimation = false;
 
   constructor(thronglet: Thronglet) {
     this.thronglet = thronglet;
   }
 
-  public playTemporaryAnimation(key: string, onComplete?: () => void) {
+  update() {
+    if (this.temporaryAnimation) return;
+
+    const action = this.thronglet.currentAction;
+    const dir = this.thronglet.direction;
+    const hygiene = this.thronglet.stats.getHygiene();
+    const tile = (this.thronglet.scene as Game).map.getTileAtWorldXY(this.thronglet.x, this.thronglet.y);
+
+    if (tile) {
+      this.thronglet.setDepth(tile.y);
+    }
+
+    let animKey = "";
+
+    switch (action) {
+      case "dead": animKey = "thronglet_death"; break;
+      case "hungry": animKey = `thronglet_hungry-${hygiene}`; break;
+      case "bored": animKey = `thronglet_bored-${hygiene}`; break;
+      case "walking": 
+        animKey = dir.includes("up")
+          ? `thronglet_walkBack-${hygiene}`
+          : `thronglet_walk-${hygiene}`;
+        break;
+      case "idle": animKey = `thronglet_idle-${hygiene}`; break;
+      case "eating": animKey = `thronglet_eating-${hygiene}`; break;
+      case "cleaning": animKey = `thronglet_cleaning-${hygiene}`; break;
+      case "happy-jump": animKey = `thronglet_happyJump-${hygiene}`; break;
+      case "singing": animKey = `thronglet_singing-${hygiene}`; break;
+    }
+
+    if (animKey && animKey !== this.currentKey) {
+      this.thronglet.play(animKey, true);
+      this.currentKey = animKey;
+    }
+
+    if (action === "walking") {
+      this.thronglet.setFlipX(dir.includes("left"));
+    }
+  }
+
+  playTemporaryAnimation(key: string, onComplete?: () => void) {
     this.temporaryAnimation = true;
     this.thronglet.play(key, true);
 
@@ -21,30 +64,5 @@ export class ThrongletAppearance {
     };
 
     this.thronglet.on(Phaser.Animations.Events.ANIMATION_COMPLETE, handler);
-  }
-
-  public playAnimationBasedOnState(choice?: { name: string }) {
-    if (this.temporaryAnimation) return;
-    if (this.thronglet.stats.dead) return;
-
-    const fed = this.thronglet.data.get('fed');
-    const clean = this.thronglet.data.get('clean');
-    const amused = this.thronglet.data.get('amused');
-    const hygiene = clean < 50 ? 'dirty' : 'clean';
-
-    if (fed < 30) {
-      this.thronglet.play(`thronglet_hungry-${hygiene}`, true);
-      return;
-    } else if (amused < 30) {
-      this.thronglet.play(`thronglet_bored-${hygiene}`, true);
-      return;
-    }
-
-    // Movement animations
-    if (!choice || choice.name === 'idle') this.thronglet.play(`thronglet_idle-${hygiene}`, true);
-    else if (choice.name.includes('up')) this.thronglet.play(`thronglet_walk-back-${hygiene}`, true);
-    else this.thronglet.play(`thronglet_walk-${hygiene}`, true);
-
-    if (choice && choice.name !== 'idle') this.thronglet.setFlipX(choice.name.includes('left'));
   }
 }

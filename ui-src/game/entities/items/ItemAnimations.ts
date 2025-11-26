@@ -22,7 +22,7 @@ export function registerItemAnimations(scene: Phaser.Scene) {
       zeroPad: 4,
       suffix: ".png"
     }),
-    frameRate: 4,
+    frameRate: 1,
     repeat: 0
   });
 

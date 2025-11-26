@@ -10,12 +10,18 @@ import { registerThrongletAnimations } from "../entities/Thronglet/ThrongletAnim
 import { WorldItem } from "../entities/items/WorldItem";
 
 export class Game extends Phaser.Scene {
-  private map!: Phaser.Tilemaps.Tilemap;
+  public map!: Phaser.Tilemaps.Tilemap;
   private thronglet!: Thronglet;
   private toolbar!: ToolbarUI;
 
+  public worldItems: WorldItem[] = [];
+
   constructor() {
     super("Game");
+  }
+
+  public removeWorldItem(item: WorldItem) {
+    this.worldItems = this.worldItems.filter(i => i !== item);
   }
 
   public spawnWorldItem(type: string, x: number, y: number) {
@@ -30,10 +36,10 @@ export class Game extends Phaser.Scene {
       // case "sponge": return new Sponge(this, x, y);
     }
 
-    if (item !== null) {
+    if (item) {
       // Notify thronglet
-      this.thronglet.onItemSpawned(item);
-
+      // this.thronglet.onItemSpawned(item);
+      this.worldItems.push(item);
       return item;
     }
   }
@@ -43,12 +49,13 @@ export class Game extends Phaser.Scene {
     registerItemAnimations(this);
 
     const { map } = createIsoMap(this);
+    this.map = map;
 
-    this.thronglet = new Thronglet(this, map);
-    this.toolbar = new ToolbarUI(this, map);
+    this.thronglet = new Thronglet(this);
+    this.toolbar = new ToolbarUI(this);
   }
 
   update(time: number, delta: number) {
-    this.thronglet.update(time, delta);
+    this.thronglet.update(delta);
   }
 }

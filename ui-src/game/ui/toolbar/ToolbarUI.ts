@@ -1,12 +1,12 @@
+import { Game } from "../../scenes/Game";
+
 export class ToolbarUI {
   private scene: Phaser.Scene;
-  private map: Phaser.Tilemaps.Tilemap;
   private container: Phaser.GameObjects.Container;
   private frame: Phaser.GameObjects.Image;
 
-  constructor(scene: Phaser.Scene, map: Phaser.Tilemaps.Tilemap) {
+  constructor(scene: Phaser.Scene) {
     this.scene = scene;
-    this.map = map;
 
     this.container = this.scene.add.container(0, 0)
       .setScrollFactor(0)
@@ -113,7 +113,7 @@ export class ToolbarUI {
     const worldX = pointer.worldX;
     const worldY = pointer.worldY;
 
-    const itemTile = this.map.getTileAtWorldXY(worldX, worldY);
+    const itemTile = (this.scene as Game).map.getTileAtWorldXY(worldX, worldY);
 
     if (!itemTile) return;
 

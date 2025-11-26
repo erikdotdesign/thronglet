@@ -539,6 +539,10 @@
             <key type="filename">thronglet-clean/happy/happy-0003.png</key>
             <key type="filename">thronglet-clean/happy/happy-0004.png</key>
             <key type="filename">thronglet-clean/happy/happy-0005.png</key>
+            <key type="filename">thronglet-clean/happy/happy-0006.png</key>
+            <key type="filename">thronglet-clean/happy/happy-0007.png</key>
+            <key type="filename">thronglet-clean/happy/happy-0008.png</key>
+            <key type="filename">thronglet-clean/happy/happy-0009.png</key>
             <key type="filename">thronglet-clean/singing-b/front/singing-b-front-0001.png</key>
             <key type="filename">thronglet-clean/singing-b/front/singing-b-front-0002.png</key>
             <key type="filename">thronglet-clean/singing-b/front/singing-b-front-0003.png</key>
@@ -560,6 +564,10 @@
             <key type="filename">thronglet-dirty/happy/happy-0003.png</key>
             <key type="filename">thronglet-dirty/happy/happy-0004.png</key>
             <key type="filename">thronglet-dirty/happy/happy-0005.png</key>
+            <key type="filename">thronglet-dirty/happy/happy-0006.png</key>
+            <key type="filename">thronglet-dirty/happy/happy-0007.png</key>
+            <key type="filename">thronglet-dirty/happy/happy-0008.png</key>
+            <key type="filename">thronglet-dirty/happy/happy-0009.png</key>
             <key type="filename">thronglet-dirty/singing-b/front/singing-b-front-0001.png</key>
             <key type="filename">thronglet-dirty/singing-b/front/singing-b-front-0002.png</key>
             <key type="filename">thronglet-dirty/singing-b/front/singing-b-front-0003.png</key>
