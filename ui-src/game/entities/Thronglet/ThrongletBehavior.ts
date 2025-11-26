@@ -25,7 +25,7 @@ export class ThrongletBehavior {
 
   /** Find nearest apple/ball and send the thronglet to it */
   private scanForItems() {
-    if (["eating", "dead"].includes(this.thronglet.currentAction)) return;
+    if (["eating", "playing", "dead"].includes(this.thronglet.currentAction)) return;
     if (this.currentTarget) return;
 
     const items = this.getAllInteractableItems();
@@ -74,10 +74,10 @@ export class ThrongletBehavior {
 
     // Adjacent iso neighbors (same offsets your movement uses)
     const offsets = [
-      { dx: -1, dy: 0 }, // up-left
-      { dx: 0, dy: -1 }, // up-right
-      { dx: 0, dy: +1 }, // down-left
-      { dx: +1, dy: 0 }, // down-right
+      { dx: -2, dy: 0 }, // up-left
+      { dx: 0, dy: -2 }, // up-right
+      { dx: 0, dy: +2 }, // down-left
+      { dx: +2, dy: 0 }, // down-right
     ];
 
     // Build list of candidate tiles
@@ -91,11 +91,9 @@ export class ThrongletBehavior {
     }
 
     // Pick nearest tile to thronglet
-    const thr = this.thronglet;
-
-    const best = adjacentTiles.reduce((closest, tile) => {
+    const best = (adjacentTiles as Phaser.Tilemaps.Tile[]).reduce((closest, tile) => {
       const dist = Phaser.Math.Distance.Between(
-        thr.x, thr.y,
+        this.thronglet.x, this.thronglet.y,
         tile.getCenterX(), tile.getCenterY()
       );
 
@@ -107,19 +105,17 @@ export class ThrongletBehavior {
 
     const targetTile = best!.tile;
 
-    const hygine = thr.stats.getHygiene();
-    
-    thr.appearance.playTemporaryAnimation(`thronglet_happyJump-${hygine}`, () => {
-      thr.movement.queueMove({
-        targetTileX: targetTile.x, 
-        targetTileY: targetTile.y,
-        onComplete: () => {
-          // Now we’re next to the item → interact
-          item.interact(thr);
-          this.currentTarget = null;
-        },
-        target: item,
-      });
-    })
+    this.thronglet.setAction("seeking");
+
+    this.thronglet.movement.queueMove({
+      targetTileX: targetTile.x, 
+      targetTileY: targetTile.y,
+      onComplete: () => {
+        // Now we’re next to the item → interact
+        item.interact(this.thronglet);
+        this.currentTarget = null;
+      },
+      target: item,
+    });
   }
 }

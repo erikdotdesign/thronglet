@@ -48,8 +48,8 @@ export function registerItemAnimations(scene: Phaser.Scene) {
       zeroPad: 4,
       prefix: `ball/play/ball-play-`, suffix: '.png'
     }),
-    frameRate: 6,
-    repeat: -1
+    frameRate: 4,
+    repeat: 0
   });
 
   // SPONGE -------------------------------------------------
@@ -63,6 +63,6 @@ export function registerItemAnimations(scene: Phaser.Scene) {
       suffix: ".png"
     }),
     frameRate: 6,
-    repeat: 0
+    repeat: -1
   });
 }

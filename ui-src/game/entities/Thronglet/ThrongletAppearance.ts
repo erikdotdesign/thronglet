@@ -19,9 +19,7 @@ export class ThrongletAppearance {
     const hygiene = this.thronglet.stats.getHygiene();
     const tile = (this.thronglet.scene as Game).map.getTileAtWorldXY(this.thronglet.x, this.thronglet.y);
 
-    if (tile) {
-      this.thronglet.setDepth(tile.y);
-    }
+    this.thronglet.setDepth((tile as Phaser.Tilemaps.Tile).y);
 
     let animKey = "";
 
@@ -29,7 +27,8 @@ export class ThrongletAppearance {
       case "dead": animKey = "thronglet_death"; break;
       case "hungry": animKey = `thronglet_hungry-${hygiene}`; break;
       case "bored": animKey = `thronglet_bored-${hygiene}`; break;
-      case "walking": 
+      case "walking":
+      case "seeking": 
         animKey = dir.includes("up")
           ? `thronglet_walkBack-${hygiene}`
           : `thronglet_walk-${hygiene}`;
@@ -37,7 +36,7 @@ export class ThrongletAppearance {
       case "idle": animKey = `thronglet_idle-${hygiene}`; break;
       case "eating": animKey = `thronglet_eating-${hygiene}`; break;
       case "cleaning": animKey = `thronglet_cleaning-${hygiene}`; break;
-      case "happy-jump": animKey = `thronglet_happyJump-${hygiene}`; break;
+      case "playing": animKey = `thronglet_happyJump-${hygiene}`; break;
       case "singing": animKey = `thronglet_singing-${hygiene}`; break;
     }
 
@@ -46,7 +45,7 @@ export class ThrongletAppearance {
       this.currentKey = animKey;
     }
 
-    if (action === "walking") {
+    if (action === "walking" || action === "seeking") {
       this.thronglet.setFlipX(dir.includes("left"));
     }
   }

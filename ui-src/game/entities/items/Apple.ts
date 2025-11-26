@@ -11,9 +11,9 @@ export class Apple extends WorldItem {
     this.sceneRef.anims.play("apple_spawn", this);
   }
 
-  playEatingAnimation(onComplete: any) {
+  playInteractAnimation(onComplete: any) {
     this.sceneRef.anims.play("apple_eat", this);
-    this.on(Phaser.Animations.Events.ANIMATION_COMPLETE, (anim, frame) => {
+    this.on(Phaser.Animations.Events.ANIMATION_COMPLETE, () => {
       if (onComplete) onComplete();
     });
   }

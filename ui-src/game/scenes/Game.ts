@@ -4,14 +4,13 @@ import { Thronglet } from "../entities/Thronglet/Thronglet";
 import { ToolbarUI } from "../ui/toolbar/ToolbarUI";
 import { Apple } from "../entities/items/Apple";
 import { Ball } from "../entities/items/Ball";
-import { Sponge } from "../entities/items/Sponge";
 import { registerItemAnimations } from "../entities/items/ItemAnimations";
 import { registerThrongletAnimations } from "../entities/Thronglet/ThrongletAnimations";
 import { WorldItem } from "../entities/items/WorldItem";
 
 export class Game extends Phaser.Scene {
   public map!: Phaser.Tilemaps.Tilemap;
-  private thronglet!: Thronglet;
+  public thronglet!: Thronglet;
   private toolbar!: ToolbarUI;
 
   public worldItems: WorldItem[] = [];
@@ -33,12 +32,9 @@ export class Game extends Phaser.Scene {
       case "ball":
         item = new Ball(this, x, y);
         break;
-      // case "sponge": return new Sponge(this, x, y);
     }
 
     if (item) {
-      // Notify thronglet
-      // this.thronglet.onItemSpawned(item);
       this.worldItems.push(item);
       return item;
     }

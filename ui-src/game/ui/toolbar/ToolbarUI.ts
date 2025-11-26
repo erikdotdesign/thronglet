@@ -4,6 +4,7 @@ export class ToolbarUI {
   private scene: Phaser.Scene;
   private container: Phaser.GameObjects.Container;
   private frame: Phaser.GameObjects.Image;
+  private scrubCooldown = { value: 0 };
 
   constructor(scene: Phaser.Scene) {
     this.scene = scene;
@@ -91,6 +92,11 @@ export class ToolbarUI {
     const onMove = (ptr: Phaser.Input.Pointer) => {
       clone.x = ptr.worldX;
       clone.y = ptr.worldY;
+
+      // Only if sponge
+      if (startFrame === 2) {
+        this.handleSpongeScrub(clone, this.scrubCooldown);
+      }
     };
 
     const onUp = (ptr: Phaser.Input.Pointer) => {
@@ -113,6 +119,11 @@ export class ToolbarUI {
     const worldX = pointer.worldX;
     const worldY = pointer.worldY;
 
+    // Reset appearence if cleaning
+    if ((this.scene as Game).thronglet.currentAction === "cleaning") {
+      (this.scene as Game).thronglet.setAction("idle");
+    }
+
     const itemTile = (this.scene as Game).map.getTileAtWorldXY(worldX, worldY);
 
     if (!itemTile) return;
@@ -123,7 +134,8 @@ export class ToolbarUI {
                     itemIndex === 1 ? "ball"  :
                     itemIndex === 2 ? "sponge" : "";
 
-    (this.scene as any).spawnWorldItem(itemType, itemTile.getCenterX(), itemTile.getCenterY());
+    if (itemType !== "sponge")
+      (this.scene as any).spawnWorldItem(itemType, itemTile.getCenterX(), itemTile.getCenterY());
   }
 
   private setupResizeListener() {
@@ -141,5 +153,39 @@ export class ToolbarUI {
       cam.width - bounds.width - padding,
       cam.height - bounds.height - padding
     );
+  }
+
+  private handleSpongeScrub(
+    clone: Phaser.GameObjects.Sprite,
+    cooldown: { value: number }
+  ) {
+    const scene = this.scene as Game;
+    const thronglet = scene.thronglet; // however you reference it
+
+    if (["dead", "playing", "eating", "seeking"].includes(thronglet.currentAction)) return;
+
+    // reduce cooldown
+    if (cooldown.value > 0) {
+      cooldown.value -= scene.game.loop.delta; 
+      return;
+    }
+
+    // bounding-box overlap
+    if (!Phaser.Geom.Intersects.RectangleToRectangle(clone.getBounds(), thronglet.getBounds())) {
+      if (thronglet.currentAction === "cleaning") {
+        thronglet.setAction("idle");
+      }
+      return;
+    }
+
+    // reset cooldown (ms)
+    cooldown.value = 120;
+
+    // trigger action
+    thronglet.setAction("cleaning");
+
+    // modify stats
+    const cleanliness = thronglet.data.get("clean") || 0;
+    thronglet.data.set("clean", Math.min(100, cleanliness + 2));
   }
 }

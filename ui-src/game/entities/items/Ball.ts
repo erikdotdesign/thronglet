@@ -11,6 +11,13 @@ export class Ball extends WorldItem {
     this.sceneRef.anims.play("ball_spawn", this);
   }
 
+  playInteractAnimation(onComplete: any) {
+    this.sceneRef.anims.play("ball_play", this);
+    this.on(Phaser.Animations.Events.ANIMATION_COMPLETE, () => {
+      if (onComplete) onComplete();
+    });
+  }
+
   interact(thronglet: Thronglet) {
     thronglet.playWithBall(this);
   }

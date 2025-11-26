@@ -42,17 +42,6 @@ export class ThrongletMovement {
     }
   }
 
-  public pauseRandomMoveTimer() {
-    this.stopRandomMoveTimer();
-    this.movementQueue = []; // optional: clear queued random moves
-  }
-
-  public resumeRandomMoveTimer() {
-    this.isMoving = false;      // Ensure we allow new moves
-    this.movementQueue = [];    // Optional: clear stale moves
-    this.startRandomMoveTimer();
-  }
-
   /** RANDOM movement tick */
   private randomMove() {
     // Only queue random moves if idle and nothing in the queue
@@ -104,9 +93,10 @@ export class ThrongletMovement {
 
   /** PROCESS the next move in the queue */
   private processNextMove() {
-    if (["eating", "dead"].includes(this.thronglet.currentAction)) {
+    if (["eating", "playing", "dead", "hungry", "bored", "cleaning"].includes(this.thronglet.currentAction)) {
       this.isMoving = false;
       this.currentTarget = null;
+      this.movementQueue = [];
       this.startRandomMoveTimer();
       return;
     }
@@ -163,7 +153,7 @@ export class ThrongletMovement {
     const worldX = map.getTileAt(nextStep.x, nextStep.y)!.getCenterX();
     const worldY = map.getTileAt(nextStep.x, nextStep.y)!.getCenterY();
 
-    thronglet.setAction("walking", directionOverride || nextStep.direction);
+    thronglet.setAction(this.currentTarget ? "seeking" : "walking", directionOverride || nextStep.direction);
 
     thronglet.scene.tweens.add({
       targets: thronglet,
