@@ -13,7 +13,7 @@ export class ToolbarUI {
       .setScrollFactor(0)
       .setDepth(9999);
 
-    this.frame = this.scene.add.image(0, 0, "toolbar", 2)
+    this.frame = this.scene.add.image(0, 0, "ui_toolbar", 2)
       .setOrigin(0)
       .setDisplaySize(346, 112);
 
@@ -39,7 +39,7 @@ export class ToolbarUI {
   }
 
   private createButton(startFrame: number) {
-    const btn = this.scene.add.image(0, 0, "toolbar-buttons", startFrame)
+    const btn = this.scene.add.image(0, 0, "ui_toolbar-buttons", startFrame)
       .setOrigin(0, 0.5)
       .setDisplaySize(68, 68)
       .setInteractive({ cursor: "pointer" });
@@ -147,7 +147,7 @@ export class ToolbarUI {
     const cam = this.scene.cameras.main;
     const bounds = this.container.getBounds();
 
-    const padding = 20;
+    const padding = 12;
 
     this.container.setPosition(
       cam.width - bounds.width - padding,

@@ -19,8 +19,8 @@ export class ThrongletAppearance {
     const hygiene = this.thronglet.stats.getHygiene();
     const tile = (this.thronglet.scene as Game).map.getTileAtWorldXY(this.thronglet.x, this.thronglet.y);
 
-    this.thronglet.setDepth((tile as Phaser.Tilemaps.Tile).y);
-
+    if (tile) this.thronglet.setDepth((tile as Phaser.Tilemaps.Tile).y);
+    
     let animKey = "";
 
     switch (action) {

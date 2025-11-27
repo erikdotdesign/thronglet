@@ -9,9 +9,13 @@ import ITEM_SPRITES_JSON from "../assets/images/items/item-sprites.json";
 // UI sprites
 import TOOLBAR_SPRITE from "../assets/images/ui/toolbar.png";
 import TOOLBAR_BUTTONS_SPRITE from "../assets/images/ui/toolbar-buttons.png";
+import STATS_SPRITE from "../assets/images/ui/stats.png";
+import STATS_AVATARS_SPRITE from "../assets/images/ui/stats-avatars.png";
 // Map
 import TILES from "../assets/images/tiles.png";
 import TILE_JSON from "../assets/maps/tilemap.json";
+// Fonts
+import PRESS_P_2_START_FONT from "../assets/fonts/PressStart2P-Regular.ttf";
 
 export class Preloader extends Scene {
   constructor () {
@@ -47,8 +51,12 @@ export class Preloader extends Scene {
     // Item sprites
     this.load.atlas("item", ITEM_SPRITES, ITEM_SPRITES_JSON);
     // UI sprites
-    this.load.spritesheet("toolbar", TOOLBAR_SPRITE, { frameWidth: 1384, frameHeight: 448 });
-    this.load.spritesheet("toolbar-buttons", TOOLBAR_BUTTONS_SPRITE, { frameWidth: 272, frameHeight: 272 });
+    this.load.spritesheet("ui_toolbar", TOOLBAR_SPRITE, { frameWidth: 1384, frameHeight: 448 });
+    this.load.spritesheet("ui_toolbar-buttons", TOOLBAR_BUTTONS_SPRITE, { frameWidth: 272, frameHeight: 272 });
+    this.load.spritesheet("ui_stats", STATS_SPRITE, { frameWidth: 448, frameHeight: 1056 });
+    this.load.spritesheet("ui_stats-avatars", STATS_AVATARS_SPRITE, { frameWidth: 192, frameHeight: 192 });
+    // Fonts
+    this.load.font('PressStart2P', PRESS_P_2_START_FONT);
   }
 
   create () {
