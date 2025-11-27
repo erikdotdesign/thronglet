@@ -1,6 +1,7 @@
 import Phaser from "phaser";
 import { createIsoMap } from "../assets/maps/IsoMap";
 import { Thronglet } from "../entities/Thronglet/Thronglet";
+import { Egg } from "../entities/Thronglet/Egg";
 import { ToolbarUI } from "../ui/toolbar/ToolbarUI";
 import { StatsUI } from "../ui/stats/StatsUI";
 import { Apple } from "../entities/items/Apple";
@@ -13,8 +14,8 @@ import { EventBus } from "../EventBus";
 export class Game extends Phaser.Scene {
   public map!: Phaser.Tilemaps.Tilemap;
   public thronglet!: Thronglet;
-  private toolbar!: ToolbarUI;
-  private stats!: StatsUI;
+  public toolbar!: ToolbarUI;
+  public stats!: StatsUI;
 
   public worldItems: WorldItem[] = [];
 
@@ -46,18 +47,9 @@ export class Game extends Phaser.Scene {
   create() {
     registerThrongletAnimations(this);
     registerItemAnimations(this);
-
     const { map } = createIsoMap(this);
     this.map = map;
-
-    this.thronglet = new Thronglet(this);
-    this.toolbar = new ToolbarUI(this);
-    this.stats = new StatsUI(this);
+    new Egg(this);
     EventBus.emit('current-scene-ready', this);
-  }
-
-  update(time: number, delta: number) {
-    this.thronglet.update(delta);
-    this.stats.update();
   }
 }

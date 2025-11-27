@@ -13,6 +13,7 @@ export class ThrongletStats {
 
     if (cache) {
       const thrCache = cache.thronglet;
+      console.log(thrCache);
       thronglet.data.set({
         birth: thrCache.birth,
         death: thrCache.death,
@@ -44,7 +45,7 @@ export class ThrongletStats {
     if (this.decayTimer >= 1000) {
       this.decayTimer = 0;
       this.decay("amused", 1);
-      this.decay("fed", 10);
+      this.decay("fed", 1);
       this.decay("clean", 1);
     }
 

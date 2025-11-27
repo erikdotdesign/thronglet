@@ -54,6 +54,9 @@ export class Thronglet extends Phaser.GameObjects.Sprite {
     this.appearance = new ThrongletAppearance(this);
     this.movement = new ThrongletMovement(this);
     this.behavior = new ThrongletBehavior(this);
+
+    // Updates
+    this.scene.events.on("update", this.update, this);
   }
 
   /**
@@ -97,7 +100,7 @@ export class Thronglet extends Phaser.GameObjects.Sprite {
   /**
    * Update should be called every frame from the scene.
    */
-  public update(delta: number) {
+  public update(time: number, delta: number) {
     this.stats.update(delta);
     this.appearance.update();
   }

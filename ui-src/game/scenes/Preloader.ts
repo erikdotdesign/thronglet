@@ -4,6 +4,7 @@ import { EventBus } from "../EventBus";
 // Thronglet sprites
 import THRONGLET_SPRITES from "../assets/images/thronglet/thronglet-sprites.png";
 import THRONGLET_SPRITES_JSON from "../assets/images/thronglet/thronglet-sprites.json";
+import THRONGLET_EGG_SPRITE from "../assets/images/thronglet/egg.png";
 // Item sprites
 import ITEM_SPRITES from "../assets/images/items/item-sprites.png"
 import ITEM_SPRITES_JSON from "../assets/images/items/item-sprites.json";
@@ -49,6 +50,7 @@ export class Preloader extends Scene {
     //   "/thronglet/"
     // );
     this.load.atlas('thronglet', THRONGLET_SPRITES, THRONGLET_SPRITES_JSON);
+    this.load.spritesheet("egg", THRONGLET_EGG_SPRITE, { frameWidth: 440, frameHeight: 528 });
     // Item sprites
     this.load.atlas("item", ITEM_SPRITES, ITEM_SPRITES_JSON);
     // UI sprites
@@ -70,7 +72,7 @@ export class Preloader extends Scene {
       if (msg?.type === "storage-loaded" && msg.key === "cache") {
         try {
           let initialState = null;
-          if (msg.value) initialState = JSON.parse(msg.value);
+          // if (msg.value) initialState = JSON.parse(msg.value);
           this.registry.set("initialState", initialState);
           this.scene.start("Game");
         } catch (e) {
