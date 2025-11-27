@@ -20,9 +20,6 @@ export class Game extends Phaser.Scene {
 
   constructor() {
     super("Game");
-    EventBus.on('hydrate-state', (data) => {
-      console.log(data);
-    });
   }
 
   public removeWorldItem(item: WorldItem) {

@@ -5,7 +5,6 @@ import { IRefPhaserGame, PhaserGame } from "./PhaserGame";
 import { EventBus } from "./game/EventBus";
 
 const App = () => {
-  const [gameReady, setGameReady] = useState(false);
   const [state, dispatch] = useReducer(reducer, {
     thronglet: {
       birth: null,
@@ -15,15 +14,9 @@ const App = () => {
   //  References to the PhaserGame component (game and scene are exposed)
   const phaserRef = useRef<IRefPhaserGame | null>(null);
 
-  const onCurrentActiveScene = (scene: Phaser.Scene) => {
-    if (scene.scene.key === "Game") {
-      EventBus.emit("hydrate-state", state);
-    }
-  };
-
   return (
     <div className="c-app">
-      <PhaserGame ref={phaserRef} currentActiveScene={onCurrentActiveScene} />
+      <PhaserGame ref={phaserRef} />
     </div>
   );
 }

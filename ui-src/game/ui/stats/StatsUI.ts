@@ -154,9 +154,8 @@ export class StatsUI {
   }
 
   private updateAge() {
-    // const ageDays = Math.floor(this.scene.thronglet.stats.ageDays || 0);
-    const placeholder = 1;
-    this.ageValue.setText(placeholder.toString());
+    const ageDays = this.scene.thronglet.stats.getAgeDays();
+    this.ageValue.setText(ageDays.toString());
   }
 
   // ----------------------------------------------------------
