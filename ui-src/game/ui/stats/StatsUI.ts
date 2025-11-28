@@ -70,7 +70,7 @@ export class StatsUI {
   // STATS GROUPS (fed, amused, clean)
   // ----------------------------------------------------------
   private createStats() {
-    const labels = ["FED", "AMUSED", "CLEAN"];
+    const labels = ["Fed", "Amused", "Clean"];
     let x = 28;
     let y = 120;
 
@@ -134,7 +134,7 @@ export class StatsUI {
   private createAgeLine() {
     const y = 238;
 
-    this.ageLabel = this.scene.add.text(28, y, "AGE", {
+    this.ageLabel = this.scene.add.text(28, y, "Age", {
       fontSize: 8,
       lineSpacing: 16,
       color: "#ffffff",
@@ -183,5 +183,15 @@ export class StatsUI {
       padding,
       padding
     );
+  }
+
+  // ----------------------------------------------------------
+  // DESTROY
+  // ----------------------------------------------------------
+  public destroy() {
+    this.scene.scale.off("resize", () => this.position());
+    this.scene.events.off("update", this.update, this);
+    this.container.destroy();
+    this.container = null as any;
   }
 }

@@ -101,6 +101,7 @@ export class Thronglet extends Phaser.GameObjects.Sprite {
    * Update should be called every frame from the scene.
    */
   public update(time: number, delta: number) {
+    if (this.currentAction === "dead") return;
     this.stats.update(delta);
     this.appearance.update();
   }

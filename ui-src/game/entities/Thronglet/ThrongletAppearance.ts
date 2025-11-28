@@ -48,9 +48,7 @@ export class ThrongletAppearance {
       this.currentKey = animKey;
     }
 
-    if (action === "pathing" || action === "seeking") {
-      this.thronglet.setFlipX(dir.includes("left"));
-    }
+    this.thronglet.setFlipX(dir.includes("left"));
   }
 
   playTemporaryAnimation(key: string, onComplete?: () => void) {

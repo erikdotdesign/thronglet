@@ -41,21 +41,30 @@ export class ThrongletBehavior {
   }
 
   private findClosestItem(items: WorldItem[]): WorldItem | null {
+    const data = this.thronglet.data;
+    const fed = data.get("fed");
+    const amused = data.get("amused");
+
+    const desiredType = fed < amused ? "apple" : "ball";
+
+    const filtered = items.filter(i => i.type === desiredType && i.active);
+
+    const pool = filtered.length > 0 ? filtered : items.filter(i => i.active);
+
     const origin = new Phaser.Math.Vector2(this.thronglet.x, this.thronglet.y);
 
-    let closest = null;
+    let best = null;
     let minDist = Infinity;
 
-    for (const it of items) {
-      if (!it.active) continue;
+    for (const it of pool) {
       const d = Phaser.Math.Distance.Between(it.x, it.y, origin.x, origin.y);
       if (d < minDist) {
         minDist = d;
-        closest = it;
+        best = it;
       }
     }
 
-    return closest;
+    return best;
   }
 
   /** Move to the item, then interact */

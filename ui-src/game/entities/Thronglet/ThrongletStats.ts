@@ -1,5 +1,6 @@
 import Phaser from "phaser";
 import type { Thronglet } from "./Thronglet";
+import { EventBus } from "../../EventBus";
 
 export class ThrongletStats {
   private thronglet: Thronglet;
@@ -47,8 +48,6 @@ export class ThrongletStats {
   }
 
   update(delta: number) {
-    if (this.thronglet.currentAction === "dead") return;
-
     this.decayTimer += delta;
     if (this.decayTimer >= 1000) {
       this.decayTimer = 0;
@@ -66,6 +65,7 @@ export class ThrongletStats {
 
     if (fed <= 0) {
       this.thronglet.setAction("dead");
+      EventBus.emit("thronglet-died");
 
       if (!this.thronglet.data.get("death")) {
         const death = Date.now();

@@ -141,23 +141,6 @@ export class ToolbarUI {
       (this.scene as any).spawnWorldItem(itemType, itemTile.getCenterX(), itemTile.getCenterY());
   }
 
-  private setupResizeListener() {
-    this.scene.scale.on("resize", () => this.position());
-    this.position();
-  }
-
-  private position() {
-    const cam = this.scene.cameras.main;
-    const bounds = this.container.getBounds();
-
-    const padding = 12;
-
-    this.container.setPosition(
-      cam.width - bounds.width - padding,
-      cam.height - bounds.height - padding
-    );
-  }
-
   private handleSpongeScrub(
     clone: Phaser.GameObjects.Sprite,
     cooldown: { value: number }
@@ -190,5 +173,31 @@ export class ToolbarUI {
     // modify stats
     const cleanliness = thronglet.data.get("clean") || 0;
     thronglet.data.set("clean", Math.min(100, cleanliness + 4));
+  }
+
+  private setupResizeListener() {
+    this.scene.scale.on("resize", () => this.position());
+    this.position();
+  }
+
+  private position() {
+    const cam = this.scene.cameras.main;
+    const bounds = this.container.getBounds();
+
+    const padding = 12;
+
+    this.container.setPosition(
+      cam.width - bounds.width - padding,
+      cam.height - bounds.height - padding
+    );
+  }
+
+  // ----------------------------------------------------------
+  // DESTROY
+  // ----------------------------------------------------------
+  public destroy() {
+    this.scene.scale.off("resize", () => this.position());
+    this.container.destroy();
+    this.container = null as any;
   }
 }

@@ -4,6 +4,7 @@ import { Thronglet } from "../entities/Thronglet/Thronglet";
 import { Egg } from "../entities/Thronglet/Egg";
 import { ToolbarUI } from "../ui/toolbar/ToolbarUI";
 import { StatsUI } from "../ui/stats/StatsUI";
+import { GameOverModalUI } from "../ui/game-over-modal/GameOverModalUI";
 import { Apple } from "../entities/items/Apple";
 import { Ball } from "../entities/items/Ball";
 import { registerItemAnimations } from "../entities/items/ItemAnimations";
@@ -15,12 +16,16 @@ export class Game extends Phaser.Scene {
   public map!: Phaser.Tilemaps.Tilemap;
   public thronglet!: Thronglet;
   public toolbar!: ToolbarUI;
+  public gameOverModal!: GameOverModalUI;
   public stats!: StatsUI;
 
   public worldItems: WorldItem[] = [];
 
   constructor() {
     super("Game");
+    EventBus.on("thronglet-died", () => {
+      this.handleGameOver();
+    });
   }
 
   public removeWorldItem(item: WorldItem) {
@@ -44,14 +49,20 @@ export class Game extends Phaser.Scene {
     }
   }
 
-  public spawnThronglet(birth: boolean = false) {
+  public spawnThronglet() {
     const thronglet = new Thronglet(this);
     this.thronglet = thronglet;
     const toolbar = new ToolbarUI(this);
     this.toolbar = toolbar;
     const stats = new StatsUI(this);
     this.stats = stats;
+    const gameOverModal = new GameOverModalUI(this);
+    this.gameOverModal = gameOverModal;
     thronglet.setAction("pathing");
+  }
+
+  private handleGameOver() {
+    this.gameOverModal.show();
   }
 
   create() {
