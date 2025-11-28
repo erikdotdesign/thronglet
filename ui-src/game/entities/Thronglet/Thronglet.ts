@@ -85,7 +85,22 @@ export class Thronglet extends Phaser.GameObjects.Sprite {
   }
 
   public playWithBall(ball: WorldItem) {
-    this.setAction("playing", this.faceTargetDirection(ball));
+    const direction = this.faceTargetDirection(ball);
+    this.setAction("playing", direction);
+    this.scene.tweens.add({
+      targets: ball,
+      y: ball.y - 10,
+      duration: 250,
+      yoyo: true,
+      delay: 250
+    });
+    this.scene.tweens.add({
+      targets: ball,
+      x: ball.x + (direction.includes('left') ? -50 : 50),
+      duration: 1000,
+      yoyo: false,
+      delay: 250
+    });
     ball.playInteractAnimation(() => {
       // Cleanup apple
       (this.scene as Game).removeWorldItem(ball);
