@@ -1,12 +1,12 @@
 import Phaser from "phaser";
-import type { Thronglet } from "./Thronglet";
+import type { Thronglet, ThrongletDirection } from "./Thronglet";
 import type { WorldItem } from "../items/WorldItem";
 import { Game } from "../../scenes/Game";
 
 type MoveRequest = {
   targetTileX: number;
   targetTileY: number;
-  direction?: string;
+  direction?: ThrongletDirection;
   target?: WorldItem;
   onComplete?: () => void;
 };
@@ -66,7 +66,7 @@ export class ThrongletMovement {
       { dx: 0, dy: -1, dir: "up-right" },
       { dx: 0, dy: +1, dir: "down-left" },
       { dx: +1, dy: 0, dir: "down-right" },
-      { dx: 0, dy: 0, dir: "none" },
+      { dx: 0, dy: 0, dir: "idle" },
     ];
 
     const validMoves = neighbors.filter((n) =>
@@ -79,7 +79,7 @@ export class ThrongletMovement {
     this.queueMove({
       targetTileX: currentTile.x + choice.dx,
       targetTileY: currentTile.y + choice.dy,
-      direction: choice.dir,
+      direction: choice.dir as ThrongletDirection,
     });
   }
 
@@ -93,7 +93,7 @@ export class ThrongletMovement {
 
   /** PROCESS the next move in the queue */
   private processNextMove() {
-    if (["eating", "playing", "dead", "hungry", "bored", "cleaning"].includes(this.thronglet.currentAction)) {
+    if (!["pathing", "seeking"].includes(this.thronglet.currentAction)) {
       this.isMoving = false;
       this.currentTarget = null;
       this.movementQueue = [];
@@ -104,7 +104,7 @@ export class ThrongletMovement {
     if (!next) {
       this.isMoving = false;
       this.currentTarget = null;
-      this.thronglet.setAction("idle");
+      this.thronglet.setAction("pathing", "idle");
       this.startRandomMoveTimer();
       return;
     }
@@ -137,8 +137,8 @@ export class ThrongletMovement {
 
   /** FOLLOW a path step by step */
   private followPath(
-    path: { x: number; y: number; direction: string }[],
-    directionOverride?: string,
+    path: { x: number; y: number; direction: ThrongletDirection }[],
+    directionOverride?: ThrongletDirection,
     onComplete?: () => void
   ) {
     if (path.length === 0) {
@@ -153,7 +153,7 @@ export class ThrongletMovement {
     const worldX = map.getTileAt(nextStep.x, nextStep.y)!.getCenterX();
     const worldY = map.getTileAt(nextStep.x, nextStep.y)!.getCenterY();
 
-    thronglet.setAction(this.currentTarget ? "seeking" : "walking", directionOverride || nextStep.direction);
+    thronglet.setAction(this.currentTarget ? "seeking" : "pathing", directionOverride || nextStep.direction);
 
     thronglet.scene.tweens.add({
       targets: thronglet,
@@ -165,14 +165,9 @@ export class ThrongletMovement {
     });
   }
 
-  /** CHECK if moving toward an item */
-  public isMovingToward(item: WorldItem) {
-    return this.currentTarget === item;
-  }
-
   /** SIMPLE ISO PATHFINDING */
   public getIsoPath(current: Phaser.Tilemaps.Tile, target: Phaser.Tilemaps.Tile) {
-    const path: { x: number; y: number; direction: string }[] = [];
+    const path: { x: number; y: number; direction: ThrongletDirection }[] = [];
     let x = current.x;
     let y = current.y;
 
@@ -181,7 +176,7 @@ export class ThrongletMovement {
       safety++;
       let dx = 0,
         dy = 0,
-        direction = "idle";
+        direction: ThrongletDirection = "idle";
 
       const xDiff = target.x - x;
       const yDiff = target.y - y;

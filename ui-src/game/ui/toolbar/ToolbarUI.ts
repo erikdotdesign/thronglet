@@ -1,12 +1,12 @@
 import { Game } from "../../scenes/Game";
 
 export class ToolbarUI {
-  private scene: Phaser.Scene;
+  private scene: Game;
   private container: Phaser.GameObjects.Container;
   private frame: Phaser.GameObjects.Image;
   private scrubCooldown = { value: 0 };
 
-  constructor(scene: Phaser.Scene) {
+  constructor(scene: Game) {
     this.scene = scene;
 
     this.container = this.scene.add.container(0, 0)
@@ -74,6 +74,7 @@ export class ToolbarUI {
     startFrame: number,
     pointer: Phaser.Input.Pointer
   ) {
+    if (!this.scene.thronglet) return;
     const matrix = btn.getWorldTransformMatrix();
     const worldX = matrix.tx;
     const worldY = matrix.ty;
@@ -116,12 +117,14 @@ export class ToolbarUI {
   }
 
   private tryDrop(clone: Phaser.GameObjects.Image, pointer: Phaser.Input.Pointer) {
+    if (!this.scene.thronglet) return;
+    
     const worldX = pointer.worldX;
     const worldY = pointer.worldY;
 
     // Reset appearence if cleaning
     if ((this.scene as Game).thronglet.currentAction === "cleaning") {
-      (this.scene as Game).thronglet.setAction("idle");
+      (this.scene as Game).thronglet.setAction("pathing", "idle");
     }
 
     const itemTile = (this.scene as Game).map.getTileAtWorldXY(worldX, worldY);
@@ -186,6 +189,6 @@ export class ToolbarUI {
 
     // modify stats
     const cleanliness = thronglet.data.get("clean") || 0;
-    thronglet.data.set("clean", Math.min(100, cleanliness + 2));
+    thronglet.data.set("clean", Math.min(100, cleanliness + 4));
   }
 }

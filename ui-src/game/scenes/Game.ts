@@ -44,12 +44,25 @@ export class Game extends Phaser.Scene {
     }
   }
 
+  public spawnThronglet(birth: boolean = false) {
+    const thronglet = new Thronglet(this);
+    this.thronglet = thronglet;
+    const toolbar = new ToolbarUI(this);
+    this.toolbar = toolbar;
+    const stats = new StatsUI(this);
+    this.stats = stats;
+    thronglet.setAction("pathing");
+  }
+
   create() {
     registerThrongletAnimations(this);
     registerItemAnimations(this);
-    const { map } = createIsoMap(this);
-    this.map = map;
-    new Egg(this);
+    createIsoMap(this);
+    if (this.registry.get("initialState")) {
+      this.spawnThronglet();
+    } else {
+      new Egg(this);
+    }
     EventBus.emit('current-scene-ready', this);
   }
 }

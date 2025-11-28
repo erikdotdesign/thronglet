@@ -72,7 +72,7 @@ export class Preloader extends Scene {
       if (msg?.type === "storage-loaded" && msg.key === "cache") {
         try {
           let initialState = null;
-          // if (msg.value) initialState = JSON.parse(msg.value);
+          if (msg.value) initialState = JSON.parse(msg.value);
           this.registry.set("initialState", initialState);
           this.scene.start("Game");
         } catch (e) {

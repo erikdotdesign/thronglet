@@ -1,8 +1,5 @@
 import Phaser from "phaser";
-import { Thronglet } from "./Thronglet";
 import { Game } from "../../scenes/Game";
-import { ToolbarUI } from "../../ui/toolbar/ToolbarUI";
-import { StatsUI } from "../../ui/stats/StatsUI";
 
 export class Egg extends Phaser.GameObjects.Sprite {
   private cracked = false;
@@ -58,16 +55,8 @@ export class Egg extends Phaser.GameObjects.Sprite {
   }
 
   private hatch(game: Game) {
-    // Spawn a new thronglet at the egg's position
-    const thronglet = new Thronglet(game);
-    thronglet.setPosition(this.x, this.y);
-    game.thronglet = thronglet;
-    thronglet.appearance.playTemporaryAnimation("thronglet_happyJump-clean");
-    // Show UI
-    const toolbar = new ToolbarUI(game);
-    game.toolbar = toolbar;
-    const stats = new StatsUI(game);
-    game.stats = stats;
+    // Spawn a new thronglet
+    game.spawnThronglet(true);
     // Remove egg
     this.destroy();
   }

@@ -13,13 +13,21 @@ export class ThrongletStats {
 
     if (cache) {
       const thrCache = cache.thronglet;
-      console.log(thrCache);
+
+      // 1. Set birth/death first
       thronglet.data.set({
         birth: thrCache.birth,
-        death: thrCache.death,
-        amused: thrCache.death ? 0 : 100,
-        fed: thrCache.death ? 0 : 100,
-        clean: thrCache.death ? 0 : 100
+        death: thrCache.death
+      });
+
+      // 2. Now safely compute aged stats
+      const agedStats = this.getAgedStats();
+
+      // 3. Apply stat values
+      thronglet.data.set({
+        amused: thrCache.death ? 0 : agedStats,
+        fed:    thrCache.death ? 0 : agedStats,
+        clean:  thrCache.death ? 0 : agedStats
       });
     } else {
       const birth = Date.now();
@@ -44,9 +52,9 @@ export class ThrongletStats {
     this.decayTimer += delta;
     if (this.decayTimer >= 1000) {
       this.decayTimer = 0;
-      this.decay("amused", 1);
       this.decay("fed", 1);
-      this.decay("clean", 1);
+      this.decay("amused", 0.75);
+      this.decay("clean", 0.5);
     }
 
     // Update state flags based on thresholds
@@ -91,6 +99,19 @@ export class ThrongletStats {
   private decay(key: string, rate: number) {
     const newValue = Phaser.Math.Clamp(this.thronglet.data.get(key) - rate, 0, 100);
     this.thronglet.data.set(key, newValue);
+  }
+
+  private getAgedStats(age = this.getAgeDays()) {
+    switch(age) {
+      case 0:
+        return 75;
+      case 1:
+        return 50;
+      case 2:
+        return 25;
+      case 3:
+        return 0;
+    }
   }
 
   public getHygiene(): "clean" | "dirty" {

@@ -25,17 +25,13 @@ export class ThrongletBehavior {
 
   /** Find nearest apple/ball and send the thronglet to it */
   private scanForItems() {
-    if (["eating", "playing", "dead"].includes(this.thronglet.currentAction)) return;
-    if (this.currentTarget) return;
+    if (!["pathing", "hungry", "bored"].includes(this.thronglet.currentAction)) return;
 
     const items = this.getAllInteractableItems();
     if (items.length === 0) return;
 
     const nearest = this.findClosestItem(items);
     if (!nearest) return;
-
-    // If we're already going toward this item, don't restart movement
-    if (this.thronglet.movement.isMovingToward(nearest)) return;
 
     this.goToItem(nearest);
   }

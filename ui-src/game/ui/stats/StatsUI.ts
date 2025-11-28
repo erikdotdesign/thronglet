@@ -162,6 +162,7 @@ export class StatsUI {
   // UPDATE LOOP
   // ----------------------------------------------------------
   public update() {
+    if (!this.scene.thronglet) return;
     this.updateAvatar();
     this.updateStats();
     this.updateAge();

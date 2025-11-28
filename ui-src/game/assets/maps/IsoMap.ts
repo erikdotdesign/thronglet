@@ -1,6 +1,7 @@
 import Phaser from "phaser";
+import { Game } from "../../scenes/Game";
 
-export function createIsoMap(scene: Phaser.Scene) {
+export function createIsoMap(scene: Game) {
   const windowWidth = 704;
   const windowHeight = 704;
 
@@ -13,8 +14,8 @@ export function createIsoMap(scene: Phaser.Scene) {
   const offsetX = windowWidth / 2 - map.tileWidth / 2;
   const offsetY = (windowHeight / 2) - (mapPixelHeight / 2);
 
-  const floorLayer = map.createLayer("floor", tileset, offsetX, offsetY) as Phaser.Tilemaps.TilemapLayer;
+  const floorLayer = map.createLayer("floor", tileset, offsetX, offsetY + 16) as Phaser.Tilemaps.TilemapLayer;
   floorLayer.setDepth(0);
 
-  return { map, floorLayer, offsetX, offsetY };
+  scene.map = map;
 };

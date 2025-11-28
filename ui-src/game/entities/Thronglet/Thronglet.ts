@@ -9,7 +9,7 @@ import { WorldItem } from "../items/WorldItem";
 export type ThrongletAction =
   | "idle"
   | "seeking"
-  | "walking"
+  | "pathing"
   | "hungry"
   | "bored"
   | "happy-jump"
@@ -24,7 +24,7 @@ export type ThrongletDirection =
   | "up-right"
   | "down-left"
   | "down-right"
-  | "none";
+  | "idle";
 
 export class Thronglet extends Phaser.GameObjects.Sprite {
   // private map!: Phaser.Tilemaps.Tilemap;
@@ -34,7 +34,7 @@ export class Thronglet extends Phaser.GameObjects.Sprite {
   public behavior!: ThrongletBehavior;
 
   public currentAction: ThrongletAction = "idle";
-  public direction: ThrongletDirection = "none";
+  public direction: ThrongletDirection = "idle";
 
   constructor(scene: Phaser.Scene, position?: { x: number; y: number }) {
     const map = (scene as Game).map;
@@ -63,7 +63,7 @@ export class Thronglet extends Phaser.GameObjects.Sprite {
    * Set the current action and optionally direction.
    * Higher-priority actions (like dead) cannot be overridden.
    */
-  public setAction(action: ThrongletAction, direction: ThrongletDirection = "none") {
+  public setAction(action: ThrongletAction, direction: ThrongletDirection = "idle") {
     if (this.currentAction === "dead" && action !== "dead") return; // dead always wins
     this.currentAction = action;
     this.direction = direction;
@@ -77,9 +77,9 @@ export class Thronglet extends Phaser.GameObjects.Sprite {
       apple.destroy();
       // Update stats
       const fed = this.data.get("fed") || 0;
-      this.data.set("fed", Math.min(100, fed + 25));
-      // Optionally reset to idle
-      this.setAction("idle");
+      this.data.set("fed", Math.min(100, fed + 35));
+      // Optionally reset to pathing
+      this.setAction("pathing");
     });
   }
 
@@ -91,9 +91,9 @@ export class Thronglet extends Phaser.GameObjects.Sprite {
       ball.destroy();
       // Update stats
       const amused = this.data.get("amused") || 0;
-      this.data.set("amused", Math.min(100, amused + 25));
-      // Optionally reset to idle
-      this.setAction("idle");
+      this.data.set("amused", Math.min(100, amused + 35));
+      // Optionally reset to pathing
+      this.setAction("pathing");
     });
   }
 
