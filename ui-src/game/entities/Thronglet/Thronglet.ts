@@ -69,10 +69,6 @@ export class Thronglet extends Phaser.GameObjects.Sprite {
     this.direction = direction;
   }
 
-  public setDirection(direction: ThrongletDirection = "idle") {
-    this.direction = direction;
-  }
-
   public eatApple(apple: WorldItem) {
     this.setAction("eating", this.faceTargetDirection(apple));
     apple.playInteractAnimation(() => {
@@ -82,6 +78,7 @@ export class Thronglet extends Phaser.GameObjects.Sprite {
       // Update stats
       const fed = this.data.get("fed") || 0;
       this.data.set("fed", Math.min(100, fed + 35));
+      this.stats.markCaredFor();
       // Optionally reset to pathing
       this.setAction("pathing");
     });
@@ -96,9 +93,17 @@ export class Thronglet extends Phaser.GameObjects.Sprite {
       // Update stats
       const amused = this.data.get("amused") || 0;
       this.data.set("amused", Math.min(100, amused + 35));
+      this.stats.markCaredFor();
       // Optionally reset to pathing
       this.setAction("pathing");
     });
+  }
+  
+  public spongeBath() {
+    this.setAction("cleaning");
+    const cleanliness = this.data.get("clean") || 0;
+    this.data.set("clean", Math.min(100, cleanliness + 4));
+    this.stats.markCaredFor();
   }
 
   private faceTargetDirection(target: Phaser.GameObjects.Sprite) {

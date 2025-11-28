@@ -146,7 +146,7 @@ export class ToolbarUI {
     cooldown: { value: number }
   ) {
     const scene = this.scene as Game;
-    const thronglet = scene.thronglet; // however you reference it
+    const thronglet = scene.thronglet;
 
     if (["dead", "playing", "eating", "seeking"].includes(thronglet.currentAction)) return;
 
@@ -156,10 +156,10 @@ export class ToolbarUI {
       return;
     }
 
-    // bounding-box overlap
+    // clear cleaning action if no overlap
     if (!Phaser.Geom.Intersects.RectangleToRectangle(clone.getBounds(), thronglet.getBounds())) {
       if (thronglet.currentAction === "cleaning") {
-        thronglet.setAction("idle");
+        thronglet.setAction("pathing", "idle");
       }
       return;
     }
@@ -167,12 +167,7 @@ export class ToolbarUI {
     // reset cooldown (ms)
     cooldown.value = 120;
 
-    // trigger action
-    thronglet.setAction("cleaning");
-
-    // modify stats
-    const cleanliness = thronglet.data.get("clean") || 0;
-    thronglet.data.set("clean", Math.min(100, cleanliness + 4));
+    thronglet.spongeBath();
   }
 
   private setupResizeListener() {

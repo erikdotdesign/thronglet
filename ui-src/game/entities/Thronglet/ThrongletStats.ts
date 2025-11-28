@@ -18,7 +18,8 @@ export class ThrongletStats {
       // 1. Set birth/death first
       thronglet.data.set({
         birth: thrCache.birth,
-        death: thrCache.death
+        death: thrCache.death,
+        lastCaredFor: thrCache.lastCaredFor
       });
 
       // 2. Now safely compute aged stats
@@ -33,17 +34,19 @@ export class ThrongletStats {
     } else {
       const birth = Date.now();
       const death = null;
+      const lastCaredFor = birth;
 
       thronglet.data.set({
         birth,
         death,
+        lastCaredFor,
         amused: 100,
         fed: 100,
         clean: 100
       });
 
       // Only write once during creation
-      this.saveCache(birth, death);
+      this.saveCache(birth, death, lastCaredFor);
     }
   }
 
@@ -56,12 +59,11 @@ export class ThrongletStats {
       this.decay("clean", 0.5);
     }
 
-    // Update state flags based on thresholds
-    const fed = this.thronglet.data.get("fed");
-    const amused = this.thronglet.data.get("amused");
-
     // Dont set next action until current action is finished
     if (["seeking", "playing", "eating", "cleaning"].includes(this.thronglet.currentAction)) return;
+
+    const fed = this.thronglet.data.get("fed");
+    const amused = this.thronglet.data.get("amused");
 
     if (fed <= 0) {
       this.thronglet.setAction("dead");
@@ -70,7 +72,11 @@ export class ThrongletStats {
       if (!this.thronglet.data.get("death")) {
         const death = Date.now();
         this.thronglet.data.set("death", death);
-        this.saveCache(this.thronglet.data.get("birth"), death);
+        this.saveCache(
+          this.thronglet.data.get("birth"), 
+          death, 
+          this.thronglet.data.get("lastCaredFor")
+        );
       }
     } else if (fed < 30) {
       this.thronglet.setAction("hungry");
@@ -81,14 +87,14 @@ export class ThrongletStats {
     }
   }
 
-  private saveCache(birth: number, death: number | null) {
+  private saveCache(birth: number, death: number | null, lastCaredFor?: number) {
     parent.postMessage(
       {
         pluginMessage: {
           type: "save-storage",
           key: "cache",
           value: JSON.stringify({
-            thronglet: { birth, death }
+            thronglet: { birth, death, lastCaredFor }
           })
         }
       },
@@ -101,8 +107,8 @@ export class ThrongletStats {
     this.thronglet.data.set(key, newValue);
   }
 
-  private getAgedStats(age = this.getAgeDays()) {
-    switch(age) {
+  private getAgedStats(daysSinceCare = this.getDaysSinceLastCare()) {
+    switch(daysSinceCare) {
       case 0:
         return 75;
       case 1:
@@ -118,6 +124,21 @@ export class ThrongletStats {
     return this.thronglet.data.get("clean") < 50 ? "dirty" : "clean";
   }
 
+  public getMood() {
+    const fed = this.thronglet.data.get("fed");
+    const amused = this.thronglet.data.get("amused");
+
+    if (fed <= 0) {
+      return "dead";
+    } else if (fed < 30) {
+      return "hungry";
+    } else if (amused < 30) {
+      return "bored";
+    } else {
+      return "normal";
+    }
+  }
+
   public getAgeDays(): number {
     const birth = this.thronglet.data.get("birth");
     const death = this.thronglet.data.get("death");
@@ -126,5 +147,20 @@ export class ThrongletStats {
     const ms = end - birth;
 
     return Math.floor(ms / (1000 * 60 * 60 * 24));
+  }
+
+  public getDaysSinceLastCare(): number {
+    const lastCaredFor = this.thronglet.data.get("lastCaredFor");
+    return Math.floor((Date.now() - lastCaredFor) / (1000 * 60 * 60 * 24));
+  }
+
+  public markCaredFor() {
+    const now = Date.now();
+    this.thronglet.data.set("lastCaredFor", now);
+    this.saveCache(
+      this.thronglet.data.get("birth"),
+      this.thronglet.data.get("death"),
+      now
+    );
   }
 }

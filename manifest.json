@@ -13,10 +13,14 @@
     "slides",
     "buzz"
   ],
+  "permissions": [
+    "currentuser"
+  ],
   "networkAccess": {
     "allowedDomains": [
       "https://fonts.googleapis.com",
-      "https://fonts.gstatic.com"
+      "https://fonts.gstatic.com",
+      "https://s3-alpha.figma.com/"
     ]
   }
 }

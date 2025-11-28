@@ -73,9 +73,7 @@ export class GameOverModalUI {
   private onPlayAgain() {
     this.scene.registry.destroy();
     this.scene.scene.restart();
-    this.scene.toolbar.destroy();
-    this.scene.stats.destroy();
-    this.scene.gameOverModal.destroy();
+    this.scene.destroyUI();
     parent.postMessage(
       {
         pluginMessage: {

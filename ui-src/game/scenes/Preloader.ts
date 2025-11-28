@@ -15,6 +15,8 @@ import STATS_SPRITE from "../assets/images/ui/stats.png";
 import STATS_AVATARS_SPRITE from "../assets/images/ui/stats-avatars.png";
 import GAME_OVER_MODAL_SPRITE from "../assets/images/ui/game-over-modal.png";
 import PLAY_AGAIN_BUTTON_SPRITE from "../assets/images/ui/play-again-button.png";
+import SHARE_FRAME_SPRITE from "../assets/images/ui/share-frame.png";
+import SHARE_BUTTON_SPRITE from "../assets/images/ui/share-button.png";
 // Map
 import TILES from "../assets/images/tiles.png";
 import TILE_JSON from "../assets/maps/tilemap.json";
@@ -62,6 +64,8 @@ export class Preloader extends Scene {
     this.load.spritesheet("ui_stats-avatars", STATS_AVATARS_SPRITE, { frameWidth: 192, frameHeight: 192 });
     this.load.spritesheet("ui_game-over-modal", GAME_OVER_MODAL_SPRITE, { frameWidth: 456, frameHeight: 344 });
     this.load.spritesheet("ui_play-again-button", PLAY_AGAIN_BUTTON_SPRITE, { frameWidth: 208, frameHeight: 72 });
+    this.load.spritesheet("ui_share-frame", SHARE_FRAME_SPRITE, { frameWidth: 176, frameHeight: 176 });
+    this.load.spritesheet("ui_share-button", SHARE_BUTTON_SPRITE, { frameWidth: 136, frameHeight: 136 });
     // Fonts
     this.load.font('PressStart2P', PRESS_P_2_START_FONT);
   }

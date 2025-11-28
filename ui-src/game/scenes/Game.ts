@@ -4,6 +4,7 @@ import { Thronglet } from "../entities/Thronglet/Thronglet";
 import { Egg } from "../entities/Thronglet/Egg";
 import { ToolbarUI } from "../ui/toolbar/ToolbarUI";
 import { StatsUI } from "../ui/stats/StatsUI";
+import { ShareUI } from "../ui/share/ShareUI";
 import { GameOverModalUI } from "../ui/game-over-modal/GameOverModalUI";
 import { Apple } from "../entities/items/Apple";
 import { Ball } from "../entities/items/Ball";
@@ -17,6 +18,7 @@ export class Game extends Phaser.Scene {
   public thronglet!: Thronglet;
   public toolbar!: ToolbarUI;
   public gameOverModal!: GameOverModalUI;
+  public share!: ShareUI;
   public stats!: StatsUI;
 
   public worldItems: WorldItem[] = [];
@@ -49,16 +51,29 @@ export class Game extends Phaser.Scene {
     }
   }
 
-  public spawnThronglet() {
-    const thronglet = new Thronglet(this);
-    this.thronglet = thronglet;
+  public createUI() {
     const toolbar = new ToolbarUI(this);
     this.toolbar = toolbar;
     const stats = new StatsUI(this);
     this.stats = stats;
+    const share = new ShareUI(this);
+    this.share = share;
     const gameOverModal = new GameOverModalUI(this);
     this.gameOverModal = gameOverModal;
+  }
+
+  public destroyUI() {
+    this.toolbar.destroy();
+    this.stats.destroy();
+    this.share.destroy();
+    this.gameOverModal.destroy();
+  }
+
+  public spawnThronglet() {
+    const thronglet = new Thronglet(this);
+    this.thronglet = thronglet;
     thronglet.setAction("pathing");
+    this.createUI();
   }
 
   private handleGameOver() {
