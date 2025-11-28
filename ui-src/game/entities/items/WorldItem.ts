@@ -20,6 +20,6 @@ export abstract class WorldItem extends Phaser.GameObjects.Sprite {
   }
 
   abstract playSpawnAnimation(): void;
-  abstract playInteractAnimation(onComplete: () => void): void;
+  abstract playInteractAnimation(onComplete: () => void, opts?: any): void;
   abstract interact(thronglet: Thronglet): void;
 }
