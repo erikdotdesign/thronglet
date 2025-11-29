@@ -1,7 +1,4 @@
 import { Boot } from "./scenes/Boot";
-// import { GameOver } from "./scenes/GameOver";
-// import { GameOld as MainGameOld } from "./scenes/GameOld";
-// import { MainMenu } from "./scenes/MainMenu";
 import { AUTO, Game } from 'phaser';
 import { Preloader } from "./scenes/Preloader";
 import { Game as MainGame } from "./scenes/Game";
@@ -18,9 +15,6 @@ const config: Phaser.Types.Core.GameConfig = {
   scene: [
     Boot,
     Preloader,
-    // MainMenu,
-    // MainGame,
-    // GameOver,
     MainGame
   ]
 };
