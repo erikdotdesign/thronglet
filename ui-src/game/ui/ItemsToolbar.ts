@@ -1,6 +1,6 @@
-import { Game } from "../../scenes/Game";
+import { Game } from "../scenes/Game";
 
-export class ToolbarUI {
+export class ItemsToolbar {
   private scene: Game;
   private container: Phaser.GameObjects.Container;
   private frame: Phaser.GameObjects.Image;

@@ -18,7 +18,7 @@ import PLAY_AGAIN_BUTTON_SPRITE from "../assets/images/ui/play-again-button.png"
 import SHARE_FRAME_SPRITE from "../assets/images/ui/share-frame.png";
 import SHARE_BUTTON_SPRITE from "../assets/images/ui/share-button.png";
 // Map
-import TILES from "../assets/images/tiles.png";
+import TILES from "../assets/images/map/tiles.png";
 import TILE_JSON from "../assets/maps/tilemap.json";
 // Fonts
 import PRESS_P_2_START_FONT from "../assets/fonts/PressStart2P-Regular.ttf";

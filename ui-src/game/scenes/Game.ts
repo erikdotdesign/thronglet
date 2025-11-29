@@ -2,10 +2,10 @@ import Phaser from "phaser";
 import { createIsoMap } from "../assets/maps/IsoMap";
 import { Thronglet } from "../entities/Thronglet/Thronglet";
 import { Egg } from "../entities/Thronglet/Egg";
-import { ToolbarUI } from "../ui/toolbar/ToolbarUI";
-import { StatsUI } from "../ui/stats/StatsUI";
-import { ShareUI } from "../ui/share/ShareUI";
-import { GameOverModalUI } from "../ui/game-over-modal/GameOverModalUI";
+import { ItemsToolbar } from "../ui/ItemsToolbar";
+import { StatsToolbar } from "../ui/StatsToolbar";
+import { ShareToolbar } from "../ui/ShareToolbar";
+import { GameOverModalUI } from "../ui/GameOverModal";
 import { Apple } from "../entities/items/Apple";
 import { Ball } from "../entities/items/Ball";
 import { registerItemAnimations } from "../entities/items/ItemAnimations";
@@ -16,10 +16,10 @@ import { EventBus } from "../EventBus";
 export class Game extends Phaser.Scene {
   public map!: Phaser.Tilemaps.Tilemap;
   public thronglet!: Thronglet;
-  public toolbar!: ToolbarUI;
+  public itemsToolbar!: ItemsToolbar;
+  public shareToolbar!: ShareToolbar;
+  public statsToolbar!: StatsToolbar;
   public gameOverModal!: GameOverModalUI;
-  public share!: ShareUI;
-  public stats!: StatsUI;
 
   public worldItems: WorldItem[] = [];
 
@@ -52,20 +52,20 @@ export class Game extends Phaser.Scene {
   }
 
   public createUI() {
-    const toolbar = new ToolbarUI(this);
-    this.toolbar = toolbar;
-    const stats = new StatsUI(this);
-    this.stats = stats;
-    const share = new ShareUI(this);
-    this.share = share;
+    const itemsToolbar = new ItemsToolbar(this);
+    this.itemsToolbar = itemsToolbar;
+    const statsToolbar = new StatsToolbar(this);
+    this.statsToolbar = statsToolbar;
+    const shareToolbar = new ShareToolbar(this);
+    this.shareToolbar = shareToolbar;
     const gameOverModal = new GameOverModalUI(this);
     this.gameOverModal = gameOverModal;
   }
 
   public destroyUI() {
-    this.toolbar.destroy();
-    this.stats.destroy();
-    this.share.destroy();
+    this.itemsToolbar.destroy();
+    this.statsToolbar.destroy();
+    this.shareToolbar.destroy();
     this.gameOverModal.destroy();
   }
 
