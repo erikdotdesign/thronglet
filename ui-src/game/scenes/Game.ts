@@ -58,7 +58,7 @@ export class Game extends Phaser.Scene {
     this.statsToolbar = statsToolbar;
     const shareToolbar = new ShareToolbar(this);
     this.shareToolbar = shareToolbar;
-    const gameOverModal = new GameOverModalUI(this);
+    const gameOverModal = new GameOverModal(this);
     this.gameOverModal = gameOverModal;
   }
 
