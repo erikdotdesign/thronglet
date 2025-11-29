@@ -19,7 +19,7 @@ export class Game extends Phaser.Scene {
   public itemsToolbar!: ItemsToolbar;
   public shareToolbar!: ShareToolbar;
   public statsToolbar!: StatsToolbar;
-  public gameOverModal!: GameOverModalUI;
+  public gameOverModal!: GameOverModal;
 
   public worldItems: WorldItem[] = [];
 
