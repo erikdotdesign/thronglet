@@ -41,8 +41,6 @@ export class Egg extends Phaser.GameObjects.Sprite {
   }
 
   private handleClick() {
-    const game = this.scene as Game;
-
     if (!this.cracked) {
       // FIRST CLICK → crack it
       this.cracked = true;
@@ -51,12 +49,13 @@ export class Egg extends Phaser.GameObjects.Sprite {
     }
 
     // SECOND CLICK → hatch!
-    this.hatch(game);
+    this.hatch();
   }
 
-  private hatch(game: Game) {
+  private hatch() {
+    const game = this.scene as Game;
     // Spawn a new thronglet
-    game.spawnThronglet(true);
+    game.spawnThronglet();
     // Remove egg
     this.destroy();
   }

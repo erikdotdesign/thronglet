@@ -1,5 +1,4 @@
 import { Scene } from 'phaser';
-import { EventBus } from "../EventBus";
 
 // Thronglet sprites
 import THRONGLET_SPRITES from "../assets/images/thronglet/thronglet-sprites.png";
