@@ -5,7 +5,7 @@ import { Egg } from "../entities/Thronglet/Egg";
 import { ItemsToolbar } from "../ui/ItemsToolbar";
 import { StatsToolbar } from "../ui/StatsToolbar";
 import { ShareToolbar } from "../ui/ShareToolbar";
-import { GameOverModalUI } from "../ui/GameOverModal";
+import { GameOverModal } from "../ui/GameOverModal";
 import { Apple } from "../entities/items/Apple";
 import { Ball } from "../entities/items/Ball";
 import { registerItemAnimations } from "../entities/items/ItemAnimations";

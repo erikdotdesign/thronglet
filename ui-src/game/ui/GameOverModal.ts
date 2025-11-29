@@ -1,6 +1,6 @@
 import { Game } from "../scenes/Game";
 
-export class GameOverModalUI {
+export class GameOverModal {
   private scene: Game;
   private container: Phaser.GameObjects.Container;
   private frame: Phaser.GameObjects.Image;
