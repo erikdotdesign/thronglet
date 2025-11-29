@@ -1,3 +1,7 @@
+export const figmaRGB = (r: number, g: number, b: number) => {
+  return { r: r / 255, g: g / 255, b: b / 255 };
+};
+
 export const getDayName = (dateString: string  | number) => {
   const date = new Date(dateString);
   const dayNames = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
@@ -80,6 +84,17 @@ export const getTargetBounds = () => {
   }
 };
 
+export const positionNode = (
+  node: SceneNode
+) => {
+  const targetBounds = getTargetBounds();
+  if (!targetBounds) return;
+
+  // Center inside target
+  node.x = targetBounds.x + (targetBounds.width - node.width) / 2;
+  node.y = targetBounds.y + (targetBounds.height - node.height) / 2;
+};
+
 export const scaleAndPositionNode = (
   node: SceneNode,
   scalePercent = 1,
@@ -121,4 +136,8 @@ export const scaleAndPositionNode = (
   node.y = targetBounds.y + (targetBounds.height - targetHeight) / 2;
 
   return { width: targetWidth, height: targetHeight };
+};
+
+export const capitalize = (str: string): string => {
+  return str.charAt(0).toUpperCase() + str.slice(1).toLowerCase();
 };

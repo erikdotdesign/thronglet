@@ -67,6 +67,7 @@ export class ShareUI {
             img: this.getThrongletBase64(),
             birth: throngletStats.birth,
             death: throngletStats.death,
+            nurtured: throngletStats.lastCaredFor,
             age: this.scene.thronglet.stats.getAgeDays()
           }
         }

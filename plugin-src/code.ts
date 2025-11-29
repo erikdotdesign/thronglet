@@ -1,4 +1,4 @@
-import { scaleAndPositionNode, formatDate } from "./helpers";
+import { formatDate, figmaRGB, positionNode, capitalize } from "./helpers";
 
 figma.showUI(__html__, { themeColors: true, width: 704, height: 704 });
 
@@ -15,6 +15,7 @@ const shareThronglet = async (msg: {
   img: string, 
   birth: number, 
   death: number, 
+  nurtured: number,
   age: number,
   userName: string,
   userImg?: string
@@ -24,96 +25,247 @@ const shareThronglet = async (msg: {
   const base64 = msg.img.split(",")[1];
   const data = figma.base64Decode(base64);
   const throngletImage = figma.createImage(data);
-
-  // Create main card container
-  const card = figma.createFrame();
-  card.resize(440 * 2, 440 * 2);
-  card.name = "Thronglet Card";
-  card.fills = [{ type: "SOLID", color: { r: 0.95, g: 0.95, b: 0.95 } }];
-  card.layoutMode = "VERTICAL";
-  card.primaryAxisSizingMode = "AUTO";
-  card.counterAxisSizingMode = "AUTO";
-  card.paddingTop = 16;
-  card.paddingBottom = 16;
-  card.paddingLeft = 16;
-  card.paddingRight = 16;
-  card.itemSpacing = 12;
-  card.cornerRadius = 16;
-  card.strokeWeight = 2;
-  card.strokes = [{ type: "SOLID", color: { r: 0.85, g: 0.85, b: 0.85 } }];
-
-  // Thronglet Image
-  const imgNode = figma.createRectangle();
-  imgNode.fills = [{ type: "IMAGE", scaleMode: "FIT", imageHash: throngletImage.hash }];
-  imgNode.resize(400, 200);
-  imgNode.cornerRadius = 12;
-  card.appendChild(imgNode);
-  imgNode.layoutSizingHorizontal = "FILL";
-
-  // Info text container
-  const infoFrame = figma.createFrame();
-  infoFrame.layoutMode = "VERTICAL";
-  infoFrame.counterAxisSizingMode = "AUTO";
-  infoFrame.primaryAxisSizingMode = "AUTO";
-  infoFrame.itemSpacing = 6;
-  // infoFrame.resize(400, 0); // auto height
-  card.appendChild(infoFrame);
-  infoFrame.layoutSizingHorizontal = "FILL";
-
-  // Birth, Death, Age
-  const birthText = figma.createText();
-  birthText.characters = `Birth: ${formatDate(msg.birth)}`;
-  birthText.fontSize = 16;
-  birthText.lineHeight = {value: 24, unit: "PIXELS"};
-  birthText.fontName = { family: "Press Start 2P", style: "Regular" };
-  infoFrame.appendChild(birthText);
-  birthText.layoutSizingHorizontal = "FILL";
-
-  const deathText = figma.createText();
-  deathText.characters = `Death: ${msg.death ? formatDate(msg.death) : "N/A"}`;
-  deathText.fontSize = 16;
-  deathText.lineHeight = {value: 24, unit: "PIXELS"};
-  deathText.fontName = { family: "Press Start 2P", style: "Regular" };
-  infoFrame.appendChild(deathText);
-  deathText.layoutSizingHorizontal = "FILL";
-
-  const ageText = figma.createText();
-  ageText.characters = `Age: ${msg.age} days`;
-  ageText.fontSize = 16;
-  ageText.lineHeight = {value: 24, unit: "PIXELS"};
-  ageText.fontName = { family: "Press Start 2P", style: "Regular" };
-  infoFrame.appendChild(ageText);
-  ageText.layoutSizingHorizontal = "FILL";
-
-  // User info container
-  const userFrame = figma.createFrame();
-  userFrame.layoutMode = "HORIZONTAL";
-  userFrame.counterAxisSizingMode = "AUTO";
-  userFrame.primaryAxisSizingMode = "AUTO";
-  userFrame.itemSpacing = 8;
-  card.appendChild(userFrame);
-  userFrame.layoutSizingHorizontal = "FILL";
-  // userFrame.primaryAxisAlignItems = "CENTER";
-  userFrame.counterAxisAlignItems = "CENTER";
-
   const currentUser = figma.currentUser;
+  
+  const COLOR_BROWN = figmaRGB(70,60,50);
+  const COLOR_BORDER_OUTER = figmaRGB(231, 192, 161);
+  const COLOR_BORDER_MIDDLE = figmaRGB(192, 160, 135);
+  const COLOR_BORDER_INNER = figmaRGB(174, 147, 120);
+  const FONT_NAME = { family: "Press Start 2P", style: "Regular" };
+  const CARD_WIDTH = 880;
+  const CARD_HEIGHT = 1312;
+
+  // Container
+  const container = figma.createFrame();
+  container.resize(CARD_WIDTH, CARD_HEIGHT);
+  container.fills = [];
+  container.strokes = [];
+  container.clipsContent = false;
+
+  // Card container
+  const card = figma.createFrame();
+  card.name = "card";
+  card.resize(CARD_WIDTH, CARD_HEIGHT);
+  card.layoutMode = "VERTICAL";
+  card.clipsContent = false;
+  card.fills = [];
+  card.strokes = [];
+  container.appendChild(card);
+
+  const cardBackground = figma.createFrame();
+  cardBackground.name = "card__background";
+  cardBackground.constraints = { horizontal: "MIN", vertical: "MIN" };
+  cardBackground.resize(CARD_WIDTH, CARD_HEIGHT);
+  cardBackground.fills = [];
+  cardBackground.strokes = [];
+  cardBackground.clipsContent = false;
+  card.appendChild(cardBackground);
+  cardBackground.layoutPositioning = "ABSOLUTE";
+
+  const cardBgBase = figma.createRectangle();
+  cardBgBase.resize(CARD_WIDTH, CARD_HEIGHT);
+  cardBgBase.fills = [{ type: "SOLID", color: COLOR_BROWN }];
+  cardBgBase.strokeWeight = 16;
+  cardBgBase.strokeAlign = "OUTSIDE";
+  cardBgBase.strokes = [{ type: "SOLID", color: COLOR_BORDER_OUTER }];
+  cardBgBase.cornerRadius = 8;
+  cardBackground.appendChild(cardBgBase);
+
+  const cardBgMiddleBorder = figma.createRectangle();
+  cardBgMiddleBorder.resize(CARD_WIDTH, CARD_HEIGHT);
+  cardBgMiddleBorder.fills = [];
+  cardBgMiddleBorder.strokeWeight = 16;
+  cardBgMiddleBorder.strokeAlign = "CENTER";
+  cardBgMiddleBorder.strokes = [{ type: "SOLID", color: COLOR_BORDER_MIDDLE }];
+  cardBgMiddleBorder.cornerRadius = 8;
+  cardBackground.appendChild(cardBgMiddleBorder);
+
+  const cardBgInnerBorder = figma.createRectangle();
+  cardBgInnerBorder.resize(CARD_WIDTH, CARD_HEIGHT);
+  cardBgInnerBorder.fills = [];
+  cardBgInnerBorder.strokeWeight = 8;
+  cardBgInnerBorder.strokeAlign = "INSIDE";
+  cardBgInnerBorder.strokes = [{ type: "SOLID", color: COLOR_BORDER_INNER }];
+  cardBgInnerBorder.cornerRadius = 8;
+  cardBackground.appendChild(cardBgInnerBorder);
+
+
+  // Card contents
+  const cardContents = figma.createFrame();
+  cardContents.name = "card__contents";
+  cardContents.resize(CARD_WIDTH, CARD_HEIGHT);
+  cardContents.clipsContent = false;
+  cardContents.fills = [];
+  cardContents.layoutMode = "VERTICAL";
+  cardContents.primaryAxisSizingMode = "AUTO";
+  cardContents.counterAxisSizingMode = "AUTO";
+  cardContents.primaryAxisAlignItems = "SPACE_BETWEEN";
+  cardContents.counterAxisAlignItems = "CENTER";
+  cardContents.cornerRadius = 16;
+  cardContents.strokeWeight = 16;
+  cardContents.paddingTop = 72;
+  cardContents.paddingBottom = 72;
+  cardContents.paddingLeft = 72;
+  cardContents.paddingRight = 72;
+  cardContents.strokes = [];
+  card.appendChild(cardContents);
+  cardContents.layoutSizingHorizontal = "FILL";
+  cardContents.layoutSizingVertical = "FILL";
+
+  // Card title
+  const cardTitleContainer = figma.createFrame();
+  cardTitleContainer.layoutMode = "VERTICAL";
+  cardTitleContainer.counterAxisSizingMode = "AUTO";
+  cardTitleContainer.primaryAxisSizingMode = "AUTO";
+  cardTitleContainer.primaryAxisAlignItems = "CENTER";
+  cardTitleContainer.fills = [];
+  cardTitleContainer.strokes = [];
+  cardTitleContainer.paddingTop = 72;
+  cardContents.appendChild(cardTitleContainer);
+  cardTitleContainer.layoutSizingHorizontal = "FILL";
+  cardTitleContainer.layoutSizingVertical = "HUG";
+
+  const titleText = figma.createText();
+  const userName = currentUser && currentUser.name ? currentUser.name : "Player Unknown";
+  titleText.characters = `${userName}'s Thronglet`;
+  titleText.fontSize = 32;
+  titleText.lineHeight = {value: 56, unit: "PIXELS"};
+  titleText.textAlignHorizontal = "CENTER";
+  titleText.textAlignVertical = "TOP";
+  titleText.fontName = FONT_NAME;
+  titleText.fills = [{type: "SOLID", color: { r: 1, g: 1, b: 1 }}];
+  titleText.strokes = [];
+  cardTitleContainer.appendChild(titleText);
+  titleText.layoutSizingHorizontal = "FILL";
+  titleText.layoutSizingVertical = "HUG";
+  
+  // Card image
+  const cardImageContainer = figma.createFrame();
+  cardImageContainer.layoutMode = "VERTICAL";
+  cardImageContainer.counterAxisSizingMode = "AUTO";
+  cardImageContainer.primaryAxisSizingMode = "AUTO";
+  cardImageContainer.primaryAxisAlignItems = "CENTER";
+  cardImageContainer.counterAxisAlignItems = "CENTER";
+  cardImageContainer.fills = [];
+  cardImageContainer.strokes = [];
+  cardContents.appendChild(cardImageContainer);
+  cardImageContainer.layoutSizingHorizontal = "FILL";
+  cardImageContainer.layoutSizingVertical = "HUG";
+
+  const cardImage = figma.createRectangle();
+  cardImage.fills = [{ type: "IMAGE", scaleMode: "FIT", imageHash: throngletImage.hash }];
+  cardImage.resize(340, 340);
+  cardImageContainer.appendChild(cardImage);
+
+  // Card stats
+  const cardStatsContainer = figma.createFrame();
+  cardStatsContainer.layoutMode = "VERTICAL";
+  cardStatsContainer.counterAxisSizingMode = "AUTO";
+  cardStatsContainer.primaryAxisSizingMode = "AUTO";
+  cardStatsContainer.primaryAxisAlignItems = "CENTER";
+  cardStatsContainer.itemSpacing = 88;
+  cardStatsContainer.fills = [];
+  cardStatsContainer.strokes = [];
+  cardContents.appendChild(cardStatsContainer);
+  cardStatsContainer.layoutSizingHorizontal = "FILL";
+  cardStatsContainer.layoutSizingVertical = "HUG";
+
+  let stats = ["birth", "nurtured", "age"];
+  if (msg.death) stats = ["birth", "death", "age"];
+
+  for (let i = 0; i < stats.length; i ++) {
+    const stat = stats[i] as "birth" | "death" | "nurtured" | "age";
+    const cardStatContainer = figma.createFrame();
+    cardStatContainer.layoutMode = "HORIZONTAL";
+    cardStatContainer.counterAxisSizingMode = "AUTO";
+    cardStatContainer.primaryAxisSizingMode = "AUTO";
+    cardStatContainer.primaryAxisAlignItems = "SPACE_BETWEEN";
+    cardStatContainer.counterAxisAlignItems = "CENTER";
+    cardStatContainer.fills = [];
+    cardStatContainer.strokes = [];
+    cardStatsContainer.appendChild(cardStatContainer);
+    cardStatContainer.layoutSizingHorizontal = "FILL";
+    cardStatContainer.layoutSizingVertical = "HUG";
+
+    const statLabelText = figma.createText();
+    statLabelText.characters = `${capitalize(stat)}:`;
+    statLabelText.fontSize = 24;
+    statLabelText.lineHeight = {value: 24, unit: "PIXELS"};
+    statLabelText.textAlignHorizontal = "LEFT";
+    statLabelText.textAlignVertical = "CENTER";
+    statLabelText.fontName = FONT_NAME;
+    statLabelText.fills = [{type: "SOLID", color: { r: 1, g: 1, b: 1 }}];
+    statLabelText.strokes = [];
+    cardStatContainer.appendChild(statLabelText);
+
+    const statValueText = figma.createText();
+    statValueText.characters = stat === "age" ? `${msg[stat]}` : formatDate(msg[stat] as number);
+    statValueText.fontSize = 16;
+    statValueText.lineHeight = {value: 24, unit: "PIXELS"};
+    statValueText.textAlignHorizontal = "RIGHT";
+    statValueText.textAlignVertical = "CENTER";
+    statValueText.fontName = FONT_NAME;
+    statValueText.fills = [{type: "SOLID", color: { r: 1, g: 1, b: 1 }}];
+    statValueText.strokes = [];
+    cardStatContainer.appendChild(statValueText);
+  }
+
+  const linkText = figma.createText();
+  linkText.characters = "(C) 1994 Tuckersoft LTD";
+  linkText.textCase = "UPPER";
+  linkText.textDecoration = "UNDERLINE";
+  linkText.hyperlink = { type: "URL", value: "https://www.figma.com/community/plugin/1569339488017584009" };
+  linkText.fontSize = 16;
+  linkText.lineHeight = {value: 24, unit: "PIXELS"};
+  linkText.textAlignHorizontal = "CENTER";
+  linkText.textAlignVertical = "CENTER";
+  linkText.fontName = FONT_NAME;
+  linkText.fills = [{type: "SOLID", color: { r: 1, g: 1, b: 1 }}];
+  linkText.strokes = [];
+  cardContents.appendChild(linkText);
+  linkText.layoutSizingHorizontal = "FILL";
+  linkText.layoutSizingVertical = "HUG";
+
+  // User photo
+  const USER_PHOTO_SIZE = 112;
+  const userPhotoGroup = figma.createFrame();
+  userPhotoGroup.resize(USER_PHOTO_SIZE, USER_PHOTO_SIZE);
+  userPhotoGroup.x = 384;
+  userPhotoGroup.y = -56;
+  userPhotoGroup.clipsContent = false;
+  container.appendChild(userPhotoGroup);
 
   const userImage = currentUser && currentUser.photoUrl ? await figma.createImageAsync(currentUser.photoUrl) : null;
+  const userPhotoBase = figma.createRectangle();
+  userPhotoBase.resize(USER_PHOTO_SIZE, USER_PHOTO_SIZE);
+  userPhotoBase.fills = [{ type: "SOLID", color: COLOR_BROWN }, ...(userImage ? [{ type: "IMAGE", scaleMode: "FILL", imageHash: userImage.hash }] : []) as Paint[]];
+  userPhotoBase.strokeWeight = 16;
+  userPhotoBase.strokeAlign = "OUTSIDE";
+  userPhotoBase.strokes = [{ type: "SOLID", color: COLOR_BORDER_OUTER }];
+  userPhotoBase.cornerRadius = 4;
+  userPhotoGroup.appendChild(userPhotoBase);
 
-  const avatar = figma.createEllipse();
-  avatar.resize(40, 40);
-  avatar.fills = [{ type: "SOLID", color: { r: 228/255, g: 181/255, b: 66/255 } }, { type: "IMAGE", scaleMode: "FILL", imageHash: userImage ? userImage.hash : null }];
-  userFrame.appendChild(avatar);
+  const userPhotoMiddleBorder = figma.createRectangle();
+  userPhotoMiddleBorder.resize(USER_PHOTO_SIZE, USER_PHOTO_SIZE);
+  userPhotoMiddleBorder.fills = [];
+  userPhotoMiddleBorder.strokeWeight = 16;
+  userPhotoMiddleBorder.strokeAlign = "CENTER";
+  userPhotoMiddleBorder.strokes = [{ type: "SOLID", color: COLOR_BORDER_MIDDLE }];
+  userPhotoMiddleBorder.cornerRadius = 4;
+  userPhotoGroup.appendChild(userPhotoMiddleBorder);
 
-  const userNameText = figma.createText();
-  userNameText.characters = currentUser ? currentUser.name : "Player Unknown";
-  userNameText.fontSize = 14;
-  userNameText.fontName = { family: "Press Start 2P", style: "Regular" };
-  userFrame.appendChild(userNameText);
-  userNameText.layoutSizingHorizontal = "FILL";
+  const userPhotoInnerBorder = figma.createRectangle();
+  userPhotoInnerBorder.resize(USER_PHOTO_SIZE, USER_PHOTO_SIZE);
+  userPhotoInnerBorder.fills = [];
+  userPhotoInnerBorder.strokeWeight = 8;
+  userPhotoInnerBorder.strokeAlign = "INSIDE";
+  userPhotoInnerBorder.strokes = [{ type: "SOLID", color: COLOR_BORDER_INNER }];
+  userPhotoInnerBorder.cornerRadius = 4;
+  userPhotoGroup.appendChild(userPhotoInnerBorder);
 
-  scaleAndPositionNode(card, 1, 440 * 2);
-  figma.currentPage.selection = [card];
+  positionNode(container);
+  container.name = `${userName}'s Thronglet`;
+  figma.currentPage.selection = [container];
   figma.notify(`Thronglet card added!`);
 };
 
