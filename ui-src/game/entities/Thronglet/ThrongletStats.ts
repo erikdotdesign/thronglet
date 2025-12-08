@@ -15,45 +15,23 @@ export class ThrongletStats {
     if (cache) {
       const thrCache = cache.thronglet;
 
-      // 1. Restore birth/death/lastCare
+      // 1. Set birth/death first
       thronglet.data.set({
         birth: thrCache.birth,
         death: thrCache.death,
         lastCaredFor: thrCache.lastCaredFor
       });
 
-      // 2. Calculate days neglected
-      const daysNeglected = this.getDaysSinceLastCare();
-
-      // 3. HARD 3-DAY DEATH CHECK (instant death)
-      if (daysNeglected >= 3 && !thrCache.death) {
-        const now = Date.now();
-
-        thronglet.data.set({
-          amused: 0,
-          fed: 0,
-          clean: 0,
-          death: now
-        });
-
-        this.thronglet.setAction("dead");
-        EventBus.emit("thronglet-died");
-
-        this.saveCache(thrCache.birth, now, thrCache.lastCaredFor);
-        return; // Stop constructor — no need to compute aged stats
-      }
-
-      // 4. If not dead, apply aged stats
+      // 2. Now safely compute aged stats
       const agedStats = this.getAgedStats();
 
+      // 3. Apply stat values
       thronglet.data.set({
         amused: thrCache.death ? 0 : agedStats,
         fed:    thrCache.death ? 0 : agedStats,
         clean:  thrCache.death ? 0 : agedStats
       });
-
     } else {
-      // First-time creation
       const birth = Date.now();
       const death = null;
       const lastCaredFor = birth;
@@ -67,6 +45,7 @@ export class ThrongletStats {
         clean: 100
       });
 
+      // Only write once during creation
       this.saveCache(birth, death, lastCaredFor);
     }
   }
@@ -129,15 +108,14 @@ export class ThrongletStats {
   }
 
   private getAgedStats(daysSinceCare = this.getDaysSinceLastCare()) {
-    switch(daysSinceCare) {
-      case 0:
-        return 75;
-      case 1:
-        return 50;
-      case 2:
-        return 25;
-      case 3:
-        return 0;
+    if (daysSinceCare === 0) {
+      return 75;
+    } else if (daysSinceCare === 1) {
+      return 50;
+    } else if (daysSinceCare === 2) {
+      return 25;
+    } else if (daysSinceCare >= 3) {
+      return 0;
     }
   }
 
