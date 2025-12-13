@@ -70,12 +70,30 @@ export class ThrongletStats {
       EventBus.emit("thronglet-died");
 
       if (!this.thronglet.data.get("death")) {
-        const death = Date.now();
+        const THREE_DAYS_MS = 3 * 24 * 60 * 60 * 1000;
+
+        const lastCaredFor = this.thronglet.data.get("lastCaredFor");
+        const now = Date.now();
+
+        let death: number;
+
+        if (
+          typeof lastCaredFor === "number" &&
+          now - lastCaredFor >= THREE_DAYS_MS
+        ) {
+          // Death occurred 3 days after last care
+          death = lastCaredFor + THREE_DAYS_MS;
+        } else {
+          // Still within care window → death is now
+          death = now;
+        }
+
         this.thronglet.data.set("death", death);
+
         this.saveCache(
-          this.thronglet.data.get("birth"), 
-          death, 
-          this.thronglet.data.get("lastCaredFor")
+          this.thronglet.data.get("birth"),
+          death,
+          lastCaredFor
         );
       }
     } else if (fed < 30) {
